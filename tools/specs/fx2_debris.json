@@ -1,0 +1,105 @@
+[
+ {
+  "name": "fx2_burst_wood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/burst_wood.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A WOODEN SUPPLY CRATE SMASHED APART (the crate itself is not drawn, only the burst): broken honey-brown timber planks with dark ink grain, long pale splinters, two bent nails and a stencil-free board end, centred in the frame, playing once over 8 frames. Frame 1: a small sharp pale flash and a little puff at the centre where it breaks. Frames 2 and 3: the pieces burst outward in all directions from the centre, spinning, with a puff of pale sawdust at the centre. Frames 4 to 6: the pieces fly further out, slow, tumble and start falling down under gravity; the puff thins into wisps. Frames 7 and 8: the last few pieces falling near the bottom of the frame, almost gone. At their widest the pieces fill about two thirds of the frame.  Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_hit.png",
+    "@art-src/props/ref/ref_crates.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_burst_stone",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/burst_stone.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A BLOCK OF OLD MASONRY SHATTERED: angular chunks of pale grey-violet stone with warm lit tops and cool shadowed sides, flecks of green moss, gravel and grit, centred in the frame, playing once over 8 frames. Frame 1: a small sharp pale flash and a little puff at the centre where it breaks. Frames 2 and 3: the pieces burst outward in all directions from the centre, spinning, with a puff of pale cream-grey stone dust at the centre. Frames 4 to 6: the pieces fly further out, slow, tumble and start falling down under gravity; the puff thins into wisps. Frames 7 and 8: the last few pieces falling near the bottom of the frame, almost gone. At their widest the pieces fill about two thirds of the frame.  Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_hit.png",
+    "@art-src/props/ref/ref_slab.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_burst_metal",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/burst_metal.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A STEEL PLATE TORN APART: bent and buckled panels of slate blue-grey painted steel with chipped paint and rivets, a twisted strip, nuts and bolts, a spring, and five or six short hot yellow sparks, centred in the frame, playing once over 8 frames. Frame 1: a small sharp pale flash and a little puff at the centre where it breaks. Frames 2 and 3: the pieces burst outward in all directions from the centre, spinning, with a small puff of light grey smoke at the centre. Frames 4 to 6: the pieces fly further out, slow, tumble and start falling down under gravity; the puff thins into wisps. Frames 7 and 8: the last few pieces falling near the bottom of the frame, almost gone. At their widest the pieces fill about two thirds of the frame.  Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_big.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_burst_canvas",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/burst_canvas.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A CANVAS TENT TORN APART: ragged scraps of olive-khaki and cream canvas with stitched seams and brass eyelets, two frayed rope ends and a wooden tent peg, the scraps fluttering, folding and drifting slowly as they fall, centred in the frame, playing once over 8 frames. Frame 1: a small sharp pale flash and a little puff at the centre where it breaks. Frames 2 and 3: the pieces burst outward in all directions from the centre, spinning, with a small puff of pale dust at the centre. Frames 4 to 6: the pieces fly further out, slow, tumble and start falling down under gravity; the puff thins into wisps. Frames 7 and 8: the last few pieces falling near the bottom of the frame, almost gone. At their widest the pieces fill about two thirds of the frame.  Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_pop.png",
+    "@art-src/props/ref/ref_tarp.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_burst_sand",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/burst_sand.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A SANDBAG BURSTING: a fan of pale golden sand spraying out, grains and clumps, two scraps of torn brown hessian sacking, the sand pouring down in streams as it falls, centred in the frame, playing once over 8 frames. Frame 1: a small sharp pale flash and a little puff at the centre where it breaks. Frames 2 and 3: the pieces burst outward in all directions from the centre, spinning, with a puff of pale sand dust at the centre. Frames 4 to 6: the pieces fly further out, slow, tumble and start falling down under gravity; the puff thins into wisps. Frames 7 and 8: the last few pieces falling near the bottom of the frame, almost gone. At their widest the pieces fill about two thirds of the frame.  Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_dust.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ }
+]

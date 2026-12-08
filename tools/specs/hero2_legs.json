@@ -1,0 +1,86 @@
+[
+ {
+  "name": "legs_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/legs_idle.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The second reference image shows EXACTLY THIS SPRITE, built from two separate layers: on the left the whole figure, in the middle the upper-body layer alone, on the right the legs layer alone, all at one scale. Draw exactly this sprite: the same head and helmet size, the same body proportions, the same leg length and boot size, the same line weight, colours and level of detail; only the pose changes. THIS IS ONLY THE LEGS LAYER of a game sprite that is built from two separate cut-out layers (like the legs drawing on the right of the second reference image): draw ONLY her legs and hips, that is the olive-green trousers from the waistband down (hips and seat, the knee patch, the rolled tan cuffs) and the chunky brown lace-up boots. NOTHING ABOVE THE WAIST is drawn: no jacket, no belt, no pouches, no canteen, no arms, no hands, no gun, no scarf, no head, no helmet. The trousers end at the top in a clean, gently rounded waist edge with the same width on every frame (her upper body is drawn separately and placed on top of it). Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a looping idle on the spot, standing with her feet planted apart, the front (right) foot a little forward and the back foot behind, knees soft. She breathes: her knees flex very slightly and straighten again over the 8 frames, the hips dipping a tiny amount (frames 1 to 4 down, frames 5 to 8 up). The boots never move. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The legs fit inside the frame with a little margin, boots near the bottom. Only these legs of this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the two legs kept clearly apart, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png",
+    "@art-src/hero2/ref_split.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "legs_run",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/legs_run.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The second reference image shows EXACTLY THIS SPRITE, built from two separate layers: on the left the whole figure, in the middle the upper-body layer alone, on the right the legs layer alone, all at one scale. Draw exactly this sprite: the same head and helmet size, the same body proportions, the same leg length and boot size, the same line weight, colours and level of detail; only the pose changes. THIS IS ONLY THE LEGS LAYER of a game sprite that is built from two separate cut-out layers (like the legs drawing on the right of the second reference image): draw ONLY her legs and hips, that is the olive-green trousers from the waistband down (hips and seat, the knee patch, the rolled tan cuffs) and the chunky brown lace-up boots. NOTHING ABOVE THE WAIST is drawn: no jacket, no belt, no pouches, no canteen, no arms, no hands, no gun, no scarf, no head, no helmet. The trousers end at the top in a clean, gently rounded waist edge with the same width on every frame (her upper body is drawn separately and placed on top of it). Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a bouncy cartoon run cycle on the spot (treadmill run: the hips stay centred in the frame and she runs toward the right). A full run cycle of 8 different poses: frames 1 to 4 the right leg leads (contact, down, passing, up), frames 5 to 8 the left leg leads (contact, down, passing, up), with a clear gap between the legs and a bouncy up-and-down of the hips. LONG BOUNDING STRIDES: in the contact frames the front heel lands far ahead of the hips and the back boot pushes off far behind them, the legs spread wide like an open pair of scissors; in the up frames both boots are off the ground. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The legs fit inside the frame with a little margin, boots near the bottom. Only these legs of this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the two legs kept clearly apart, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png",
+    "@art-src/hero2/anchor_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "legs_air",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/legs_air.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The second reference image shows EXACTLY THIS SPRITE, built from two separate layers: on the left the whole figure, in the middle the upper-body layer alone, on the right the legs layer alone, all at one scale. Draw exactly this sprite: the same head and helmet size, the same body proportions, the same leg length and boot size, the same line weight, colours and level of detail; only the pose changes. THIS IS ONLY THE LEGS LAYER of a game sprite that is built from two separate cut-out layers (like the legs drawing on the right of the second reference image): draw ONLY her legs and hips, that is the olive-green trousers from the waistband down (hips and seat, the knee patch, the rolled tan cuffs) and the chunky brown lace-up boots. NOTHING ABOVE THE WAIST is drawn: no jacket, no belt, no pouches, no canteen, no arms, no hands, no gun, no scarf, no head, no helmet. The trousers end at the top in a clean, gently rounded waist edge with the same width on every frame (her upper body is drawn separately and placed on top of it). Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: the legs during a jump, drawn IN PLACE (the game moves her: the waist stays at the same spot in every frame, only the legs change shape), playing once. Frame 1 launch: both legs stretched straight down below the hips, toes pointed, pushing off. Frames 2 and 3 rising: the knees bend and come up. Frames 4 and 5 apex: both knees tucked up high in front of the hips, boots under the seat, a compact floating pose. Frames 6 and 7 falling: the legs extend down again, the front leg reaching forward and down for the ground. Frame 8 about to land: both legs straight down under the hips, knees slightly bent, boots flat and ready to touch down. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The legs fit inside the frame with a little margin, boots near the bottom. Only these legs of this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the two legs kept clearly apart, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png",
+    "@art-src/hero2/anchor_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "legs_crouch",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/legs_crouch.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The second reference image shows EXACTLY THIS SPRITE, built from two separate layers: on the left the whole figure, in the middle the upper-body layer alone, on the right the legs layer alone, all at one scale. Draw exactly this sprite: the same head and helmet size, the same body proportions, the same leg length and boot size, the same line weight, colours and level of detail; only the pose changes. THIS IS ONLY THE LEGS LAYER of a game sprite that is built from two separate cut-out layers (like the legs drawing on the right of the second reference image): draw ONLY her legs and hips, that is the olive-green trousers from the waistband down (hips and seat, the knee patch, the rolled tan cuffs) and the chunky brown lace-up boots. NOTHING ABOVE THE WAIST is drawn: no jacket, no belt, no pouches, no canteen, no arms, no hands, no gun, no scarf, no head, no helmet. The trousers end at the top in a clean, gently rounded waist edge with the same width on every frame (her upper body is drawn separately and placed on top of it). Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a HELD very low crouch on the spot, looping. In ALL 8 frames she squats right down, sitting back on her heels, the knees sharply bent and pointing forward to the right, the thighs nearly level, so her waist is only about a third of its standing height above the ground and the legs are wider than they are tall. The boots never move; the only change is a tiny breathing bob of the hips. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The legs fit inside the frame with a little margin, boots near the bottom. Only these legs of this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the two legs kept clearly apart, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png",
+    "@art-src/hero2/anchor_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

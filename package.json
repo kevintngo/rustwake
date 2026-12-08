@@ -1,0 +1,29 @@
+{
+  "name": "rustwake",
+  "private": true,
+  "version": "0.1.0",
+  "description": "RUSTWAKE: a hand-drawn side-scrolling run-and-gun for the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "sim": "tsx tools/sim/bot.ts",
+    "sim:l2": "tsx tools/sim/l2/bot.ts",
+    "sim:l3": "tsx tools/sim/l3/bot.ts",
+    "audit": "tsx tools/sim/audit.ts"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/saira-stencil-one": "^5.3.0",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

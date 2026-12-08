@@ -1,0 +1,82 @@
+[
+ {
+  "name": "boss_drive",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/boss_drive.gif",
+  "input": {
+   "prompt": "Using THE BREAKER, the comically oversized armoured bulldozer-tank from the reference model sheet, in strict side view facing LEFT exactly as on the sheet: weathered oxide-red riveted armour with two bold bone-white stripes on the turret and hull, a huge curved scarred steel dozer blade on hydraulic arms at the front (on the left), a rounded riveted turret with a short fat main cannon pointing left and a small machine gun below it, wide caterpillar tracks over five big road wheels, two short exhaust stacks at the back (on the right), a draped chain, a green jerry can, a rolled bedroll and a tow hook at the rear; and the pompous moustached commander (oxide-red helmet with a white stripe, round brass goggles with cyan-green lenses, charcoal-brown fatigues) standing waist-up in the open top hatch with its round lid open behind him, draw a hand-drawn cel animation: 8 frames. A looping drive cycle on the spot (the game moves it): the caterpillar tracks roll and the road wheels turn a little each frame, the heavy hull bobs and rumbles slightly on its suspension, the dozer blade held just above the ground, and the commander in the hatch shouts and jabs his finger forward to the left, moustache bristling. No exhaust smoke. The tank stays in the same place and at the same size in every frame; the whole tank fits in the frame. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky, rounded, heavy proportions. The whole figure fits inside the frame with a little margin, the bottom of the tracks near the bottom. Only this one vehicle and its commander: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the blade, cannon and commander clearly separated, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. No rockets, no missiles.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "boss_shove",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/boss_shove.gif",
+  "input": {
+   "prompt": "Using THE BREAKER, the comically oversized armoured bulldozer-tank from the reference model sheet, in strict side view facing LEFT exactly as on the sheet: weathered oxide-red riveted armour with two bold bone-white stripes on the turret and hull, a huge curved scarred steel dozer blade on hydraulic arms at the front (on the left), a rounded riveted turret with a short fat main cannon pointing left and a small machine gun below it, wide caterpillar tracks over five big road wheels, two short exhaust stacks at the back (on the right), a draped chain, a green jerry can, a rolled bedroll and a tow hook at the rear; and the pompous moustached commander (oxide-red helmet with a white stripe, round brass goggles with cyan-green lenses, charcoal-brown fatigues) standing waist-up in the open top hatch with its round lid open behind him, draw a hand-drawn cel animation: 8 frames. The SHOVE attack, playing once: frames 1 and 2 the engine revs, the whole tank squats back on its rear wheels and shudders, the commander braces in the hatch; frame 3 the hydraulic arms slam the dozer blade down to the ground; frames 4 to 6 the tank lunges forward to the left and pushes hard behind the lowered blade, hull pitched forward, the commander yelling and pointing; frames 7 and 8 the hydraulic arms lift the dozer blade up HIGH, raised well above the tracks and tilted back, exposing the front of the hull. No smoke, no dust, no scrap. The turret keeps its TWO parallel bone-white stripes (not one) on every frame, exactly as on the sheet. The tank stays in the same place and at the same size in every frame; the whole tank fits in the frame. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky, rounded, heavy proportions. The whole figure fits inside the frame with a little margin, the bottom of the tracks near the bottom. Only this one vehicle and its commander: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the blade, cannon and commander clearly separated, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. No rockets, no missiles.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "boss_cannon",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/boss_cannon.gif",
+  "input": {
+   "prompt": "Using THE BREAKER, the comically oversized armoured bulldozer-tank from the reference model sheet, in strict side view facing LEFT exactly as on the sheet: weathered oxide-red riveted armour with two bold bone-white stripes on the turret and hull, a huge curved scarred steel dozer blade on hydraulic arms at the front (on the left), a rounded riveted turret with a short fat main cannon pointing left and a small machine gun below it, wide caterpillar tracks over five big road wheels, two short exhaust stacks at the back (on the right), a draped chain, a green jerry can, a rolled bedroll and a tow hook at the rear; and the pompous moustached commander (oxide-red helmet with a white stripe, round brass goggles with cyan-green lenses, charcoal-brown fatigues) standing waist-up in the open top hatch with its round lid open behind him, draw a hand-drawn cel animation: 8 frames. The CANNON attack, playing once: frame 1 driving as normal; frames 2 and 3 the turret's short fat main cannon elevates to point up and forward to the upper left at about 40 degrees while the commander ducks down into the hatch, holding his helmet; frame 4 it fires: the cannon barrel recoils hard and the whole tank rocks back on its tracks; frames 5 and 6 the tank rocks forward and settles; frames 7 and 8 the cannon lowers back to level and the commander pops back up. No muzzle flash, no smoke, no shell. The tank stays in the same place and at the same size in every frame; the whole tank fits in the frame. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky, rounded, heavy proportions. The whole figure fits inside the frame with a little margin, the bottom of the tracks near the bottom. Only this one vehicle and its commander: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the blade, cannon and commander clearly separated, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. No rockets, no missiles.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "boss_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/boss_death.gif",
+  "input": {
+   "prompt": "Using THE BREAKER, the comically oversized armoured bulldozer-tank from the reference model sheet, in strict side view facing LEFT exactly as on the sheet: weathered oxide-red riveted armour with two bold bone-white stripes on the turret and hull, a huge curved scarred steel dozer blade on hydraulic arms at the front (on the left), a rounded riveted turret with a short fat main cannon pointing left and a small machine gun below it, wide caterpillar tracks over five big road wheels, two short exhaust stacks at the back (on the right), a draped chain, a green jerry can, a rolled bedroll and a tow hook at the rear; and the pompous moustached commander (oxide-red helmet with a white stripe, round brass goggles with cyan-green lenses, charcoal-brown fatigues) standing waist-up in the open top hatch with its round lid open behind him, draw a hand-drawn cel animation: 8 frames. The tank is defeated, a slapstick breakdown that plays once: frames 1 and 2 the whole tank shudders and jolts, rivets and a couple of armour panels popping loose; frames 3 and 4 the cannon barrel droops and bends, the dozer blade drops and digs into the ground, the hull sags on its suspension, the armour scorched with sooty black patches; frames 5 and 6 the commander is popped up out of the hatch, sooty-faced, his moustache frazzled; frames 7 and 8 he slumps sitting on the rim of the hatch, dizzy, with little cartoon stars circling his head, over a sagging, sooty, battered wreck of a tank. The last frame holds that pose. No fire, no smoke, no explosion. Gentle and funny. The tank stays in the same place and at the same size in every frame; the whole tank fits in the frame. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky, rounded, heavy proportions. The whole figure fits inside the frame with a little margin, the bottom of the tracks near the bottom. Only this one vehicle and its commander: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the blade, cannon and commander clearly separated, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. No rockets, no missiles.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

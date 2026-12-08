@@ -1,0 +1,303 @@
+[
+ {
+  "name": "l2_trike_v3a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3a.png",
+  "input": {
+   "prompt": "Draw ONE vehicle with its two riders for an original hand-drawn 2D run-and-gun arcade game, as one clean game sprite in STRICT SIDE VIEW (profile) facing RIGHT: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The whole thing fits inside the frame with a little margin, its wheels at the bottom. Draw it in EXACTLY the rendering style of the reference images: rich hand-drawn ink-and-gouache animation art. Confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache cel colours with crisp shadow shapes and a thin warm coral rim light, a faint dry-brush grain inside the colour shapes, lots of lovingly drawn small detail (stitching, straps, buckles, canvas folds, rivets, dents, scuffs, worn paint, dust), in the spirit of richly detailed 1990s arcade run-and-gun art but drawn as high-resolution ink-and-gouache animation cels, not pixel art, not flat vector art. Comic and slapstick, not grim. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No sidecar, no tracks, no flag, no pennant, no badge, no insignia, no emblem, no number, no lettering, no lamp, no antenna, no radio, no skull, no cross. No ground, no cast shadow, no dust cloud, no smoke, no muzzle flash, no bullets, no motion lines. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/anchors/mortar_sheet.png",
+    "@art-src/l2/cast/anchors/jeep_ref.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_trike_v3b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3b.png",
+  "input": {
+   "prompt": "Draw ONE vehicle with its two riders for an original hand-drawn 2D run-and-gun arcade game, as one clean game sprite in STRICT SIDE VIEW (profile) facing RIGHT: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The whole thing fits inside the frame with a little margin, its wheels at the bottom. Draw it in EXACTLY the rendering style of the reference images: rich hand-drawn ink-and-gouache animation art. Confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache cel colours with crisp shadow shapes and a thin warm coral rim light, a faint dry-brush grain inside the colour shapes, lots of lovingly drawn small detail (stitching, straps, buckles, canvas folds, rivets, dents, scuffs, worn paint, dust), in the spirit of richly detailed 1990s arcade run-and-gun art but drawn as high-resolution ink-and-gouache animation cels, not pixel art, not flat vector art. Comic and slapstick, not grim. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No sidecar, no tracks, no flag, no pennant, no badge, no insignia, no emblem, no number, no lettering, no lamp, no antenna, no radio, no skull, no cross. No ground, no cast shadow, no dust cloud, no smoke, no muzzle flash, no bullets, no motion lines. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/anchors/mortar_sheet.png",
+    "@art-src/l2/cast/anchors/jeep_ref.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_trike_v3c",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3c.png",
+  "input": {
+   "prompt": "Edit this drawing of a made-up toy-like army three-wheeler with two riders. Keep EVERYTHING exactly as it is (the same style, line weight, colours, wheels, riders, helmets, goggles, scarves, gun plate, the same size of the riders and the wheels), with only these two changes: (1) the flat plank LOAD DECK behind the saddle is made much SHORTER, so the back of the deck ends just behind the rear wheels and the whole machine is only 1.8 times as long as it is tall from the ground to the top of the driver's helmet; the gunner still kneels on it behind his gun plate, and the rear wheels stay under the deck; (2) the gun's barrel is a plain, smooth, round steel tube with no holes, slots or cooling jacket. Strict side view facing right, the whole thing inside the frame with a margin. No ground, no shadow, no flag, no insignia, no emblem, no number, no lettering, no lamp. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3b.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_trike_v3d",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3d.png",
+  "input": {
+   "prompt": "Edit this drawing of a made-up toy-like army three-wheeler with two riders. Keep EVERYTHING exactly as it is (the same style, line weight, colours, wheels, riders, helmets, goggles, scarves, gun plate, the same size of the riders and the wheels), with only these two changes: (1) the flat plank LOAD DECK behind the saddle is made much SHORTER, so the back of the deck ends just behind the rear wheels and the whole machine is only 1.8 times as long as it is tall from the ground to the top of the driver's helmet; the gunner still kneels on it behind his gun plate, and the rear wheels stay under the deck; (2) the gun's barrel is a plain, smooth, round steel tube with no holes, slots or cooling jacket. Strict side view facing right, the whole thing inside the frame with a margin. No ground, no shadow, no flag, no insignia, no emblem, no number, no lettering, no lamp. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3b.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_trike_v3e",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3e.png",
+  "input": {
+   "prompt": "Edit the FIRST image (a made-up toy-like army three-wheeler with two riders). Change ONLY the two riders' HELMETS: each becomes exactly the helmet of the soldier in the SECOND reference image: a LOW, plain, round steel BUCKET helmet with a FLAT TOP, straight sides and a wide, flat, EVEN brim all the way round (no neck flare, no brow step, no dome), steel blue-grey with one bone-white stripe, a few rivets, the round brass goggles with glowing cyan-green lenses under its brim as now. The helmets stay the same size on the heads. Keep EVERYTHING else exactly as it is: the machine, the wheels, the deck, the gun plate, the gun, the riders' poses, scarves, capes, colours, line weight and style, the same size and position in the frame. No ground, no shadow, no flag, no insignia, no emblem, no number, no lettering, no lamp. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3d.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_trike_v3f",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/sheet/trike_v3f.png",
+  "input": {
+   "prompt": "Edit the FIRST image (a made-up toy-like army three-wheeler with two riders). Change ONLY the two riders' HELMETS: each becomes exactly the helmet of the soldier in the SECOND reference image: a LOW, plain, round steel BUCKET helmet with a FLAT TOP, straight sides and a wide, flat, EVEN brim all the way round (no neck flare, no brow step, no dome), steel blue-grey with one bone-white stripe, a few rivets, the round brass goggles with glowing cyan-green lenses under its brim as now. The helmets stay the same size on the heads. Keep EVERYTHING else exactly as it is: the machine, the wheels, the deck, the gun plate, the gun, the riders' poses, scarves, capes, colours, line weight and style, the same size and position in the frame. No ground, no shadow, no flag, no insignia, no emblem, no number, no lettering, no lamp. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3d.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_biker_ride_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_ride_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping ride: the machine rolls along to the right on the spot (the game moves it), its wheels turning, all three wheels on one level ground line, the riders' short scarves fluttering. Over the 8 frames the machine bounces a little on its springs over the bumps, the riders bobbing with it, the driver's hands steady on the bars, the gunner's hands on his gun. The machine stays in the same place in the frame and the same size. A smooth loop. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is a soldier of the same army (for the riders' look only); the machine and both riders must look EXACTLY like the design in the FIRST reference image. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/mortar_sheet.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_fire_fwd_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_fire_fwd_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the machine rolls along to the right on the spot (the game moves it), its wheels turning, all three wheels on one level ground line, the riders' short scarves fluttering. The GUNNER fires his small machine gun straight FORWARD, to the RIGHT, level, over the DRIVER, who ducks low over the handlebars: a burst of three, the gun jolting back with recoil on frames 2, 4 and 6 and his shoulders shaking, frames 7 and 8 he holds his aim. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_fire_back_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_fire_back_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the machine rolls along to the right on the spot (the game moves it), its wheels turning, all three wheels on one level ground line, the riders' short scarves fluttering. The GUNNER has turned right round on the load deck to face BACKWARD and swung his small machine gun on its pintle so it points straight BACKWARD, to the LEFT, level, out over the back of the deck, firing a burst of three: the gun jolts with recoil on frames 2, 4 and 6, frames 7 and 8 he holds his aim. The driver rides on, glancing back. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_swerve_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_swerve_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It lunges in to RAM, playing once: frame 1 riding along; frame 2 the driver hunches low over the bars and guns the engine, teeth gritted; frames 3 and 4 the machine surges forward with its front wheel lifting off the ground in a small wheelie, the gunner bracing on the deck; frame 5 the front wheel slams back down; frames 6 to 8 riding along again. The rear wheels stay on the ground throughout. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_hurt_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_hurt_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the machine rolls along to the right on the spot (the game moves it), its wheels turning, all three wheels on one level ground line, the riders' short scarves fluttering. A quick comic jolt that plays once: frame 1 riding; frame 2 a hit: the driver and the gunner both jolt and yelp, helmets knocked askew, the whole machine jolting and dipping on its springs; frame 3 they wince; frames 4 to 8 they shake it off and ride on as in frame 1. Gentle and funny, no wound. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_wobble_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_wobble_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. The driver has been knocked silly and the machine WEAVES out of control, a loop: the driver slumps back on the saddle, dazed, goggles askew, his hands slipping off the flapping handlebars; the front wheel swings and the whole machine pitches nose-down and nose-up in turn, wobbling (frames 1 to 4 one way, frames 5 to 8 back), the gunner clinging to the deck rail in panic, mouth wide. The wheels stay on the ground line. A smooth loop in which frame 8 leads back into frame 1. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_crash_v3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_crash_v3.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It CRASHES, drawn IN PLACE (the game moves it), playing once and staying inside the frame. Frame 1: wobbling along. Frame 2: the front wheel digs in and the machine pitches forward, its back end rising. Frame 3: it flips over forward; the driver and the gunner are flung up and out of the picture (they are not drawn again from frame 3 on). Frame 4: the machine crashes down upside down. Frames 5 and 6: the upside-down wreck skids along the ground. Frames 7 and 8: it comes to rest: a low crumpled wreck lying upside down, its flat load deck now underneath and the dented, flattened belly of the body on top forming a flat, level top, the wheels bent and sticking out, about as long as the machine and a third as tall; the last frame holds. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_fire_fwd_v3b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_fire_fwd_v3b.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the machine rolls along to the right on the spot (the game moves it), its wheels turning, all three wheels on one level ground line, the riders' short scarves fluttering. The GUNNER fires his small machine gun straight FORWARD, to the RIGHT, level, a burst of three, the gun jolting back with recoil on frames 2, 4 and 6, frames 7 and 8 he holds his aim. The DRIVER, to keep out of the line of fire, lies FLAT along the fuel tank on ALL 8 frames, chest on the tank, head down low between his arms on the handlebars, so the TOP OF HIS HELMET is clearly BELOW the gun's barrel and there is open air between the barrel and his helmet; the barrel and its line ahead pass over him with nothing in the way. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_crash_v3b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_crash_v3b.gif",
+  "input": {
+   "prompt": "Using the THREE-WHEELER of the FIRST reference image (an approved design still) with its two riders: a made-up, toy-like army THREE-WHEELER (NOT a motorcycle with a sidecar, not any real vehicle): ONE big fat front wheel at the front (the right end) under a short, sturdy fork with wide handlebars, and TWO fat rear wheels side by side on one axle at the back (seen from the side the near rear wheel hides most of the far one; a thin crescent of the far rear wheel shows just behind it); between them a stubby, rounded body: a chunky rounded engine cowl and fuel tank in front of a leather saddle, and behind the saddle a FLAT, LOW LOAD DECK of planks with low steel side rails over the rear wheels, its top one flat level line at about the height of the tops of the wheels. Painted olive drab like the jeep in the SECOND reference image, worn, chipped and dusty, with ONE bone-white stripe along the cowl; fat, knobbly dark tyres on plain pressed-steel disc wheels with brass hub caps; plain rounded mudguards; a short exhaust pipe low at the back. The DRIVER sits astride the saddle in front, leaning forward, both hands on the handlebars; the GUNNER kneels on the rear load deck behind a small square steel gun shield, both hands on a small machine gun on a short pintle post, pointing forward. Both are a soldier of the army in the FIRST reference image: chunky squat cartoon build about three heads tall, a LOW, plain, round steel BUCKET HELMET with a flat top, straight sides and a flat, even brim all round (no dome, no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses, a SHORT sand-khaki scarf tucked over his lower face (no long loose ends), a short sand-khaki canvas cape, charcoal-brown fatigues, leather webbing, brown gloves and boots, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It CRASHES, drawn IN PLACE (the game moves it), playing once and staying inside the frame. Frame 1: wobbling along, both riders aboard. Frame 2: the front wheel digs in and the machine pitches forward, its back end rising, both riders still aboard. Frame 3: it flips right over forward; the driver and the gunner are flung up and out of the picture (they are NOT drawn again from frame 3 on). Frame 4: it lands on its back. Frame 5: it rolls on over and slams back down the right way up onto its wheels, which buckle and splay flat outward. Frames 6 and 7: the battered machine skids along squashed low on its splayed wheels. Frame 8: it comes to rest: a LOW, squashed, battered wreck sitting the right way up on its flattened, splayed wheels, the gun and its plate knocked off and gone, the handlebars bent down flat, the cowl caved in, and its FLAT plank LOAD DECK on top as one flat, LEVEL surface running along most of its length (nothing sticking up above it), the whole wreck about as long as the machine and a third as tall; the last frame holds. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW: from the back of the rear wheels to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the driver's helmet. The riders are SMALL beside the machine: each helmet is only two thirds as wide as one wheel; the gunner kneeling on the deck is as tall as the driver sitting in the saddle. The SECOND reference image is an approved frame of this very machine and its riders from the game: draw EXACTLY that, with the same proportions, the same size of the riders, helmets and wheels relative to the rest, the same parts in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (the helmets) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. The MACHINE is painted olive drab with one bone-white stripe, exactly as in the first reference image.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/trike_v3e.png",
+    "@art-src/l2/cast/anchors/biker_v3.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

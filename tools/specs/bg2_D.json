@@ -1,0 +1,230 @@
+[
+ {
+  "name": "sky_gold",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/sky_gold.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the empty SKY as a tall square backdrop: a dramatic golden-hour sky. The colour runs in level horizontal bands, even from the left edge to the right edge: at the very bottom a blazing warm gold and amber glow above an unseen horizon, then apricot and warm rose, then dusky mauve, and at the very top a deep violet-blue. Long sweeping streaks of gold-lit and rose cloud cross the middle and upper sky, painted with loose visible gouache strokes. No sun disc, no land, nothing but sky. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "clouds_gold",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/clouds_gold.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one long bank of towering sculpted cumulus clouds at golden hour: heaped towers of different heights rising from a flat level base, their tops and right sides blazing gold, apricot and cream, their shadow sides violet, mauve and dusky rose, with crisp-edged paint shapes and bold gouache brushwork. The bank stretches across most of the picture width; its ends taper off and do not touch the edges, and its flat base is near the bottom edge. Only the clouds, on a fully transparent background: no sky colour, no sun, no land, no rays. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "far_mountains",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/far_mountains.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long range of distant mountains in strict side view across the whole width of the picture: old worn rounded ridges and broad shoulders, layered one behind another, violet-blue and teal with golden evening light on their crests and soft warm haze between the layers. No pointed volcano cone, no smoke, no snow. They stand on a flat level base along the bottom edge. It is far away: a little bluer, hazier and lower in contrast than the near scenery and simpler in detail, but still rich in colour, not pale or washed out, with warm evening light catching its upper edges. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3840,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "far_camp_hills",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/far_camp_hills.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a band of rolling hills in the distance, in strict side view across the whole width of the picture: honey-gold grassy slopes cut into terraces, dark rounded trees and hedgerows, and on them, small and distant, rows of olive canvas tents and two or three low timber watch stands on four legs; golden light on the slopes, violet-blue shade in the folds. They stand on a flat level base along the bottom edge. It is far away: a little bluer, hazier and lower in contrast than the near scenery and simpler in detail, but still rich in colour, not pale or washed out, with warm evening light catching its upper edges. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3840,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_terraces",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_terraces.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a terraced hillside in the middle distance, in strict side view across the whole width of the picture: the slope rises in broad steps held up by old dry-stone retaining walls, each terrace covered in honey-gold grass, with rows of olive canvas ridge tents, stacks of wooden crates, sandbag walls and camouflage netting stretched over poles on them; a few dark rounded trees. The golden-hour light warms the upper slopes; the lowest terrace is in cool violet-blue shade. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_depot",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_depot.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a big supply depot of a hillside camp, in strict side view: a large olive canvas marquee tent and two smaller tents under great sweeping drapes of camouflage netting hung from tall timber poles and guy ropes, walls of stacked wooden crates and sandbags around them, a few rusty oil drums, coiled rope, and beside it one plain timber watch stand on four braced legs with a small roofed lookout on top; all glowing in golden-hour light against nothing, with long violet-blue shadows on their lower parts. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_watchtower",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_watchtower.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a lone plain timber watch stand of a hillside camp in strict side view: four tall braced log legs with X cross-braces, a small lookout box with a plank parapet and a sloping plank roof on top, a ladder up one side, camouflage netting draped over the parapet; weathered timber glowing in golden-hour light. It is a simple low stand, not a tower: nothing on top of the roof. IMPORTANT for the game: the bottom sixth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 3072
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_camp",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_camp.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a low row of camp gear just behind the play lane, in strict side view: an untidy pile of wooden supply crates of different sizes, a low wall of sandbags, a small olive canvas pup tent, a rusty oil drum on its side and a drape of camouflage netting thrown over some of it, all low and wide, with an uneven top. No markings. Nothing behind them: no hills, no sky. It stands just behind the play lane, in shade: painted in deep cool colours (dark teal-green, moss green, violet-grey, dark brown), a step darker, softer and lower in contrast than the brightly lit path in front of it, with only a thin warm rim of light on its upper edges; no bright highlights, no yellow, orange, coral or blue-grey. Its top edge is irregular and soft, never a flat surface or a ledge. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_posts",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_posts.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long low fence of weathered timber posts of uneven heights in strict side view across the whole width of the picture, joined by sagging ropes with strips of camouflage netting and torn canvas hanging from them, with tufts of dry grass and a few sandbags at their feet. It stands just behind the play lane, in shade: painted in deep cool colours (dark teal-green, moss green, violet-grey, dark brown), a step darker, softer and lower in contrast than the brightly lit path in front of it, with only a thin warm rim of light on its upper edges; no bright highlights, no yellow, orange, coral or blue-grey. Its top edge is irregular and soft, never a flat surface or a ledge. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "ground_grass",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/ground_grass_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the GROUND of the play lane as a very wide strip of the hard-packed earth road through a hillside army camp at golden hour, seen from the side and a little above, like the warm earthy path in the second reference image. The top fifth of the picture is the far edge of the road: a soft dark fringe of trampled, flattened grass and dry grass tufts in shade. Below it the road itself: deep ochre, warm umber and burnt sienna earth, rich and dark, packed hard, with two long tyre ruts running perfectly level from the left edge to the right edge, small pebbles and clods, a few worn flat patches, trampled grass at the edges of the ruts, and long soft violet-brown evening shadow shapes lying across it from the low sun on the right; it is mid-dark overall (a rich deep earth, never pale, never khaki, never sandy, no grey or lilac stones), brightest just below the far edge, where the characters walk, where warm golden light glances along the ruts, and comes toward the viewer getting darker and cooler, until the bottom edge is in deep violet-indigo shadow. The texture is even from the left edge to the right edge, with no single large objects, no bright column of reflection and nothing that points left or right, so the strip can be repeated side by side. Nothing stands on it: no plants standing up, no crates, no posts, no logs, no people. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/bg/v2/ground_path.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "fg_grass",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/fg_grass.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long low band of tall dry grass tufts and a few sandbags along the bottom edge of the picture, seen in strict side view very close to the camera. The shape is low and wide: everything stays in the bottom part of the picture, nothing rises up tall, and it ends inside the picture with a little empty margin on the left and right. It is very close to the camera and in deep shadow: dark indigo-brown and deep green, almost a silhouette but still painted with its form, with only a thin warm golden rim light along its upper edges, in simple bold shapes (it will be blurred). It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_camp",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_camp.png",
+  "input": {
+   "prompt": "The FIRST reference image is the game's approved keyframe, for its golden-hour light, sky and technique. The SECOND is the forest keyframe of the same game, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the HILLSIDE CAMP at golden hour: honey-gold grass and warm apricot light, olive and khaki canvas, weathered timber, deep violet-blue and teal shadows, and a dramatic amber, rose and violet sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long band of a busy army supply camp in the middle distance, in strict side view across the whole width of the picture, standing on flat level ground: long rows of olive and khaki canvas ridge tents and big store tents, stacks of wooden supply crates under camouflage netting stretched over poles, a dump of rusty fuel drums standing in rows and lying in stacks, bare timber frames of half-built huts and drying racks, low sandbag walls, a few dark rounded trees between them. The tops of the tents and stacks catch warm golden evening light; everything below them is in deep cool violet-blue and olive shade. The camp's top edge is an uneven line of ridge tents, poles and stacks at different heights, about two thirds of the way up the picture; above it there is nothing. IMPORTANT for the game: the bottom two thirds of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this camp, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/bg/v2/mid_terraces.png"
+   ],
+   "image_size": {
+    "width": 3840,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ }
+]

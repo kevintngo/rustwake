@@ -1,0 +1,95 @@
+[
+ {
+  "name": "kit_buttons",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/kit_buttons.png",
+  "input": {
+   "prompt": "Draw exactly 3 game buttons in one row (3 columns). (1) KICK: on the usual weathered dark teal-slate enamel face, a chunky laced combat boot seen from the side, painted in warm cream, its toe kicking forward and up to the RIGHT, with two short cream speed lines behind its heel. (2) and (3) are hint badges that float in the game world, so their enamel face is warm CREAM instead of teal, with the pictogram painted in deep indigo-brown with coral-red accents: (2) STOMP: a chunky boot coming straight DOWN onto the top of a round steel helmet, a short bold coral-red arrow pointing down above the boot, and three tiny impact ticks where the sole meets the helmet; (3) KICK THE DRUM: a chunky boot on the left kicking a squat oil drum on the right, a bold coral-red arrow curving from the drum up and to the right. Each button is a round painted steel button seen perfectly flat and straight-on, exactly like the buttons in the reference: a thick bevelled ring of riveted gunmetal-blue steel with chipped paint and a warm coral rim highlight on its upper right, around a slightly domed enamel face; on the face, one big, bold, simple pictogram with a dark indigo-brown ink outline, filling about half of the face and instantly readable at a small size. All buttons are exactly the same size and ring design, in the ink-and-gouache style of the reference, evenly spaced in a row with wide empty gaps, none touching. No letters, no words, no numbers anywhere, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@art-src/ui/buttons_a.png"
+   ],
+   "image_size": {
+    "width": 2304,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "kit_icons",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/kit_icons.png",
+  "input": {
+   "prompt": "Draw exactly 3 game interface icons in one row (3 columns). (1) CHAIN: two chunky interlocked oval chain links of polished brass, tilted diagonally, with a small white glint. (2) FREED CAPTIVE: one thick coil of rope tied in a single big simple knot, chunky and bold, honey-tan with dark outline. (3) EMPTY HEART: a plump heart shape drawn as a thick pale cream outline around a dim dark slate-grey inside, the same size as a full heart. Each icon is a chunky, simple, instantly readable emblem painted in the ink-and-gouache style of the reference: BIG bold shapes with no thin parts and no fine detail, opaque gouache colours with one crisp shadow tone and a small cream highlight, and a THICK deep indigo-brown brush-pen outline, so it reads at 28 pixels on a light or a dark background. All icons are about the same size, centred in their cells, evenly spaced in a row with wide empty gaps, none touching. No letters, no words, no numbers, no circles or frames around the icons, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@art-src/ui/icons_a.png"
+   ],
+   "image_size": {
+    "width": 2304,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "kit2_buttons",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/kit2_buttons.png",
+  "input": {
+   "prompt": "Draw exactly 2 game buttons in one row (2 columns), matching the reference buttons exactly in size, ring and finish. (1) RAM: on the usual weathered dark teal-slate enamel face, the bow of a small river gunboat seen from the side, pointing RIGHT and cutting forward, painted in warm cream, with three short cream speed lines behind it and a small curl of bow wave under its nose. (2) is a hint badge that floats in the game world, so its enamel face is warm CREAM instead of teal, like the third button of the SECOND reference, with the pictogram painted in deep indigo-brown with coral-red accents: RIDE: two gloved hands seen from behind gripping the two upright handles of a mounted gun's twin spade grips, and a short bold coral-red arrow pointing in toward the grips from the left. Each button is a round painted steel button seen perfectly flat and straight-on, exactly like the buttons in the reference: a thick bevelled ring of riveted gunmetal-blue steel with chipped paint and a warm coral rim highlight on its upper right, around a slightly domed enamel face; on the face, one big, bold, simple pictogram with a dark indigo-brown ink outline, filling about half of the face and instantly readable at a small size. All buttons are exactly the same size and ring design, in the ink-and-gouache style of the reference, evenly spaced in a row with wide empty gaps, none touching. No letters, no words, no numbers anywhere, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@art-src/ui/buttons_a.png",
+    "@art-src/ui/kit_buttons.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "medal",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/token.png",
+  "input": {
+   "prompt": "Draw exactly one thick, chunky bronze game token: a heavy round coin standing upright, centred, filling about four fifths of the image height, turned only very slightly so that its thick ridged edge shows as a narrow band down its right side. Its face is a disc of warm, worn bronze with a broad raised rim, and struck into the middle of the face in raised low relief, in the same bronze, is one big simple emblem: a chunky lace-up boot seen exactly side-on, toe pointing right, with a thick lugged sole, the same boot as the pictogram on the first button in the second reference. Painted in the ink-and-gouache style of the first reference: big bold shapes with no thin parts, opaque gouache colours in warm bronze and copper with one crisp darker brown shadow tone, a few small cream-gold highlights along the rim and the top edges of the boot, a hint of dull green patina in the recesses, and a THICK deep indigo-brown brush-pen outline all round, so it reads at 30 pixels on a light or a dark background. Only the coin and its boot: no ribbon, no loop or ring on top, no star, no wreath, no laurel, no leaves, no shield, no cross, no wings, no letters, no words, no numbers, no beads or text around the rim, no cast shadow. Transparent background.",
+   "image_urls": [
+    "@art-src/ui/icons_a.png",
+    "@art-src/ui/kit_buttons.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "combo",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/combo.png",
+  "input": {
+   "prompt": "Draw exactly one game interface icon, taller than it is wide, centred, filling about four fifths of the image height: at the bottom, two chunky interlocked oval chain links of polished brass gold, tilted diagonally, the same two links as the CHAIN icon at the left of the second reference; and sitting on top of the upper link, a small bright flame of orange and yellow tongues, the same flame as the one at the top of the first icon in the second row of the first reference. Painted in the ink-and-gouache style of the references: big bold shapes with no thin parts, opaque gouache colours with one crisp shadow tone and small cream highlights, and a THICK deep indigo-brown brush-pen outline all round, so it reads at 28 pixels on a light or a dark background. Only the two links and the flame: no chevrons, no stripes, no bars, no arrows, no star, no wreath, no badge, no shield, no letters, no words, no numbers, no circle or frame around it, no cast shadow. Transparent background.",
+   "image_urls": [
+    "@art-src/ui/icons_b.png",
+    "@art-src/ui/kit_icons.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

@@ -1,0 +1,185 @@
+[
+ {
+  "name": "vulture_body",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/vulture_body.png",
+  "input": {
+   "prompt": "Using the FIRST reference image (the model sheet), draw the gunship from its upper left ALONE as one clean game sprite, in strict side view facing LEFT: a fat, short, comically chunky TWIN-ROTOR transport helicopter turned into a gunship, in strict side view facing LEFT: a stubby, rounded, boxy fuselage about two and a half times as long as it is tall, a blunt rounded nose at the front (on the left) with a small framed cockpit windscreen, a big rectangular OPEN SIDE DOOR in the middle of the fuselage facing the viewer with a dark shadowy interior, a heavy machine gun on a pintle post at the front corner of the door sill, two short stubby rotor pylons (a low one over the nose and a taller one at the rear, on the right), each topped by a rotor hub, a belly bomb bay under the middle closed by two clamshell doors, two long, straight tubular landing SKIDS on short struts under the belly with a clean straight lower edge, bolted-on armour plates and mismatched patch panels with rows of rivets, two stubby exhaust stacks on top behind the front pylon, a small hoist pulley on a short stubby arm above the rear corner of the door, dents, patches and rust streaks running down from the rivet lines. Paint: weathered OLIVE-DRAB metal, with several bolted-on armour plates in a muted steel blue-grey (about #5d6a7c), two bold bone-white stripes wrapped round the rear of the fuselage, rust-orange streaks and chips, brass rivet heads, dark gunmetal rotor hubs and blades. Exactly the same design, paint, plates, stripes, rivets and finish as on the sheet, filling the picture's width with a small margin, the bottom of the skid near the bottom of the picture. Changes from the sheet: (1) the open side doorway is EMPTY: no commander and no machine gun, only a short stubby pintle post standing on the front corner of the door sill, and inside the doorway a dark shadowy cabin interior with faint ribs; the doorway is wide and fairly LOW, its top edge at about the middle of the fuselage's height, with a broad riveted band of hull above it; (2) NO rotor blades and NO rotor heads: each pylon ends in a flat round mounting cap where a rotor head will be fitted; (3) no smoke from the exhaust stacks; (4) the short hoist arm above the rear corner of the doorway ends in a small pulley with nothing hanging from it; (5) a little shorter and fatter than on the sheet: from nose to tail it is about 2.4 times as long as it is tall from the bottom of the skid to the tops of the pylons; (6) the belly bomb bay's two clamshell doors are closed and clearly outlined; (7) the landing skid is a long straight tube with a perfectly straight, level lower edge. Only this one vehicle: no ground, no cast shadow, no commander, no people, no smoke, no fire. Transparent background. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind.",
+   "image_urls": [
+    "@concept/16-vulture-sheet.png",
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "vulture_parts",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/vulture_parts.png",
+  "input": {
+   "prompt": "Using the FIRST reference image (the model sheet), draw SIX separate game sprites of parts of the gunship and its gear, spread out in two rows with wide empty gaps between them, every part whole and complete, all in strict side view at the same scale as the gunship on the sheet. Top row, left: (1) ONE ROTOR HEAD on its own, the chunky dark gunmetal hub that sits on top of a pylon, seen from the side, with the stubby roots of three blades, no blades. Top row, right, filling the rest of the row: (2) ONE single long ROTOR BLADE seen from the side, lying perfectly horizontal, a long narrow dark gunmetal blade with a bone-white band at its tip, worn and slightly drooping. Bottom row, left to right: (3) ONE BOMB lying horizontal with its fuse nose to the left, a fat, blunt, FINLESS drop bomb shaped like a rounded pear or a short barrel: an olive-drab steel body rounded at both ends with no fins, no tail and no point, one bone-white band round its middle, a small iron lifting lug on top, a stubby brass fuse cap at the blunt nose and a few rust spots, about as big as a large barrel; (4) a short thin curl of soft grey smoke, as rising from a fuse; (5) a straight, perfectly vertical length of thick twisted hemp rope, as long as the row is tall; (6) the rope's lower end: the last bit of rope tied straight down to the neck of a small, heavy canvas sandbag with a plain wrapped lashing (no loop, no noose, no hook). Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background, nothing else in the picture. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind.",
+   "image_urls": [
+    "@concept/16-vulture-sheet.png",
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "cmdr_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/cmdr_idle.gif",
+  "input": {
+   "prompt": "Using the air commander from the FIRST reference image (an approved drawing of him behind his door gun, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the hips up, in strict side view facing LEFT, standing behind his heavy machine gun (perforated cooling jacket, plain box magazine, two spade grips), which sits on a short pintle post in front of his hips with its barrel pointing to the left. The picture ends at a straight horizontal line across his hips, just below the hem of his padded jacket, and at the bottom of the pintle post, in the same place on every frame (a door sill will hide everything below it): nothing below that line. He is short, round and stout and leans his big belly and chest forward over the gun so that his round head and shoulders stick out forward. The two short ends of his bone scarf flutter behind his neck in the rotor wind. Looping: he leans out over the gun, bellowing, red-faced, his mouth wide open under the walrus moustache, and jabs his near arm steeply down to the lower left, pointing at someone far below him, his other hand on a spade grip; his round head bobs with each bellow, the moustache bristles and the scarf ends flap in the rotor wind. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the sleeve stripe, the scarf knot, the jacket's quilting, the goggles, the gun's rivets) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours. Only this one character and his gun: no door, no sill, no gunship, no ground, no cast shadow, no other people, no muzzle flash, no bullets, no shell casings, no smoke. The ammunition box is plain, with no marks on it. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind. He wears no long coat, no brass buttons, no belt, no cross-strap, no shoulder boards or epaulettes, no badges, no medals, no collar tabs, no peaked cap, no tall boots, no gloves, no riding crop. Never sinister: a funny, puffed-up little man.",
+   "image_urls": [
+    "@art-src/l2/boss/anchors/cmdr.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "cmdr_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/cmdr_fire.gif",
+  "input": {
+   "prompt": "Using the air commander from the FIRST reference image (an approved drawing of him behind his door gun, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the hips up, in strict side view facing LEFT, standing behind his heavy machine gun (perforated cooling jacket, plain box magazine, two spade grips), which sits on a short pintle post in front of his hips with its barrel pointing to the left. The picture ends at a straight horizontal line across his hips, just below the hem of his padded jacket, and at the bottom of the pintle post, in the same place on every frame (a door sill will hide everything below it): nothing below that line. He is short, round and stout and leans his big belly and chest forward over the gun so that his round head and shoulders stick out forward. The two short ends of his bone scarf flutter behind his neck in the rotor wind. Looping: he fires the gun in a long raking burst down to the lower left, both hands on the spade grips, teeth bared under the moustache, eyes narrowed behind the goggles, cheeks wobbling, the barrel aimed about 25 degrees below level on every frame; the gun kicks back hard on frames 2, 4, 6 and 8 and his whole round body shudders with it. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the sleeve stripe, the scarf knot, the jacket's quilting, the goggles, the gun's rivets) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours. Only this one character and his gun: no door, no sill, no gunship, no ground, no cast shadow, no other people, no muzzle flash, no bullets, no shell casings, no smoke. The ammunition box is plain, with no marks on it. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind. He wears no long coat, no brass buttons, no belt, no cross-strap, no shoulder boards or epaulettes, no badges, no medals, no collar tabs, no peaked cap, no tall boots, no gloves, no riding crop. Never sinister: a funny, puffed-up little man.",
+   "image_urls": [
+    "@art-src/l2/boss/anchors/cmdr.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "cmdr_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/cmdr_hurt.gif",
+  "input": {
+   "prompt": "Using the air commander from the FIRST reference image (an approved drawing of him behind his door gun, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the hips up, in strict side view facing LEFT, standing behind his heavy machine gun (perforated cooling jacket, plain box magazine, two spade grips), which sits on a short pintle post in front of his hips with its barrel pointing to the left. The picture ends at a straight horizontal line across his hips, just below the hem of his padded jacket, and at the bottom of the pintle post, in the same place on every frame (a door sill will hide everything below it): nothing below that line. He is short, round and stout and leans his big belly and chest forward over the gun so that his round head and shoulders stick out forward. The two short ends of his bone scarf flutter behind his neck in the rotor wind. Hit, playing once: frame 1 behind the gun as normal; frames 2 and 3 he jerks back flinching, eyes squeezed shut, his flying cap and goggles knocked askew; frames 4 to 6 he recovers, puffs out his cheeks and shakes his fist, blustering; frames 7 and 8 he is back in his normal stance behind the gun. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the sleeve stripe, the scarf knot, the jacket's quilting, the goggles, the gun's rivets) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours. Only this one character and his gun: no door, no sill, no gunship, no ground, no cast shadow, no other people, no muzzle flash, no bullets, no shell casings, no smoke. The ammunition box is plain, with no marks on it. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind. He wears no long coat, no brass buttons, no belt, no cross-strap, no shoulder boards or epaulettes, no badges, no medals, no collar tabs, no peaked cap, no tall boots, no gloves, no riding crop. Never sinister: a funny, puffed-up little man.",
+   "image_urls": [
+    "@art-src/l2/boss/anchors/cmdr.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "cmdr_dazed",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/cmdr_dazed.gif",
+  "input": {
+   "prompt": "Using the air commander from the FIRST reference image (an approved drawing of him behind his door gun, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the hips up, in strict side view facing LEFT, standing behind his heavy machine gun (perforated cooling jacket, plain box magazine, two spade grips), which sits on a short pintle post in front of his hips with its barrel pointing to the left. The picture ends at a straight horizontal line across his hips, just below the hem of his padded jacket, and at the bottom of the pintle post, in the same place on every frame (a door sill will hide everything below it): nothing below that line. He is short, round and stout and leans his big belly and chest forward over the gun so that his round head and shoulders stick out forward. The two short ends of his bone scarf flutter behind his neck in the rotor wind. Dazed, looping: he is slumped forward over the gun, chest and arms draped on the gun, his head lolling just above the receiver, goggles askew, tongue out, eyes rolling; he sways slowly from side to side; the scarf hangs limp and only stirs a little. A smooth loop. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the sleeve stripe, the scarf knot, the jacket's quilting, the goggles, the gun's rivets) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours. Only this one character and his gun: no door, no sill, no gunship, no ground, no cast shadow, no other people, no muzzle flash, no bullets, no shell casings, no smoke. The ammunition box is plain, with no marks on it. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind. He wears no long coat, no brass buttons, no belt, no cross-strap, no shoulder boards or epaulettes, no badges, no medals, no collar tabs, no peaked cap, no tall boots, no gloves, no riding crop. Never sinister: a funny, puffed-up little man.",
+   "image_urls": [
+    "@art-src/l2/boss/anchors/cmdr.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "cmdr_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/cmdr_bonk.gif",
+  "input": {
+   "prompt": "Using the air commander from the FIRST reference image (an approved drawing of him behind his door gun, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the hips up, in strict side view facing LEFT, standing behind his heavy machine gun (perforated cooling jacket, plain box magazine, two spade grips), which sits on a short pintle post in front of his hips with its barrel pointing to the left. The picture ends at a straight horizontal line across his hips, just below the hem of his padded jacket, and at the bottom of the pintle post, in the same place on every frame (a door sill will hide everything below it): nothing below that line. He is short, round and stout and leans his big belly and chest forward over the gun so that his round head and shoulders stick out forward. The two short ends of his bone scarf flutter behind his neck in the rotor wind. A slapstick cartoon BONK, playing once: frame 1 slumped over the gun as when dazed; frames 2 and 3 his leather flying cap is squashed down over his goggles with a comic squash, his neck pulled down into his fleece collar, his eyes wide with surprise; frames 4 to 6 he sags forward over the gun, woozy; frames 7 and 8 he wobbles back up, dizzy, the cap dented. Gentle and funny. No other person in the picture. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the sleeve stripe, the scarf knot, the jacket's quilting, the goggles, the gun's rivets) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours. Only this one character and his gun: no door, no sill, no gunship, no ground, no cast shadow, no other people, no muzzle flash, no bullets, no shell casings, no smoke. The ammunition box is plain, with no marks on it. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind. He wears no long coat, no brass buttons, no belt, no cross-strap, no shoulder boards or epaulettes, no badges, no medals, no collar tabs, no peaked cap, no tall boots, no gloves, no riding crop. Never sinister: a funny, puffed-up little man.",
+   "image_urls": [
+    "@art-src/l2/boss/anchors/cmdr.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "vulture_body_worn",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/vulture_body_worn.png",
+  "input": {
+   "prompt": "The FIRST reference image is a finished game sprite of a gunship. Redraw EXACTLY the same sprite, with an identical outline, size, position, proportions, panels and colours, as its BATTLE-DAMAGED version: sooty black scorch marks blooming round the doorway and the nose, three dented bullet holes with bright bare-metal rims, ONE of the bolted-on steel blue-grey armour plates torn away leaving the bare riveted frame and dark ribs showing underneath it, scratched and chipped paint, more rust, a cracked windscreen pane, soot streaking back from the exhaust stacks. The outline of the whole sprite does not change at all: nothing is added outside it and nothing is cut out of it. The doorway stays empty. No smoke, no fire, no sparks. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l2/boss/vulture_body.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "vulture_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/vulture_death.gif",
+  "input": {
+   "prompt": "Using the gunship from the FIRST reference image (the finished game sprite, here with its two rotors as blurred discs) and the model sheet (SECOND reference image), draw a hand-drawn cel animation: 8 frames, playing once: the gunship is shot down and SPINS DOWN out of control. The same gunship at the same size on every frame, in side view facing left, starting in the upper part of the picture. Frame 1: it lurches, fire bursts from the rear pylon and thick black smoke pours out; frame 2: the rear rotor fails, its blades slowing and visible, the tail swings down; frames 3 and 4: it tilts steeply nose-down and starts to turn and drop, an armour plate and the hoist arm fly off, more fire and black smoke; frames 5 and 6: it drops lower and lower, tumbling, both rotors almost stopped, scraps falling away; frame 7: only its upper half is still in the picture, sinking out of the bottom edge; frame 8: it has gone out of the bottom of the picture, only a column of black smoke and a few falling scraps remain. No explosion bursts, no sparks that read as fireworks, no people. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no radios, no antennas, no aerials, no masts, no headsets, no rockets, no missiles, no fins on the bombs, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l2/boss/layout/body_rotors.png",
+    "@concept/16-vulture-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

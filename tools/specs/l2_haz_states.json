@@ -1,0 +1,56 @@
+[
+ {
+  "name": "truck1_half",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck1_half.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same canvas-topped truck, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the canvas tilt has been jumped on: its top now SAGS DOWN in a soft curve in the middle, the middle of the top about one tenth of the canvas height lower than its ends, the canvas sides creased by the pull; the hoops' ends at the front and rear of the canvas stay where they are, and everything below the top rail of the side boards (the bed, the cab, the chassis, the empty wheel arches) stays exactly the same. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/l2/haz/in/truck1.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck1_full",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck1_full.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same canvas-topped truck, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the canvas tilt is being jumped on hard: its top SAGS DEEPLY in the middle, a deep soft hollow whose lowest point is about one third of the canvas height below its ends, the canvas sides stretched and creased toward the hollow; the front and rear ends of the canvas stay where they are, and everything below the top rail of the side boards (the bed, the cab, the chassis, the empty wheel arches) stays exactly the same. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/l2/haz/in/truck1.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "barricade_broken",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/barricade_broken.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same timber barricade, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the barricade has been rammed straight through by a heavy car: its middle is smashed open, the three horizontal beams broken and gone from the middle with jagged splintered ends left on the trestles, the left trestle knocked over and lying low, the right trestle leaning and cracked; what is left is a low wreck no more than about a third as tall as before, with splinters and the stones scattered at its foot. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/l2/haz/in/barricade.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

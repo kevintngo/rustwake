@@ -1,0 +1,172 @@
+[
+ {
+  "name": "plane_roll45",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_roll45.png",
+  "input": {
+   "prompt": "The FIRST image is a finished float-plane of this game, drawn side-on facing RIGHT. Draw EXACTLY this same aeroplane, with the same design, proportions, colours, livery, rivets, patches, stripes and finish (night floodlight from the upper left, wet highlights), at the same size, now caught in a BARREL ROLL: it has turned about its own long nose-to-tail axis, which stays perfectly HORIZONTAL with the nose still pointing straight to the RIGHT and the fuselage still at the same height; only the turn about that axis changes. It has rolled 45 degrees TOWARD the viewer: we now see its TOP side at an angle from above. Both wings are seen at 45 degrees, foreshortened, their upper surfaces showing: the near half of each wing reaches DOWN and toward us in front of the fuselage, the far half reaches UP behind it; the float is seen from the side and a little from above, lower and behind the fuselage; the open cockpit opening is seen tilted toward us. The pilot sits in the open cockpit: a small girl pilot seen only from the shoulders up, a tan leather flying helmet with brass goggles and a red scarf, exactly the girl of the SECOND image. The propeller blades are taken off (only the round hub). No other change. Absolutely none of these anywhere: no other people, no animals, no birds, no propeller blades, no jet engine, no flames, no exhaust fire, no smoke, no muzzle flash, no tracers, no water, no splashes, no rain drops, no antennas, no aerial wire, no radio mast, no searchlight, no lamps lit, no rockets, no bombs, no letters, no numbers, no roundels, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png",
+    "@art-src/l3/haz/ref/heroine.png",
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plane_roll90",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_roll90.png",
+  "input": {
+   "prompt": "The FIRST image is a finished float-plane of this game, drawn side-on facing RIGHT. Draw EXACTLY this same aeroplane, with the same design, proportions, colours, livery, rivets, patches, stripes and finish (night floodlight from the upper left, wet highlights), at the same size, now caught in a BARREL ROLL: it has turned about its own long nose-to-tail axis, which stays perfectly HORIZONTAL with the nose still pointing straight to the RIGHT and the fuselage still at the same height; only the turn about that axis changes. It has rolled 90 degrees TOWARD the viewer, onto its side (knife-edge): we look straight down onto its TOP: the whole fuselage seen from directly above, nose to the RIGHT, the cockpit opening seen from above with the pilot's helmet; the upper wing seen in full plan view as a long straight wing standing UPRIGHT across the fuselage, reaching straight up and straight down from it, the lower wing just behind it; the tailplane upright at the left; the float hidden behind. The wings are stubby: from tip to tip they are only a little longer than the fuselage. The pilot sits in the open cockpit: a small girl pilot seen only from the shoulders up, a tan leather flying helmet with brass goggles and a red scarf, exactly the girl of the SECOND image. The propeller blades are taken off (only the round hub). No other change. Absolutely none of these anywhere: no other people, no animals, no birds, no propeller blades, no jet engine, no flames, no exhaust fire, no smoke, no muzzle flash, no tracers, no water, no splashes, no rain drops, no antennas, no aerial wire, no radio mast, no searchlight, no lamps lit, no rockets, no bombs, no letters, no numbers, no roundels, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png",
+    "@art-src/l3/haz/ref/heroine.png",
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plane_roll315",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_roll315.png",
+  "input": {
+   "prompt": "The FIRST image is a finished float-plane of this game, drawn side-on facing RIGHT. Draw EXACTLY this same aeroplane, with the same design, proportions, colours, livery, rivets, patches, stripes and finish (night floodlight from the upper left, wet highlights), at the same size, now caught in a BARREL ROLL: it has turned about its own long nose-to-tail axis, which stays perfectly HORIZONTAL with the nose still pointing straight to the RIGHT and the fuselage still at the same height; only the turn about that axis changes. It has rolled 45 degrees AWAY from the viewer: we now see its UNDERSIDE at an angle from below. Both wings are seen at 45 degrees, foreshortened, their undersides showing: the near half of each wing reaches UP and toward us in front of the fuselage, the far half reaches DOWN behind it; the big float is seen from below and the side, in front of the fuselage, with its struts; the cockpit is on the far upper side, only the top of the pilot's helmet showing. The pilot sits in the open cockpit: a small girl pilot seen only from the shoulders up, a tan leather flying helmet with brass goggles and a red scarf, exactly the girl of the SECOND image. The propeller blades are taken off (only the round hub). No other change. Absolutely none of these anywhere: no other people, no animals, no birds, no propeller blades, no jet engine, no flames, no exhaust fire, no smoke, no muzzle flash, no tracers, no water, no splashes, no rain drops, no antennas, no aerial wire, no radio mast, no searchlight, no lamps lit, no rockets, no bombs, no letters, no numbers, no roundels, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png",
+    "@art-src/l3/haz/ref/heroine.png",
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plane_roll270",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_roll270.png",
+  "input": {
+   "prompt": "The FIRST image is a finished float-plane of this game, drawn side-on facing RIGHT; the SECOND image is the same aeroplane seen from directly ABOVE (rolled onto its side). Draw EXACTLY this same aeroplane, with the same design, proportions, colours, livery, rivets, patches, stripes and finish (night floodlight from the upper left, wet highlights), now seen from directly BELOW: it has rolled 90 degrees AWAY from the viewer onto its other side (knife-edge), nose still pointing straight to the RIGHT, so we look straight up at its BELLY: the fuselage's underside seen from below at the same length and position as in the SECOND image; the lower wing seen in full plan view from below, the same size and place as the wing in the SECOND image, standing UPRIGHT across the fuselage and reaching straight up and straight down from it, the upper wing just behind it; the tailplane upright at the left; nearest to us the TWIN FLOATS seen from below: two long boat-shaped pontoons side by side, one a little above and one a little below the fuselage's line, parallel to it, held on short struts, and the small empty bomb rack between them under the belly. The cockpit is on the far side: no pilot is seen. The propeller blades are taken off (only the round hub). Absolutely none of these anywhere: no pilot, no people, no animals, no birds, no propeller blades, no jet engine, no flames, no exhaust fire, no smoke, no muzzle flash, no tracers, no water, no splashes, no rain drops, no antennas, no aerial wire, no radio mast, no searchlight, no lamps lit, no rockets, no bombs, no letters, no numbers, no roundels, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png",
+    "@art-src/l3/haz/plane_roll90.png",
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plane_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_hurt.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same float-plane, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has been shot up: a few ragged bullet holes and two bigger torn holes in the fuselage and the upper wing with curled-back metal edges, black scorch marks round them and around the engine cowling, a torn flap of doped fabric on the tail, a dent in the float, oil streaks running back from the cowling; the OUTLINE of the aeroplane stays exactly the same (nothing hangs off it, nothing is missing at its edges). Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plane_skid",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane_skid.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same float-plane, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has crash-landed on the flat steel deck of a ship and skidded to a stop: the float is CRUSHED flat and crumpled under it and splayed out, its struts bent, so the fuselage now sits LOW, its belly only a little above the bottom line of the picture, tilted slightly nose-down; the cowling ring dented and the hub knocked askew; the lower wing's tip bent and crumpled; a few torn panels. The bottom of the wreck (the crushed float) is ONE straight level line at the bottom of the picture, as if it lay on a flat deck. The open cockpit stays empty. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plane.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plate_slick",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plate_slick.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same strip of steel deck plating, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: its whole TOP surface is now covered by a film of rainwater and oil and is very GLOSSY and slippery: a bright, glassy band along the top of every plate with long mirror-like streaks of reflected warm floodlight and white highlights, a thin sheen of water running over its top edge and a few drips down its face, the steel under it darker and wetter; the plates, seams and rivets stay where they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plate.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plate_hole",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plate_hole.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same strip of steel deck plating, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the MIDDLE of the strip (the third plate and half of each neighbour) has been blown clean through by a blast: a ragged gap all the way through the strip, its torn steel edges bent and curled DOWN into the gap with blackened scorched rims and a few bent rivets; the plates to the left and right of the gap stay exactly as they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash.",
+   "image_urls": [
+    "@art-src/l3/haz/in/plate.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "container_broken",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/container_broken.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same steel shipping container, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has been wrecked by a blast: the box is crumpled and buckled, its TOP caved in and torn into a jagged, uneven line (no longer flat), one end crushed lower than the other, the corrugated side dented and split with black scorch marks; it still stands on the same straight, level bottom line with the same length. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash.",
+   "image_urls": [
+    "@art-src/l3/haz/in/container.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

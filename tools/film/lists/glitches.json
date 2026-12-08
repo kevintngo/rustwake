@@ -1,0 +1,56 @@
+{
+ "out": "film/shots/glitches",
+ "frame": [
+  1920,
+  1080
+ ],
+ "scale": 1,
+ "flash": 0.15,
+ "snap": "20261208-194640",
+ "runs": {
+  "film/runs/p2/l1-w15-high-s2024.json": {
+   "level": 1,
+   "bot": "tools/sim/bot.ts",
+   "view": [
+    15,
+    6.75,
+    0
+   ],
+   "ppu": 128,
+   "seeds": [
+    2024
+   ],
+   "args": [
+    "--variant",
+    "high"
+   ]
+  },
+  "film/runs/p2/l3-w20t-s7.json": {
+   "level": 3,
+   "bot": "tools/sim/l3/bot.ts",
+   "view": [
+    20,
+    8.4,
+    0
+   ],
+   "ppu": 120,
+   "seeds": [
+    7
+   ]
+  }
+ },
+ "shots": {
+  "l1_water_respawn": {
+   "replay": "film/runs/p2/l1-w15-high-s2024.json",
+   "at": 1548,
+   "frames": 16,
+   "whole": true
+  },
+  "l3_anvil_bot_camera": {
+   "replay": "film/runs/p2/l3-w20t-s7.json",
+   "at": 8060,
+   "frames": 260,
+   "whole": true
+  }
+ }
+}

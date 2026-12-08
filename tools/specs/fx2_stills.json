@@ -1,0 +1,58 @@
+[
+ {
+  "name": "fx2_decals",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/decals_v2.png",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: 4 separate MARKS LEFT ON THE GROUND for a side-scrolling game, one per row in 4 rows, each centred in its row with wide empty space between the rows. The game's floor is seen from a LOW angle, like the dirt path in the second reference, so each mark is a FLAT ELLIPSE lying on the ground, about four to five times as wide as it is tall, with crisp edges and STRONG CONTRAST so it reads clearly on warm orange-brown earth. (1) A SHELL CRATER: a shallow round hole blasted into the earth, its inside a near-black sooty charcoal hollow with cool dark shadow on its far side and a little warm light on its near slope, its rim a lumpy ring of broken dark clods and pebbles lit warm on top, a few clods scattered around it. (2) A SMALLER CRATER of a different, rounder shape, the same kind of sooty hole and clod rim. (3) A SCORCH MARK: a flat burnt splash of black-brown soot on the ground with ragged streaks radiating outward, darkest charcoal in the middle, grey ash flecks and a few dull orange specks; no hole, no rim. (4) A CRACK: a jagged dark crack splitting across a patch of flat stone paving, with branching side cracks and chipped pale flakes along it, deep indigo-black in the gaps; only the crack and its chips, no paving stones drawn around it. No ground or path is drawn around any mark. Drawn in exactly the reference's hand-inked ink-and-gouache cel style: brush-pen ink outlines of varying weight, opaque gouache colours with crisp shadow shapes, no soft glow, no airbrush gradients. Nothing else: no background, no ground, no characters, no text, no numbers, no letters, no frames or boxes around the items. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_ground.png",
+    "@art-src/fx2/ref/ref_floor.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "fx2_bolt_forks",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/bolt_forks.png",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: 3 separate pieces of jagged cartoon lightning, one per row in 3 rows, with wide empty space between the rows, each drawn as bold, jagged cartoon lightning: crooked zig-zag strokes with sharp corners, each with a white-hot core, an electric cyan body and a thin violet-purple ink edge. Each piece lies HORIZONTALLY: it starts exactly at the left side of the picture at the middle of its row and ends exactly at the right side of the picture at the SAME height, running the full width, crooked in between. (1) a bold thick bolt with big zig-zags and one short side fork; (2) a thinner, more crooked bolt with many small kinks and two tiny side forks; (3) a medium bolt with uneven zig-zags and one longer side fork that splits off and ends in a point. Each zig-zag stays within its own row. It is an effect in motion, never a symbol, never an icon, never a logo, never a snowflake or a regular star. Drawn in exactly the reference's hand-inked ink-and-gouache cel style: brush-pen ink outlines of varying weight, opaque gouache colours with crisp shadow shapes, no soft glow, no airbrush gradients. Nothing else: no background, no ground, no characters, no text, no numbers, no letters, no frames or boxes around the items. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "fx2_ambient",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/ambient.png",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: 8 separate tiny game particles in a grid of 4 columns and 2 rows, each centred in its own cell with lots of empty space around it, each drawn LARGE so it fills about half of its cell. Top row: (1) a single slender pointed jungle leaf, fresh emerald green with a lighter midrib and a cream sunlit edge, tilted; (2) a different single leaf: rounded, golden ochre and russet with a curled tip, seen at an angle; (3) a floating MOTE of sunlit dust: a plain round soft cream-gold dot with a white centre and a thin warm rim, perfectly round and simple, no wings, not an insect; (4) SPRAY: a small cluster of three round water droplets in white and pale aqua with white glints, one big and two small. Bottom row: (5) an EMBER: a small irregular flake of glowing ash, hot orange with a yellow centre and a dark red-brown edge, like a scrap of burnt paper glowing at its edge; (6) SAND: a tiny cluster of five or six grains of pale golden sand of different sizes; (7) RAIN: one single thin straight raindrop streak, a long slim stroke slanting slightly to the left at the bottom, pale blue-white with a white core; (8) a SIGHT DOT: a small round hot coral-red dot with a white-hot centre and a thin dark crimson ring around it, like the spot of a sight beam. Drawn in exactly the reference's hand-inked ink-and-gouache cel style: brush-pen ink outlines of varying weight, opaque gouache colours with crisp shadow shapes, no soft glow, no airbrush gradients. Nothing else: no background, no ground, no characters, no text, no numbers, no letters, no frames or boxes around the items. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_puff.png",
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

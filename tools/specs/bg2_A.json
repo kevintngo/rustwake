@@ -1,0 +1,344 @@
+[
+ {
+  "name": "sky_day",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/sky_day.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the empty SKY as a tall square backdrop, like the sky seen between the trees at the upper right of the first reference image. The colour runs in level horizontal bands, even from the left edge to the right edge: at the very bottom a warm glowing gold and peach haze above an unseen horizon, then apricot and rose-pink, then warm lilac and mauve, and at the very top a deep violet-blue. Long thin streaks of rose and peach cloud with gold-lit undersides float across the middle and upper sky, painted with loose visible gouache strokes. No sun disc, no big heaped clouds, no land, no trees, nothing but sky. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "clouds_day_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/clouds_day_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one long bank of towering sculpted cumulus clouds, like the big glowing clouds at the upper right of the first reference image: heaped cauliflower towers of different heights rising from a flat, level, hazy base, their tops and right sides lit peach, apricot and warm cream, their shadow sides lilac, mauve and dusky rose, painted with bold gouache brushwork and crisp-edged paint shapes. The bank stretches across most of the picture width; its left and right ends taper off and do not touch the edges, and its flat base is near the bottom edge. Only the clouds, on a fully transparent background: no sky colour behind or between them, no sun, no land, no rays. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "clouds_day_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/clouds_day_b.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long, loose band of high evening clouds: drifting rows of small sculpted rounded puffs and a few longer flat wisps, lit peach and gold underneath with lilac and rose tops, thinning out toward both ends, which do not touch the edges of the picture, painted with crisp-edged gouache strokes. Only the clouds, on a fully transparent background: no sky colour behind or between them, no sun, no land. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "far_hills_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/far_hills_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long range of distant wooded hills in strict side view across the whole width of the picture: two or three overlapping rounded ridges densely covered in forest, like the blue-green wooded hills at the right of the first reference image, the nearer ridge a richer teal-green, the furthest a soft violet-blue; warm peach-gold evening light catches the tree crowns along the crests, and the treetops are still painted as small rounded brush marks. The hills stand on a flat level base along the bottom edge. It is far away: a little bluer, hazier and lower in contrast than the near scenery and simpler in detail, but still rich in colour, not pale or washed out, with warm evening light catching its upper edges. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3840,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "far_falls",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/far_falls.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a wooded ridge in the distance with a tall rocky cliff in its middle, down which one thin bright waterfall drops in a long white ribbon into a misty forested valley, like the waterfall at the right of the first reference image: dense rounded forest crowns on top of and around the cliff, warm golden light on the cliff top and the crowns, blue-green and teal shade lower down. The ridge slopes down toward the left and right ends of the picture. It stands on a flat level base along the bottom edge. It is far away: a little bluer, hazier and lower in contrast than the near scenery and simpler in detail, but still rich in colour, not pale or washed out, with warm evening light catching its upper edges. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_forest_deep",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_forest_deep.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the deep forest behind the clearing, as a dense wall in the middle distance across the whole width of the picture: many tall old trunks of different thickness at irregular spacing, hanging lianas and vines, moss and ivy on the trunks, great masses of foliage, all in rich deep emerald, teal-green and blue-green shade, with warm golden patches of sunlight on leaves and bark high up and a few soft glowing gaps. At the very top the canopy has a ragged edge with a few holes; above the canopy and in those holes there is nothing (fully transparent). Like the dense forest behind the plane and the walkway in the first reference image, but with no aeroplane, no parachute, no walkway and no platform. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_forest_grove",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_forest_grove.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one GROVE of the deep forest in the middle distance, as a separate group of trees in strict side view: a dense cluster of tall old trunks of different thickness with hanging lianas, moss and ivy, great masses of foliage above them, all in rich deep emerald, teal-green and blue-green shade with warm golden patches of sunlight on the crowns and a few lit trunks. In the middle of the group the trees are tallest and densest; toward the left and right ends they thin out, the last trunks and bushes standing apart and lower, ending well inside the picture with nothing beyond them. Its top is the irregular rounded line of the tree crowns, with nothing (fully transparent) above and between them. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_trunk_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_trunk_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only ONE colossal ancient forest tree in strict side view, like the giant trunks in the first reference image, standing from the bottom edge of the picture up past the top edge, which cuts it off: huge buttress roots flaring out at its foot like walls, deeply furrowed warm red-brown bark, thick cushions of moss, ivy climbing it, long vines and lianas hanging down from above. Warm golden light rakes down its right side; its left side is in cool teal-green shade. It stands straight; high up one thick limb reaches out to the left, draped with moss and hanging vines. It is a single tree with nothing around it: no other trees, no ground beyond its roots. IMPORTANT for the game: the bottom fifth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 3072
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_trunk_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_trunk_b.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only ONE colossal ancient forest tree in strict side view, like the giant trunks in the first reference image, standing from the bottom edge of the picture up past the top edge, which cuts it off: huge buttress roots flaring out at its foot like walls, deeply furrowed warm red-brown bark, thick cushions of moss, ivy climbing it, long vines and lianas hanging down from above. Warm golden light rakes down its right side; its left side is in cool teal-green shade. It leans slightly to the right and high up forks into two great limbs; a dark hollow opens low between two buttress roots. It is a single tree with nothing around it: no other trees, no ground beyond its roots. IMPORTANT for the game: the bottom fifth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 3072
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_plane",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_plane.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the overgrown wreck of an old twin-engine cargo aeroplane caught high in the trees, in strict side view, like the wrecked plane in the first reference image: a long rounded riveted aluminium fuselage with its paint faded to silver-grey, sage and teal and streaked with rust, a row of dark round-cornered windows and a broken glazed nose, tilted a little nose-down to the left; one wing with two radial engines and bent three-bladed propellers, the wing broken and hanging at a steep angle; ivy, moss and long vines growing all over it. It is wedged between two colossal mossy tree trunks that stand at the left and right edges of the picture, rising from the bottom edge to the top edge, and great mossy branches hold it up; the fuselage's belly is about one third of the way up the picture. Torn parachute canopies of faded cream and teal silk panels hang snagged in the branches above the plane, their cords trailing. Between the trunks, below the plane and above the branches, the background is fully transparent. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_canopy",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_canopy.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a band of the high forest canopy hanging down from the top edge of the picture, across the whole width: great clumps of leaves in rich greens, sunlit gold-green on top and deep teal in the shade beneath, thick mossy branches, long lianas and vines dangling down at different lengths, and two or three torn scraps of cream-and-teal parachute silk caught in the branches with trailing cords. The top of the foliage is cut off cleanly by the straight top edge of the picture; its lower edge is ragged and irregular, hanging lower in places. Everything below the foliage is empty and fully transparent: no sky, no trunks, no ground. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_roots",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_roots.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long low band of the forest floor's edge just behind the path, across the whole width of the picture: big gnarled buttress roots snaking along, mossy boulders, ferns, broad-leaved undergrowth and fallen leaves at uneven heights, rising higher in two or three places. It stands just behind the play lane, in shade: painted in deep cool colours (dark teal-green, moss green, violet-grey, dark brown), a step darker, softer and lower in contrast than the brightly lit path in front of it, with only a thin warm rim of light on its upper edges; no bright highlights, no yellow, orange, coral or blue-grey. Its top edge is irregular and soft, never a flat surface or a ledge. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_trunk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_trunk.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the lower part of ONE colossal tree trunk standing close behind the play lane, in strict side view, from the bottom edge of the picture up past the top edge, which cuts it off: an enormous column of deeply furrowed bark with great buttress roots flaring at its foot, thick moss and ivy, a few hanging vines. It is in deep cool shade: dark red-brown and indigo-brown bark with teal-green moss, only a thin warm golden rim of light along its right edge. Nothing around it. IMPORTANT for the game: the bottom fifth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 3072
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "ground_path",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/ground_path.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the GROUND of the play lane as a very wide strip of the warm earthy forest path the characters run on, like the path in the first reference image, seen from the side and a little above. The top fifth of the picture is the far edge of the path: a soft dark fringe of moss, small ferns and roots in shade. Below it the path itself: packed earth in warm red-brown, sienna and soft umber (not yellow), with flat mossy stepping stones, small roots crossing it, fallen leaves and pools of dappled golden sunlight; it is brightest just below that far edge, where the characters walk, and comes toward the viewer getting darker and cooler, until the bottom edge is in deep indigo-brown shadow. The texture is even from the left edge to the right edge, with no single large objects, no bright column of reflection and nothing that points left or right, so the strip can be repeated side by side. Nothing stands on it: no plants standing up, no crates, no posts, no logs, no people. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "fg_leaves_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/fg_leaves_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one big clump of broad jungle leaves and a fern rising from the bottom edge, seen in strict side view very close to the camera, like the dark leaves in the bottom corners of the first reference image; it is wider than it is tall. The shape is low and wide: everything stays in the bottom part of the picture, nothing rises up tall, and it ends inside the picture with a little empty margin on the left and right. It is very close to the camera and in deep shadow: dark indigo-brown and deep green, almost a silhouette but still painted with its form, with only a thin warm golden rim light along its upper edges, in simple bold shapes (it will be blurred). It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "fg_root",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/fg_root.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light. The SECOND is the game's first keyframe, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, glowing amber-gold light, and a lilac, rose and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one big gnarled mossy tree root arching low along the bottom of the picture, seen in strict side view very close to the camera, like the roots in the bottom right corner of the first reference image. The shape is low and wide: everything stays in the bottom part of the picture, nothing rises up tall, and it ends inside the picture with a little empty margin on the left and right. It is very close to the camera and in deep shadow: dark indigo-brown and deep green, almost a silhouette but still painted with its form, with only a thin warm golden rim light along its upper edges, in simple bold shapes (it will be blurred). It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents (rust on old metal).",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "play_trunk_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/play_trunk_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light, with colossal mossy tree trunks. The SECOND is the game's first keyframe, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, a little amber-gold light. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only ONE colossal ancient forest tree trunk in strict side view, seen straight on and filling the picture's width, like the giant trunks in the first reference image: great buttress roots flare out at its foot and meet the straight bottom edge of the picture, where they are cut off along the ground line; from the roots the trunk rises as a huge straight column about two thirds of the picture's width up past the top edge, which cuts it off. Deeply furrowed dark red-brown bark in emerald-brown shade, thick cushions of moss, climbing ivy and a few hanging vines; only a thin warm rim of light on its right edge. Its roots spread wide and low on both sides. The upper half of the trunk is a plain, even column of bark of the same width all the way up, with no branches, no fork, no hollow and no fungus. Beside the trunk there is NOTHING: fully transparent; no other trees, no ground beyond its roots. IMPORTANT for the game: this picture stands directly behind the platforms and the running and jumping characters, at every height, so ALL of it is quiet: soft even light in cool shade, a step darker, cooler and lower in contrast than the characters and platforms that will be drawn in front of it, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours. Shade, not fog: no mist, no haze, no pale or milky wash. Still richly painted, with full detail and texture, just calm in value. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png",
+    "@art-src/bg/v2/near_trunk.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 3840
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "play_trunk_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/play_trunk_b.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this level: an ancient forest in rich late-afternoon light, with colossal mossy tree trunks. The SECOND is the game's first keyframe, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the FOREST: deep emerald and teal-green shade, warm red-brown bark, moss in rich greens, a little amber-gold light. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only ONE colossal ancient forest tree trunk in strict side view, seen straight on and filling the picture's width, like the giant trunks in the first reference image: great buttress roots flare out at its foot and meet the straight bottom edge of the picture, where they are cut off along the ground line; from the roots the trunk rises as a huge straight column about two thirds of the picture's width up past the top edge, which cuts it off. Deeply furrowed dark red-brown bark in emerald-brown shade, thick cushions of moss, climbing ivy and a few hanging vines; only a thin warm rim of light on its right edge. Its roots are gnarled and tall, with a dark gap between two of them, and more ivy climbs its left side. The upper half of the trunk is a plain, even column of bark of the same width all the way up, with no branches, no fork, no hollow and no fungus. Beside the trunk there is NOTHING: fully transparent; no other trees, no ground beyond its roots. IMPORTANT for the game: this picture stands directly behind the platforms and the running and jumping characters, at every height, so ALL of it is quiet: soft even light in cool shade, a step darker, cooler and lower in contrast than the characters and platforms that will be drawn in front of it, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours. Shade, not fog: no mist, no haze, no pale or milky wash. Still richly painted, with full detail and texture, just calm in value. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In this forest, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@concept/01-keyframe.png",
+    "@art-src/bg/v2/mid_trunk_b.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 3840
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ }
+]

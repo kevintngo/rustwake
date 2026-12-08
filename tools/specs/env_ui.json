@@ -1,0 +1,218 @@
+[
+ {
+  "name": "buttons_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/buttons_a.png",
+  "input": {
+   "prompt": "Draw a sheet of exactly 6 game buttons in a grid of 3 columns and 2 rows. Top row, left to right: (1) JUMP: a bold upward-pointing chevron; (2) ROLL: a thick curved arrow sweeping around in a forward somersault curve; (3) GRENADE: a classic pineapple hand grenade with its lever and ring. Bottom row, left to right: (4) FIRE: a crosshair (a circle with four short ticks and a centre dot); (5) PAUSE: two upright rounded bars; (6) PLAY: one rounded triangle pointing right. Each button is a round painted steel button seen perfectly flat and straight-on: a thick bevelled ring of riveted gunmetal-blue steel with chipped paint and a warm coral rim highlight on its upper right, around a slightly domed face of weathered dark teal-slate painted steel; on the face, one big, bold, simple pictogram painted in warm cream with a dark indigo-brown ink outline, filling about half of the face and instantly readable at a small size. All buttons are exactly the same size and design apart from the pictogram, in the ink-and-gouache style of the reference, evenly spaced in a tidy grid with wide empty gaps, none touching. No letters, no words, no numbers anywhere, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1920,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "buttons_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/buttons_b.png",
+  "input": {
+   "prompt": "Draw a sheet of exactly 6 game buttons in a grid of 3 columns and 2 rows. Top row, left to right: (1) RESTART: a thick circular arrow going round almost a full turn; (2) SOUND ON: a loudspeaker with two curved sound waves; (3) SOUND OFF: the same loudspeaker with no waves, crossed out by one bold diagonal coral-red stroke. Bottom row, left to right: (4) AUTO-FIRE ON: a crosshair surrounded by a circular arrow going round it; (5) AUTO-FIRE OFF: the same crosshair with circular arrow, crossed out by one bold diagonal coral-red stroke; (6) a plain button with an empty face and no pictogram. Each button is a round painted steel button seen perfectly flat and straight-on: a thick bevelled ring of riveted gunmetal-blue steel with chipped paint and a warm coral rim highlight on its upper right, around a slightly domed face of weathered dark teal-slate painted steel; on the face, one big, bold, simple pictogram painted in warm cream with a dark indigo-brown ink outline, filling about half of the face and instantly readable at a small size. All buttons are exactly the same size and design apart from the pictogram, in the ink-and-gouache style of the reference, evenly spaced in a tidy grid with wide empty gaps, none touching. No letters, no words, no numbers anywhere, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1920,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "stick",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/stick.png",
+  "input": {
+   "prompt": "Draw exactly 2 separate interface pieces side by side with a wide gap, both seen perfectly flat and straight-on. Left: a joystick base: a wide shallow round dish of riveted gunmetal-blue painted steel with a bevelled rim, a slightly darker recessed centre, and four small cream arrow notches pointing up, down, left and right just inside the rim. Right: a joystick knob, about half the width of the base: a chunky round domed knob of weathered dark teal-slate painted steel with a ring of rivets, a cream highlight on its upper right and a coral rim light. Painted in the ink-and-gouache style of the reference with deep indigo-brown ink outlines. No letters, no numbers, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "deck_panel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/deck_panel.png",
+  "input": {
+   "prompt": "Draw a wide rectangular panel of riveted steel plate filling the entire picture edge to edge, seen perfectly flat and straight-on, for the control area of a game: several overlapping weathered steel plates in dark teal-slate and gunmetal blue with rows of round rivets along the seams, chipped paint, soft rust blooms, a few scratches and a faint warm coral light along the top edge, which has a thicker riveted edge strip. Calm and fairly dark in the middle so buttons stand out on it. The plates and seams run evenly from left to right so the panel can be repeated side by side. Painted in the ink-and-gouache style of the reference. No letters, no numbers, no symbols, no buttons.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "icons_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/icons_a.png",
+  "input": {
+   "prompt": "Draw a sheet of exactly 8 game interface icons in a grid of 4 columns and 2 rows. Top row, left to right: (1) a full heart, plump and glossy coral-red; (2) an empty heart: the same heart shape as a dark hollow outline with a dim slate-grey inside; (3) a classic olive-green pineapple hand grenade; (4) a big bold arrow pointing RIGHT, warm gold-yellow with a coral shadow. Bottom row, left to right, each weapon lying horizontal and pointing RIGHT: (5) the heroine's carbine from the reference sheet: an M4-style carbine with a grenade-launcher tube under its barrel; (6) a heavy machine gun with a long barrel, a bipod and an ammunition belt; (7) a pump shotgun; (8) a stubby single-shot grenade launcher with a fat short barrel. Each icon is a chunky, simple, instantly readable emblem painted in the ink-and-gouache style of the reference: opaque gouache colours with one crisp shadow tone and a small cream highlight, and a bold deep indigo-brown brush-pen outline, so it reads at a small size on any background. All icons are about the same size, centred in their grid cells, evenly spaced with wide empty gaps, none touching. No letters, no words, no numbers, no circles or frames around the icons, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "icons_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/icons_b.png",
+  "input": {
+   "prompt": "Draw a sheet of exactly 6 game interface icons in a grid of 3 columns and 2 rows. Top row, left to right: (1) a brass stopwatch with a winding crown; (2) a thick rope tied in a big knot; (3) a coral-red heart with a jagged crack running down its middle. Bottom row, left to right: (4) two stacked bold upward chevrons with a small flame on top, gold and coral; (5) a round brass medal with an embossed five-pointed star hanging from a short plain teal ribbon; (6) the same medal again. Each icon is a chunky, simple, instantly readable emblem painted in the ink-and-gouache style of the reference: opaque gouache colours with one crisp shadow tone and a small cream highlight, and a bold deep indigo-brown brush-pen outline, so it reads at a small size on any background. All icons are about the same size, centred in their grid cells, evenly spaced with wide empty gaps, none touching. No letters, no words, no numbers, no circles or frames around the icons, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_wide_shore",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_wide_v2.png",
+  "input": {
+   "prompt": "Keep this painting exactly as it is, with the same composition, heroine, colours, light and brushwork. Change only the distant ships and cranes on the horizon: remove every mast, aerial, radar, spar, pole and thin vertical line from the ships' superstructures and decks, so each ship has only plain blocky deck houses and short square funnels. The cranes keep their jibs and grab buckets. Also make sure the little lights strung on the scaffolding are plain bare bulbs on a wire. No text, no lettering, no flags, no birds.",
+   "image_urls": [
+    "@art-src/ui/title_wide.png"
+   ],
+   "image_size": {
+    "width": 2560,
+    "height": 1440
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_tall_shore",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_tall_v2.png",
+  "input": {
+   "prompt": "Keep this painting exactly as it is, with the same composition, heroine, colours, light and brushwork. Change only the distant ships and cranes on the horizon: remove every mast, aerial, radar, spar, pole and thin vertical line from the ships' superstructures and decks, so each ship has only plain blocky deck houses and short square funnels. The cranes keep their jibs and grab buckets. Also make sure the little lights strung on the scaffolding are plain bare bulbs on a wire. No text, no lettering, no flags, no birds.",
+   "image_urls": [
+    "@art-src/ui/title_tall.png"
+   ],
+   "image_size": {
+    "width": 1440,
+    "height": 2560
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_wide_v1",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_wide.png",
+  "input": {
+   "prompt": "Recompose the FIRST image (the game's keyframe) as a calm, heroic 16:9 title painting for the game. The shipbreaking shore at golden hour: the towering cut-open rusted hull with its ribs and scaffolding on the left, the glittering sea, the hazy blue far wrecks and cranes and the low sun on the right under a tall sky of coral and gold cumulus. The heroine from the SECOND image (sand-tan helmet with brass goggles, mustard-yellow field jacket, long tattered coral-red scarf blowing in the wind, olive trousers, carbine held across her chest) stands confidently on a low heap of scrap in the lower left third, seen from the side, looking out to the right toward the sea. No enemies. The upper middle of the picture is open sky with soft clouds, and the lower middle and lower right are a calm stretch of wet reflective sand with little detail, so an icon button can sit there. Keep exactly the same hand-painted ink-and-gouache technique, palette and golden-hour light as the reference keyframe. It is a pure painting: no lettering, no logo, no text, no numbers, no interface, no flags, no birds or other animals.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 2560,
+    "height": 1440
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_tall_v1",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_tall.png",
+  "input": {
+   "prompt": "Recompose the FIRST image (the game's keyframe) as a calm, heroic tall 9:16 title painting for the game. The shipbreaking shore at golden hour: the towering cut-open rusted hull with its ribs and scaffolding rising up the left side, the glittering sea and the low sun on the right with hazy blue far wrecks and cranes on the horizon, and a tall sky of coral and gold cumulus filling the upper half. The heroine from the SECOND image (sand-tan helmet with brass goggles, mustard-yellow field jacket, long tattered coral-red scarf blowing in the wind, olive trousers, carbine held across her chest) stands confidently on a low heap of scrap a little below the middle, seen from the side, looking out to the right toward the sea. No enemies. The top quarter is calm open sky, and the bottom fifth is a calm stretch of wet reflective sand with little detail, so an icon button can sit there. Keep exactly the same hand-painted ink-and-gouache technique, palette and golden-hour light as the reference keyframe. It is a pure painting: no lettering, no logo, no text, no numbers, no interface, no flags, no birds or other animals.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 1440,
+    "height": 2560
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_wide",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_wide_forest.png",
+  "input": {
+   "prompt": "Paint a calm, heroic 16:9 title painting for the game at the edge of the forest of the FIRST image: huge mossy trunks and soft golden light shafts on the left, the forest opening on the right onto a wide misty valley of pale blue-green hills under a soft afternoon sky with a few cumulus clouds. In the lower left third the heroine from the SECOND image (sand-tan helmet with brass goggles, mustard-yellow field jacket, long tattered coral-red scarf blowing in the wind, olive trousers, carbine held across her chest) stands confidently on a low mossy rock on the pale sandy path, seen from the side, looking out to the right. Far behind her, small in the misty middle distance on the path, three soldiers of the enemy brigade exactly as in the FIRST image: squat figures in muted, slightly worn steel blue-grey bucket helmets and chest plates with a bone-white stripe, round cyan-green goggles, brown fatigues; one carries a tall steel blue-grey shield. The upper middle of the picture is open sky and soft foliage, and the lower middle and lower right are a calm stretch of the pale sandy path with little detail, so an icon button can sit there. Paint it exactly in the technique, calm and light of the FIRST image: opaque gouache with soft visible brush strokes, big simple shapes, soft mist, muted harmonious greens and warm golden afternoon light, low contrast in the background. It is a pure painting: no lettering, no logo, no text, no numbers, no interface, no flags, no insignia. Absolutely no animals, no birds, no insects, no fire, no lanterns.",
+   "image_urls": [
+    "@concept/05-forest-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 2560,
+    "height": 1440
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "title_tall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/ui/title_tall_forest.png",
+  "input": {
+   "prompt": "Paint a calm, heroic tall 9:16 title painting for the game at the edge of the forest of the FIRST image: huge mossy trunks rising up the left side, soft golden light shafts, a leafy canopy across the top, and on the right a glimpse of a misty valley of pale blue-green hills. A little below the middle the heroine from the SECOND image (sand-tan helmet with brass goggles, mustard-yellow field jacket, long tattered coral-red scarf blowing in the wind, olive trousers, carbine held across her chest) stands confidently on a low mossy rock on the pale sandy path, seen from the side, looking out to the right. Far behind her, small in the misty middle distance on the path, three soldiers of the enemy brigade exactly as in the FIRST image: squat figures in muted, slightly worn steel blue-grey bucket helmets and chest plates with a bone-white stripe, round cyan-green goggles, brown fatigues; one carries a tall steel blue-grey shield. The top quarter is calm soft foliage and sky, and the bottom fifth is a calm stretch of the pale sandy path with little detail, so an icon button can sit there. Paint it exactly in the technique, calm and light of the FIRST image: opaque gouache with soft visible brush strokes, big simple shapes, soft mist, muted harmonious greens and warm golden afternoon light, low contrast in the background. It is a pure painting: no lettering, no logo, no text, no numbers, no interface, no flags, no insignia. Absolutely no animals, no birds, no insects, no fire, no lanterns.",
+   "image_urls": [
+    "@concept/05-forest-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 1440,
+    "height": 2560
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

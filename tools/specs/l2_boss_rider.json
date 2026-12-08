@@ -1,0 +1,23 @@
+[
+ {
+  "name": "rifleman_rope",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/boss/rifleman_rope.gif",
+  "input": {
+   "prompt": "Using the RIFLEMAN, figure 1 (far left) of the FIRST reference image (the line-up sheet): a stocky enemy soldier with a dented oxide-red steel bucket helmet with ONE bone-white painted stripe down its middle, a matching oxide-red steel chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a chunky cartoon AK-style rifle with a wooden stock and a curved magazine, draw a hand-drawn cel animation: 4 frames. Strict SIDE view (profile) facing RIGHT. He SLIDES DOWN a thick, twisted hemp ROPE that hangs perfectly straight and vertical through the whole picture, from the top edge to the bottom edge, in exactly the same place on every frame. Both gloved hands grip the rope one above the other just above his head, his arms bent, and he clamps the rope between the insides of his boots, knees bent, his body hanging just beside the rope so the rope runs through his hands and down between his boots. His rifle is slung across his back on its strap. A looping 4-frame slide: his hands slip and re-grip, his legs clamp and loosen, his body sways a little and the rope stays still; the figure stays at the same height in the picture on every frame (the game moves him down). No ground, no motion lines. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the oxide-red paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, the rope running from the top edge to the bottom edge. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png",
+    "@art-src/chars/anchors/rifleman.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 4,
+   "frame_duration_ms": 90
+  }
+ }
+]

@@ -1,0 +1,190 @@
+{
+ "version": 1,
+ "_doc": "Level 2 (CANYON CONVOY) runtime look, same schema as src/data/look.json (read by src/view/look.ts). Midday canyon: the play band is in cool mauve shade (L 34-38, a* +10..+16, b* -2..-6), so the cast takes a warm cream key rim (x1.4 in view.ts, at most 0.6) and a faint warm ambient; far layers a faint blue-violet haze (multiply). `backdrop` is the deep fill under the ground strips (the road's bottom rows); look.ts does not read it yet (parallax.ts BACKDROP names zones A-E only).",
+ "zones": {
+  "2A": {
+   "ambient": {
+    "color": "#fff0dc",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#ffe0aa",
+    "alpha": 0.38
+   },
+   "fog": {
+    "sky": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c4cce8",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#e6d4dc",
+     "k": 0.04
+    }
+   },
+   "shadow": {
+    "color": "#1c1230",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#f4e2c8",
+    "k": 0.06
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.24,
+   "backdrop": {
+    "color": "#422d41"
+   }
+  },
+  "2B": {
+   "ambient": {
+    "color": "#fff0dc",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#ffdca4",
+    "alpha": 0.4
+   },
+   "fog": {
+    "sky": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c0cae8",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#e4d2dc",
+     "k": 0.04
+    }
+   },
+   "shadow": {
+    "color": "#1c1230",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#f4e0c4",
+    "k": 0.06
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.22,
+   "backdrop": {
+    "color": "#38243a"
+   }
+  },
+  "2C": {
+   "ambient": {
+    "color": "#ffeed8",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#ffd8a0",
+    "alpha": 0.42
+   },
+   "fog": {
+    "sky": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c0c8e8",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#e2d0dc",
+     "k": 0.05
+    }
+   },
+   "shadow": {
+    "color": "#1e1232",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#f4dcc0",
+    "k": 0.06
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.26,
+   "backdrop": {
+    "color": "#38243a"
+   }
+  },
+  "2D": {
+   "ambient": {
+    "color": "#ffecd4",
+    "k": 0.07
+   },
+   "rim": {
+    "color": "#ffd49c",
+    "alpha": 0.42
+   },
+   "fog": {
+    "sky": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#d0e4f0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c0c6e6",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#e0ccd8",
+     "k": 0.05
+    }
+   },
+   "shadow": {
+    "color": "#201234",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#f4d8bc",
+    "k": 0.06
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.28,
+   "backdrop": {
+    "color": "#38243a"
+   }
+  }
+ }
+}

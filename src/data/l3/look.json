@@ -1,0 +1,218 @@
+{
+ "version": 1,
+ "_doc": "Level 3 (STORM HARBOUR) runtime look, same schema as src/data/look.json (read by src/view/look.ts). Night in a storm: the band behind the cast is painted a clear step darker than the cast and greyed (L* ~13-20 on the docks and the deck, 20+ under the army's blue at 36; inside a floodlight pool at most 28 and amber), so every zone gives the cast a strong PALE rim (alpha 0.6: x1.4 in view.ts, capped at 0.6) and a faint cool storm ambient. 3A, 3C and 3D: a pale warm white rim (the docks' and the deck's floodlights); 3B: a pale cool white (the flight sky is a step lighter, L* 24-30 in the lane, so dark things read as silhouettes). Far layers take a slate haze (multiply); the ship's near layer (3C/3D midships and bridge) a trace of it. `backdrop` is the deep fill under the paintings. 3D `dawn`: the look the view eases to with the dawn sky after the boss (a warmer, softer rim and ambient, less vignette); look.ts does not read it yet.",
+ "zones": {
+  "3A": {
+   "ambient": {
+    "color": "#c8d4e4",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#f6eedc",
+    "alpha": 0.6
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#8a9ab8",
+     "k": 0.1
+    },
+    "mid": {
+     "color": "#b4bccc",
+     "k": 0.04
+    }
+   },
+   "shadow": {
+    "color": "#060a12",
+    "alpha": 0.55
+   },
+   "grade": {
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "gamma": [
+     1,
+     1,
+     1
+    ],
+    "gain": [
+     1,
+     1,
+     1
+    ],
+    "sat": 1.0
+   },
+   "vignette": 0.3,
+   "backdrop": "#0c1820"
+  },
+  "3B": {
+   "ambient": {
+    "color": "#c4d0e4",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#e8eef8",
+    "alpha": 0.6
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#8494b4",
+     "k": 0.1
+    },
+    "mid": {
+     "color": "#b0b8cc",
+     "k": 0.04
+    }
+   },
+   "shadow": {
+    "color": "#060a12",
+    "alpha": 0.55
+   },
+   "grade": {
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "gamma": [
+     1,
+     1,
+     1
+    ],
+    "gain": [
+     1,
+     1,
+     1
+    ],
+    "sat": 1.0
+   },
+   "vignette": 0.28,
+   "backdrop": "#0a161e"
+  },
+  "3C": {
+   "ambient": {
+    "color": "#c8d4e4",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#f6eedc",
+    "alpha": 0.6
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "near": {
+     "color": "#b8c0d0",
+     "k": 0.03
+    }
+   },
+   "shadow": {
+    "color": "#060a12",
+    "alpha": 0.55
+   },
+   "grade": {
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "gamma": [
+     1,
+     1,
+     1
+    ],
+    "gain": [
+     1,
+     1,
+     1
+    ],
+    "sat": 1.0
+   },
+   "vignette": 0.3,
+   "backdrop": "#0c1820"
+  },
+  "3D": {
+   "ambient": {
+    "color": "#c8d4e4",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#f6eedc",
+    "alpha": 0.6
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#ffffff",
+     "k": 0.0
+    },
+    "near": {
+     "color": "#b8c0d0",
+     "k": 0.03
+    }
+   },
+   "shadow": {
+    "color": "#060a12",
+    "alpha": 0.55
+   },
+   "grade": {
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "gamma": [
+     1,
+     1,
+     1
+    ],
+    "gain": [
+     1,
+     1,
+     1
+    ],
+    "sat": 1.0
+   },
+   "vignette": 0.3,
+   "backdrop": "#0c1820",
+   "dawn": {
+    "ambient": {
+     "color": "#ecdccc",
+     "k": 0.08
+    },
+    "rim": {
+     "color": "#fff2dc",
+     "alpha": 0.5
+    },
+    "vignette": 0.2,
+    "backdrop": "#1a2430"
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "name": "l2_pillbox_base",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/pillbox_base.png",
+  "input": {
+   "prompt": "Draw the PILLBOX of the FIRST reference image (the model sheet): a long, low, heavy bunker of stacked fat sandbags held in by thick timber corner posts and beams, with a perfectly FLAT roof of thick timber planks whose top edge is one straight level line, a flush square trapdoor hatch with an iron ring set into the roof left of centre, and a long, narrow firing slit framed in timber across the right half of the front wall with the dark barrel of a machine gun poking out of it to the right and a pair of glowing cyan-green goggles glinting in the dark of the slit, as one clean game sprite, Strict SIDE view (profile) facing RIGHT, exactly the bunker of the second reference image (cut from the model sheet): the same design, proportions, colours and finish, but a little more compact: exactly 2.1 times as wide as it is tall (ground to roof top), with the firing slit at two thirds of its height; the roof's top edge is ONE straight, level line along its whole length with nothing standing on it, its top seen as a thin strip of planks. The trapdoor hatch is shut and flush with the roof. Only the bunker and the glint of the goggles in the slit: no ground, no cast shadow, no smoke, no muzzle flash, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/pillbox_sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_mortar_wall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_wall.png",
+  "input": {
+   "prompt": "Draw the mortar trooper's LOW WALL from the FIRST reference image (the model sheet), as one clean game sprite: a long, low wall of cut sandstone blocks, four blocks long and two blocks high, topped with a row of fat sand-khaki sandbags; exactly TWICE as wide as it is tall; its top fairly level. Warm cream and pale terracotta sandstone with cool violet shade, the sandbags a dusty sand-khaki. Drawn as a hand-inked animation cel in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool violet shadow, lovingly drawn wear, dents and dust. Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/wall_sheet.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_proj_mortar",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/proj_mortar.png",
+  "input": {
+   "prompt": "A single fat, blunt, finless cartoon SHELL for a stubby little field gun, lying horizontally and pointing RIGHT, like the round-nosed shells in the soldier's canvas bag on the reference sheet: a stubby dark olive-drab steel body about one and two-thirds times as long as it is wide, a ROUNDED BLUNT brass nose cap on the right end, a flat, slightly narrower base on the left end with a brass band, one bone-white painted band round its middle, a few rivets. No fins, no tail, no cone, no point, no nozzle, no flame, no smoke, no motion lines. Drawn as a hand-inked animation cel in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool violet shadow, lovingly drawn wear, dents and dust. Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 640
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l2_biker_wheel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_wheel.png",
+  "input": {
+   "prompt": "One wheel of the army motorbike in the reference sheet, seen exactly from the side so it is a perfect circle: a fat, dark brown-black knobbly rubber tyre with a bold, chunky tread of big square blocks all round its edge and a worn sidewall, on a plain pressed-steel disc wheel painted steel blue-grey with a domed brass hub cap and five bolts round it, one chipped bone-white mark on the disc so its turning reads, dust in the tread. Drawn as a hand-inked animation cel in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool violet shadow, lovingly drawn wear, dents and dust. Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

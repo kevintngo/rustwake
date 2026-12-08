@@ -1,0 +1,47 @@
+[
+ {
+  "name": "sfx_bike_engine_1",
+  "out": "art-src/audio/sfx/bike_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small fat-tyred three-wheeled motor buggy cruising at one constant speed, a buzzy single-cylinder motor held at a steady throttle with chunky tyres rolling on dirt, no revving, no gear changes, constant volume, continuous, machine only, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.6,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_vbomb_drop_1",
+  "out": "art-src/audio/sfx/vbomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a cartoon falling bomb whistle: one loud clear whistling tone sliding down from high to low as a heavy bomb drops, starting with a single quick metal clack of a release latch, no explosion, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.7,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vulture_death_1",
+  "out": "art-src/audio/sfx/vulture_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big helicopter going down: its engine coughs and the turbine whine winds down lower and lower in pitch as it spins, then one big heavy crash and boom, then scrap metal pieces clattering down and settling, cartoon arcade action game, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.6,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bomb_drop_1",
+  "out": "art-src/audio/sfx/bomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a short cartoon falling bomb whistle: one quick clear whistling tone sliding down from high to low as a small bomb drops away, no explosion, very short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.7,
+   "output_format": "mp3_44100_128"
+  }
+ }
+]

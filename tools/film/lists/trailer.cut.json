@@ -1,0 +1,112 @@
+{
+ "shots": "film/shots/trailer",
+ "size": [
+  1920,
+  1080
+ ],
+ "music": [
+  {
+   "file": "public/assets/audio/music/level.mp3",
+   "bpm": 75,
+   "first": 0.775,
+   "from": 27,
+   "beats": 68
+  }
+ ],
+ "edit": [
+  {
+   "shot": "01_rocket",
+   "beats": 2,
+   "first": 12
+  },
+  {
+   "shot": "02_para",
+   "beats": 3,
+   "first": 12
+  },
+  {
+   "shot": "03_boat",
+   "beats": 5,
+   "first": 12
+  },
+  {
+   "shot": "04_breaker",
+   "beats": 6,
+   "first": 12
+  },
+  {
+   "shot": "05_pillbox",
+   "beats": 3,
+   "first": 12
+  },
+  {
+   "shot": "06_jeep",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "07_leap",
+   "beats": 5,
+   "first": 12
+  },
+  {
+   "shot": "08_dud",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "09_vulture",
+   "beats": 3,
+   "first": 12
+  },
+  {
+   "shot": "10_docks",
+   "beats": 3,
+   "first": 12
+  },
+  {
+   "shot": "11_takeoff",
+   "beats": 5,
+   "first": 12
+  },
+  {
+   "shot": "12_roll",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "13_bomb",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "14_skid",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "15_salvo",
+   "beats": 4,
+   "first": 12
+  },
+  {
+   "shot": "16_anvil",
+   "beats": 9,
+   "first": 12
+  }
+ ],
+ "sfx": {
+  "under": -9,
+  "trim": 18,
+  "lid": -2,
+  "level": 0,
+  "skip": [],
+  "width": 1
+ },
+ "tail": 0.8,
+ "music_end": {
+  "at": 54.75,
+  "fade": 0.45
+ },
+ "lufs": -14
+}

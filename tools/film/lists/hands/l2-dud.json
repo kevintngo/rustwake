@@ -1,0 +1,9 @@
+[
+ { "mx": -1, "hold": ["auto"], "x": 468.1 },
+ { "mx": 1, "t": 0.04 },
+ { "mx": 0, "hold": ["auto"], "until": "dud/vbomb" },
+ { "mx": 1, "hold": ["auto"], "x": 471.45 },
+ { "mx": 1, "hold": ["auto"], "tap": ["rollPressed"], "t": 0.3 },
+ { "mx": 0, "hold": ["auto"], "t": 0.5 },
+ { "bot": true }
+]

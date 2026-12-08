@@ -1,0 +1,184 @@
+[
+ {
+  "name": "fx2_fire_blast",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/fire_blast.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A FUEL-TANK FIREBALL on the ground that plays once over 8 frames: a heavy, ROLLING ball of burning fuel, redder, rounder, taller and slower than a grenade blast. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. Frame 1: a squat, bright yellow-white flash bulging up from a point on the ground line, as wide as it is tall. Frame 2: a fat ROUND ball of flame rolls up off the ground on a short thick stem of fire: a yellow-white heart, a deep orange body and crimson-red outer curls, with a few burning droplets of fuel flung out sideways in arcs. Frame 3: the fireball at its biggest: a big rolling round ball of curling orange and crimson flame, a little taller than wide, filling the upper two thirds of the frame, its underside tucking in like a mushroom cap above a thick stem of fire, and a low wide skirt of flame spreading along the ground at its foot. Frame 4: the ball keeps rolling upward, its curls turning over; deep crimson flame tongues tipped with small pale warm-grey puffs; burning droplets fall. Frame 5: the ball breaks into separate rising orange and crimson curls and light grey puffs; small flames lick along the ground at the base. Frame 6: a few rising pale grey puffs with orange edges high up, and a low row of small flames on the ground. Frames 7 and 8: thin light grey wisps rising and fading high up, and a low ragged row of small flame tongues still burning on the ground line. All smoke is LIGHT warm grey: pale cream-grey puffs with a cream-lit upper left and a slightly darker warm-grey underside, small and separate, breaking up into thin curling wisps. There is NEVER a big dark smoke cloud, never a black or brown blob. Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_air.png",
+    "@art-src/fx2/ref/ref_ground.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_ground_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/ground_fire.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A LOW PATCH OF BURNING SPILT FUEL on the ground, a looping animation of 8 frames. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. A long, low, ragged row of flickering flame tongues rising from a flat strip along the ground line, about two and a half times as wide as it is tall, filling the middle two thirds of the frame from left to right: a narrow yellow-white base hugging the ground, orange tongues of different heights above it, crimson tips that pinch off into small separate flame licks. Each frame the tongues change shape and height, sway and lick upward, the tallest tongue travelling along the row. The overall size and position stay the same on every frame, so the 8 frames loop seamlessly, frame 8 flowing straight back into frame 1. No wood, no logs, no sticks, no stones, no pot, no smoke: only flames on bare flat ground. Not a campfire. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_flame.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_vehicle_blast",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/vehicle_blast.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A light armoured VEHICLE blowing up, shown as the explosion alone (no vehicle is drawn), playing once over 8 frames: a CHAIN OF SEVERAL POPS, not one single blast. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. Frame 1: a small sharp yellow-white flash pops low on the ground line LEFT of centre. Frame 2: that pop swells into a small round orange fireball while a second, bigger white-yellow flash bursts at the centre. Frame 3: the BIG BLAST: a wide, tall dome of yellow, orange and red fire with a white-hot core across the whole middle, flinging up a loose rubber-tyred WHEEL with a steel hub spinning high to the upper right, two bent steel panels painted slate blue-grey, a bent bumper, bolts and chunks out to both sides. Frame 4: a third pop bursts at the RIGHT side, while the main fire rolls up into a big rounded fiery cap edged with small light warm-grey puffs; the wheel and the panels fly at their highest. Frame 5: the fire dies into orange curls inside rising LIGHT warm-grey puffs; panels tumble down; the wheel starts to fall. Frame 6: light grey puffs rising and thinning with a few orange tongues low on the ground; the wheel bounces near the ground at the right; panels lie at the base. Frames 7 and 8: rising pale grey wisps and small flames low on the ground among a few scattered panels and the wheel lying on its side, almost gone. All smoke is LIGHT warm grey: pale cream-grey puffs with a cream-lit upper left and a slightly darker warm-grey underside, small and separate, breaking up into thin curling wisps. There is NEVER a big dark smoke cloud, never a black or brown blob. Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_big.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_airburst",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/airburst.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A SMALL MID-AIR BURST, as when a small engine sputters and pops in the air, centred in the frame, playing once over 8 frames. It is small and quick, NOT a big fireball. Frame 1: a sharp white-yellow flash: a small, flat, four-pointed burst. Frame 2: a compact, lumpy ball of orange fire with a white core, about a third of the frame wide, already wrapping itself in a puff of warm grey smoke whose outer edge is a DARK sooty charcoal-brown rim. Frame 3: the puff at its biggest, about half the frame wide: a round, lumpy cloud of warm grey smoke with a dark sooty rim and a few orange flame licks inside, two small bent metal scraps, a snapped strap and a few sparks flung out. Frame 4: the puff opens into a loose ring of grey puffs with dark edges, a hole in the middle; the scraps start to fall. Frames 5 to 7: the puffs break into small dark-edged curls and wisps that drift apart and sink, the scraps falling below. Frame 8: two or three faint wisps. Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_air.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_water_plume",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/water_plume.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A TALL WATER PLUME, as when a shell plunges into a river, playing once over 8 frames. An invisible flat water line runs straight across the frame one eighth of the way up from the bottom edge, and the effect rises from that line, centred left to right: nothing is ever drawn below it. Frame 1: a flat, wide ring of white foam bursts on the line with a short white spike in the middle. Frame 2: a narrow column of white and pale aqua water shoots straight up to half the frame's height, with a rounded white foam head. Frame 3: the column at its tallest, reaching almost to the top of the frame, about a quarter as wide as it is tall, crowned with a ragged white spray head and droplets, with a wide skirt of white foam and spray at its base. Frame 4: the top of the column bursts outward into a crown of spray and big round droplets that start to fall to both sides; the column thins. Frame 5: the column collapses into falling curtains of water and droplets arcing down on both sides. Frames 6 and 7: a low mound of foam and splash on the line, the last droplets falling, rings of ripples. Frame 8: a flat ring of foam and ripples on the line, almost gone. White, cream and pale aqua water with deep teal shading shapes and ink lines, crisp cel shapes. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_splash.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_dirt_burst",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/dirt_burst.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: An EARTH BURST, as when a buried mine or a shell throws up a fountain of soil, playing once over 8 frames. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. Almost no fire: it is a geyser of dirt. Frame 1: a small, sharp, low yellow-white flash on the ground line. Frame 2: a tight V-shaped fountain of dark brown soil, clods and pebbles erupts up and out from that point, with a small orange flash at its root. Frame 3: the fountain at its tallest, taller than wide: a fan of dark earth clods, stones and torn tufts of grass flying up and out in arcs, while a low ring of tan dust rolls out along the ground at its foot. Frame 4: the clods reach the top of their arcs and fall outward to both sides; the column of earth opens and thins; tan dust puffs billow at the base. Frame 5: clods raining down on both sides in a loose curtain of falling soil, tan dust puffs on the ground. Frames 6 and 7: the last clods and pebbles falling, low tan dust puffs thinning into wisps. Frame 8: a few pebbles on the line and one faint dust wisp. Earthy browns, light tan dust and a little olive grass; the dust is light tan, never a dark cloud. Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_ground.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_shock_ring",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/shock_ring.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A FLAT SHOCKWAVE RING OF DUST racing outward along the ground after a blast, seen from the side at a low angle, centred in the frame, playing once over 8 frames. It is VERY FLAT: a ring lying on the ground, drawn as a long thin horizontal ellipse, never more than one eighth as tall as it is wide. Frame 1: a small, bright cream-white flat ellipse ring at the centre, a quarter of the frame wide. Frame 2: the ring races outward: a thin flat ellipse half the frame wide, its edge a crisp band of pale tan dust curls with a cream-white leading edge, empty in the middle. Frame 3: wider, three quarters of the frame, its two ends rolling up into small curling dust crests. Frame 4: almost the full width of the frame, the dust band breaking into separate curls along its length. Frames 5 and 6: the full width, the ring now a dotted line of small rolling dust curls along the ellipse, thinning. Frames 7 and 8: only a few faint flat wisps along the ellipse, almost gone. Pale tan, cream and light warm-grey dust; flat in every frame, never a dome, never a cloud, never a halo. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_dust.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_smoke_column",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/smoke_column.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A COLUMN OF LIGHT SMOKE rising from a burning wreck, playing once over 12 frames. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. The smoke is LIGHT warm grey and pale cream, made of separate rounded puffs with cream-lit upper left sides and slightly darker warm-grey undersides, outlined with a thin warm-grey ink line. Frame 1: a few small puffs pushing up from a narrow base on the ground line with a little orange flame at the very bottom. Frames 2 to 4: a column of rounded puffs climbs, each puff higher and a bit larger, the column leaning slightly to the right as it rises. Frames 5 to 7: the column reaches near the top of the frame, about a third as wide as it is tall; the upper puffs swell and open into curls; the lowest puffs thin. Frames 8 to 10: the column breaks up from the bottom: separate puffs drift upward, holes open in them, and they turn into long thin curling wisps leaning to the right. Frames 11 and 12: only a few thin pale wisps high up, fading to almost nothing. Never dark, never black or brown, never one solid blob: light, airy, broken into puffs and wisps. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_puff.png",
+    "@art-src/fx2/ref/ref_big.png"
+   ],
+   "image_size": {
+    "width": 768,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 12,
+   "frame_duration_ms": 90,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_spark_shower",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/spark_shower_v2.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A JET OF GRINDING SPARKS spitting out to ONE side from a point where hot steel is struck, like the sparks from a grinding wheel or a cutting torch, playing once over 8 frames. The point of impact is at the centre of the frame and ALL the sparks fly out to the RIGHT and DOWNWARD in a narrow cone: nothing goes up, nothing goes to the left. Frame 1: a small white-hot flash at the centre. Frame 2: a dense narrow jet of about thirty short white-yellow spark dashes streaks from the centre to the right and a little down, in a tight cone. Frame 3: the jet is longer; the far sparks start to curve downward under gravity, a few bounce. Frames 4 to 6: the sparks arc down in a loose curtain toward the lower right of the frame, turning orange and then dull red, with a few round molten droplets; small new sparks still spit from the centre; fewer each frame. Frames 7 and 8: a few dull red sparks falling at the lower right, almost gone. Each spark is a short thick cartoon dash with a white core and an orange ink edge. One-sided and lopsided: never radial, never round, never symmetric, never a fountain. Not a firework, not a starburst in the sky, not a shooting star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ }
+]

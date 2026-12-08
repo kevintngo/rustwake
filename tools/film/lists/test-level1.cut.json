@@ -1,0 +1,15 @@
+{
+  "shots": "film/shots/test-level1",
+  "music": [{ "file": "public/assets/audio/music/boss.mp3", "bpm": 85, "first": 0.350, "from": 16, "beats": 28 }],
+  "edit": [
+    { "shot": "drums", "beats": 4, "first": 45 },
+    { "shot": "para_hops", "beats": 5, "first": 100 },
+    { "shot": "boat_wreck", "beats": 3, "first": 48 },
+    { "shot": "dud_kick", "beats": 2, "first": 0 },
+    { "shot": "boss_blast", "beats": 3, "first": 6 },
+    { "shot": "boss_fight", "beats": 4, "first": 6 },
+    { "shot": "boss_death", "beats": 7, "first": 6 }
+  ],
+  "sfx": { "under": -4 },
+  "music_end": { "at": 19.6, "fade": 0.16 }
+}

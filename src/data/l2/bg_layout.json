@@ -1,0 +1,846 @@
+{
+ "_doc": "Level 2 (CANYON CONVOY) background layout. Same schema as src/data/bg_layout.json: per zone a list of BgPlace rows {name, at, x0?, x1?, p?, flip?, zones}, drawn in this order inside each layer. `at` is the camera-centre x at which the piece is centred; rows with no x0/x1 and tile 'repeat' or 'mirror' cover for ever. NEW tile mode 'repeat' (bg.json): the picture's right edge runs on into its left edge; draw copies side by side, never mirrored; on a repeat row `at` sets the phase: copy 0's left edge is at the screen centre when camX = at (layer x of the tiles = (k * width) + at * p), so pieces at the same parallax can be set on chosen spots of the tile. STREAM (zones 2C and 2D, where the trucks hold still and the canyon streams past at 9 u/s): `stream: true` = the row scrolls with the stream: use camX + S in place of camX for it, S = the distance the stream has run (9 u/s while the convoy rolls, easing to 0 at the end); a repeat tile then tiles for ever, and a single piece with `every: D` comes round again every D units of S (first at camX + S = at). `stream: false` (the sky) = it does not stream. `arrive: {run, dx}` = THE GATE: not drawn until the stream starts to slow for the end; it then rides in with the stream and comes to rest, centred dx units right of the camera centre in its layer, exactly when the stream stops after its last `run` units. `state: 'open'` rows swap to the named open picture when the gate opens. Play pieces (layer 'play', p 1) stand in the lane; their walkable tops are in bg.json `deck` ([[x0, x1, y], ...], units from the piece's centre / the road).",
+ "version": 1,
+ "level": 2,
+ "zones": {
+  "2A": {
+   "x0": 0,
+   "x1": 70
+  },
+  "2B": {
+   "x0": 70,
+   "x1": 430
+  },
+  "2C": {
+   "x0": 430,
+   "x1": 520
+  },
+  "2D": {
+   "x0": 520,
+   "x1": 600
+  }
+ },
+ "stream": {
+  "zones": [
+   "2C",
+   "2D"
+  ],
+  "speed": 9.0
+ },
+ "2A": [
+  {
+   "name": "l2_sky",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_ground_quarry",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_clouds_a",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_clouds_b",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_far_mesas",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_far_rim",
+   "at": 0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_wall",
+   "at": -69.533,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_mid_quarry",
+   "at": 21.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_mid_crusher",
+   "at": 42.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_mid_crane",
+   "at": 58.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_near_1",
+   "at": 13.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_near_6",
+   "at": 47.5,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_near_4",
+   "at": 52.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_near_3",
+   "at": 68.5,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_play_cliff",
+   "at": 6.5,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_play_bench",
+   "at": 30.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 17.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg_4",
+   "at": 37.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg_2",
+   "at": 55.0,
+   "flip": true,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_1",
+   "at": 3.0,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_2",
+   "at": 23.9,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_3",
+   "at": 35.85,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 46.0,
+   "flip": true,
+   "zones": [
+    "2A"
+   ]
+  },
+  {
+   "name": "l2_fg2_3",
+   "at": 67.0,
+   "flip": true,
+   "zones": [
+    "2A"
+   ]
+  }
+ ],
+ "2B": [
+  {
+   "name": "l2_sky",
+   "at": 0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_road",
+   "at": 0,
+   "x0": 0,
+   "x1": 221.5,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_road",
+   "at": 0,
+   "x0": 239.78826,
+   "x1": 440,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_clouds_a",
+   "at": 0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_clouds_b",
+   "at": 0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_far_mesas",
+   "at": 0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_far_rim",
+   "at": 0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_wall",
+   "at": -69.533,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_slope",
+   "at": 171.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_bridge",
+   "at": 310.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_slot",
+   "at": 375.1,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_arch",
+   "at": 98.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_hoodoos",
+   "at": 150.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_hoodoos",
+   "at": 268.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_arch",
+   "at": 350.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_mid_hoodoos",
+   "at": 404.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_2",
+   "at": 84.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_4",
+   "at": 118.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_1",
+   "at": 141.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_5",
+   "at": 176.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_3",
+   "at": 210.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_6",
+   "at": 262.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_2",
+   "at": 296.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_5",
+   "at": 331.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_7",
+   "at": 352.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_1",
+   "at": 366.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_4",
+   "at": 398.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_near_5",
+   "at": 414.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_play_ramp",
+   "at": 123.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_play_arch",
+   "at": 252.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_play_ramp_stone",
+   "at": 422.5,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_ground_crack",
+   "at": 228.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_4",
+   "at": 84.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 95.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_2",
+   "at": 106.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 118.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_6",
+   "at": 131.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 145.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_5",
+   "at": 158.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 172.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_2",
+   "at": 186.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_4",
+   "at": 200.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 214.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 226.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_4",
+   "at": 238.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 248.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_6",
+   "at": 258.5,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 274.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_5",
+   "at": 290.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_6",
+   "at": 304.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_2",
+   "at": 318.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 332.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_6",
+   "at": 346.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_6",
+   "at": 359.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_4",
+   "at": 372.0,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_5",
+   "at": 388.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg_2",
+   "at": 404.0,
+   "flip": true,
+   "zones": [
+    "2B"
+   ]
+  },
+  {
+   "name": "l2_fg2_4",
+   "at": 417.0,
+   "zones": [
+    "2B"
+   ]
+  }
+ ],
+ "2C": [
+  {
+   "name": "l2_sky",
+   "at": 0,
+   "zones": [
+    "2C"
+   ],
+   "stream": false
+  },
+  {
+   "name": "l2_road",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_clouds_a",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_clouds_b",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_far_mesas",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_far_rim",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_wall_shade",
+   "at": 0.0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_mid_bridge_s",
+   "at": 635.75,
+   "stream": true,
+   "every": 293.46,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_mid_arch_s",
+   "at": 470.0,
+   "stream": true,
+   "every": 262.0,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_mid_hoodoos_s",
+   "at": 540.0,
+   "stream": true,
+   "every": 334.0,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_near_stream",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  },
+  {
+   "name": "l2_fg_stream",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2C"
+   ]
+  }
+ ],
+ "2D": [
+  {
+   "name": "l2_sky",
+   "at": 0,
+   "zones": [
+    "2D"
+   ],
+   "stream": false
+  },
+  {
+   "name": "l2_road",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_clouds_a",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_clouds_b",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_far_mesas",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_far_rim",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_wall_shade",
+   "at": 0.0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_mid_bridge_s",
+   "at": 635.75,
+   "stream": true,
+   "every": 293.46,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_mid_arch_s",
+   "at": 470.0,
+   "stream": true,
+   "every": 262.0,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_mid_hoodoos_s",
+   "at": 540.0,
+   "stream": true,
+   "every": 334.0,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_near_stream",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_fg_stream",
+   "at": 0,
+   "stream": true,
+   "zones": [
+    "2D"
+   ]
+  },
+  {
+   "name": "l2_mid_gate",
+   "at": 600.0,
+   "arrive": {
+    "run": 40.0,
+    "dx": 2.5
+   },
+   "zones": [
+    "2D"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1171 @@
+{
+ "sky": {
+  "file": "bg/sky.webp",
+  "w": 2048,
+  "h": 2048,
+  "layer": "sky",
+  "units": 13.0,
+  "base": 0.0,
+  "tile": "none",
+  "parallax": 0.0,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "clouds_a": {
+  "file": "bg/clouds_a.webp",
+  "w": 3072,
+  "h": 309,
+  "layer": "clouds",
+  "units": 4.6,
+  "base": 3.0,
+  "tile": "repeat",
+  "parallax": 0.03,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "clouds_b": {
+  "file": "bg/clouds_b.webp",
+  "w": 3072,
+  "h": 275,
+  "layer": "clouds",
+  "units": 2.8,
+  "base": 6.6,
+  "tile": "repeat",
+  "parallax": 0.03,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "sea": {
+  "file": "bg/sea.webp",
+  "w": 3584,
+  "h": 555,
+  "layer": "horizon",
+  "units": 4.65,
+  "base": -2.05,
+  "tile": "none",
+  "parallax": 0.06,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "sunx": 0.6582,
+  "graded": 1
+ },
+ "sun": {
+  "file": "bg/sun.webp",
+  "w": 640,
+  "h": 640,
+  "layer": "horizon",
+  "units": 3.0,
+  "base": 1.279,
+  "tile": "none",
+  "parallax": 0.06,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "sky_day": {
+  "file": "bg/sky_day.webp",
+  "w": 2048,
+  "h": 2048,
+  "layer": "sky",
+  "units": 13.0,
+  "base": 0.0,
+  "tile": "none",
+  "parallax": 0.0,
+  "zones": [
+   "A",
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "clouds_day_a": {
+  "file": "bg/clouds_day_a.webp",
+  "w": 2560,
+  "h": 249,
+  "layer": "clouds",
+  "units": 4.4,
+  "base": 3.6,
+  "tile": "repeat",
+  "parallax": 0.03,
+  "zones": [
+   "A",
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "clouds_day_b": {
+  "file": "bg/clouds_day_b.webp",
+  "w": 2560,
+  "h": 173,
+  "layer": "clouds",
+  "units": 2.6,
+  "base": 7.0,
+  "tile": "repeat",
+  "parallax": 0.03,
+  "zones": [
+   "A",
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_hills_a": {
+  "file": "bg/far_hills_a.webp",
+  "w": 2560,
+  "h": 226,
+  "layer": "far",
+  "units": 3.4,
+  "base": 0.4,
+  "tile": "repeat",
+  "parallax": 0.1,
+  "zones": [
+   "A",
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_falls": {
+  "file": "bg/far_falls.webp",
+  "w": 1338,
+  "h": 506,
+  "layer": "far",
+  "units": 4.6,
+  "base": 0.2,
+  "tile": "none",
+  "parallax": 0.15,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_forest_deep": {
+  "file": "bg/mid_forest_deep.webp",
+  "w": 3072,
+  "h": 767,
+  "layer": "mid",
+  "units": 8.5,
+  "base": -0.3,
+  "tile": "repeat",
+  "parallax": 0.3,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_forest_grove": {
+  "file": "bg/mid_forest_grove.webp",
+  "w": 1784,
+  "h": 1024,
+  "layer": "mid",
+  "units": 8.0,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.3,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_plane": {
+  "file": "bg/mid_plane.webp",
+  "w": 1553,
+  "h": 1024,
+  "layer": "mid",
+  "units": 8.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.42,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_trunk_a": {
+  "file": "bg/mid_trunk_a.webp",
+  "w": 1195,
+  "h": 1792,
+  "layer": "mid",
+  "units": 14.0,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_trunk_b": {
+  "file": "bg/mid_trunk_b.webp",
+  "w": 1201,
+  "h": 1792,
+  "layer": "mid",
+  "units": 14.0,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_canopy": {
+  "file": "bg/mid_canopy.webp",
+  "w": 2716,
+  "h": 307,
+  "layer": "mid",
+  "units": 2.4,
+  "base": 4.6,
+  "tile": "repeat",
+  "parallax": 0.58,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "anchor": "top",
+  "graded": 1
+ },
+ "near_trunk": {
+  "file": "bg/near_trunk.webp",
+  "w": 1055,
+  "h": 2100,
+  "layer": "near",
+  "units": 15.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.9,
+  "zones": [
+   "A",
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_roots": {
+  "file": "bg/near_roots.webp",
+  "w": 2754,
+  "h": 336,
+  "layer": "near",
+  "units": 2.4,
+  "base": -0.2,
+  "tile": "repeat",
+  "parallax": 0.86,
+  "zones": [
+   "A",
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "ground_path": {
+  "file": "bg/ground_path.webp",
+  "w": 4096,
+  "h": 382,
+  "layer": "ground",
+  "units": 3.5,
+  "base": -2.8,
+  "tile": "repeat",
+  "parallax": 1.0,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_leaves_a": {
+  "file": "bg/fg_leaves_a.webp",
+  "w": 1131,
+  "h": 202,
+  "layer": "fg",
+  "units": 1.7,
+  "base": -1.9,
+  "tile": "none",
+  "parallax": 1.4,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_root": {
+  "file": "bg/fg_root.webp",
+  "w": 1046,
+  "h": 167,
+  "layer": "fg",
+  "units": 1.4,
+  "base": -1.6,
+  "tile": "none",
+  "parallax": 1.35,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "shafts": {
+  "file": "bg/shafts.webp",
+  "w": 1024,
+  "h": 1024,
+  "layer": "overlay",
+  "units": 9.0,
+  "base": 0.0,
+  "tile": "none",
+  "parallax": 0.45,
+  "zones": [
+   "A",
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "blend": "add"
+ },
+ "far_gorge": {
+  "file": "bg/far_gorge.webp",
+  "w": 2560,
+  "h": 270,
+  "layer": "far",
+  "units": 4.4,
+  "base": 0.0,
+  "tile": "repeat",
+  "parallax": 0.14,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_cliffs": {
+  "file": "bg/mid_cliffs.webp",
+  "w": 3072,
+  "h": 761,
+  "layer": "mid",
+  "units": 11.0,
+  "base": -0.6,
+  "tile": "repeat",
+  "parallax": 0.3,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_waterfall": {
+  "file": "bg/mid_waterfall.webp",
+  "w": 1406,
+  "h": 973,
+  "layer": "mid",
+  "units": 7.6,
+  "base": 0.7,
+  "tile": "none",
+  "parallax": 0.34,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_bridge": {
+  "file": "bg/mid_bridge.webp",
+  "w": 1953,
+  "h": 1024,
+  "layer": "mid",
+  "units": 8.0,
+  "base": -0.5,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_river": {
+  "file": "bg/mid_river.webp",
+  "w": 2134,
+  "h": 243,
+  "layer": "mid",
+  "units": 1.9,
+  "base": 0.364,
+  "tile": "repeat",
+  "parallax": 0.62,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "foot": 0.56,
+  "graded": 1
+ },
+ "near_rocks": {
+  "file": "bg/near_rocks.webp",
+  "w": 1959,
+  "h": 266,
+  "layer": "near",
+  "units": 1.9,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.86,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "river_back": {
+  "file": "bg/river_back.webp",
+  "w": 1842,
+  "h": 1392,
+  "layer": "ground",
+  "units": 1.5,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "kind": "water_back",
+  "x0": 66.0,
+  "bands": [
+   {
+    "y0": 0,
+    "cell": 110,
+    "frames": 8,
+    "pw": 1842,
+    "width": 30.7,
+    "units": 1.8333,
+    "y": 1.3667,
+    "drift": 0.24,
+    "bob": 0.0,
+    "period": 6.1,
+    "phase": 0.45,
+    "fps": 8
+   },
+   {
+    "y0": 880,
+    "cell": 64,
+    "frames": 8,
+    "pw": 1374,
+    "width": 22.9,
+    "units": 1.0667,
+    "y": 1.5667,
+    "drift": 0.1,
+    "bob": 0.0,
+    "period": 7.0,
+    "phase": 0.0,
+    "fps": 8,
+    "pin": "bank"
+   }
+  ],
+  "run": [
+   58.5,
+   149.5
+  ],
+  "fade": 1.5,
+  "note": "level 1 river (SPEC-V3 V3.23): frame-animated bands stacked top to bottom, drawn by src/view/swell.ts from src/view/geo.ts",
+  "graded": 1
+ },
+ "river_front": {
+  "file": "bg/river_front.webp",
+  "w": 1828,
+  "h": 1608,
+  "layer": "ground",
+  "units": 2.7,
+  "base": -3.0,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "kind": "water",
+  "x0": 66.0,
+  "bands": [
+   {
+    "y0": 0,
+    "cell": 166,
+    "frames": 8,
+    "pw": 1828,
+    "width": 35.1538,
+    "units": 3.1923,
+    "y": 0.2769,
+    "drift": 0.42,
+    "bob": 0.012,
+    "period": 5.3,
+    "phase": 0.7,
+    "fps": 8
+   }
+  ],
+  "waterline": -0.3,
+  "back": "river_back",
+  "cap": {
+   "y0": 1328,
+   "w": 280,
+   "h": 280,
+   "units": 3.6,
+   "top": 0.85,
+   "at": 0.34
+  },
+  "note": "level 1 river (SPEC-V3 V3.23): frame-animated bands stacked top to bottom, drawn by src/view/swell.ts from src/view/geo.ts",
+  "graded": 1
+ },
+ "ground_bank": {
+  "file": "bg/ground_bank.webp",
+  "w": 4096,
+  "h": 401,
+  "layer": "ground",
+  "units": 3.5,
+  "base": -2.8,
+  "tile": "repeat",
+  "parallax": 1.0,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_rocks": {
+  "file": "bg/fg_rocks.webp",
+  "w": 1464,
+  "h": 167,
+  "layer": "fg",
+  "units": 1.4,
+  "base": -1.65,
+  "tile": "none",
+  "parallax": 1.35,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_reeds": {
+  "file": "bg/fg_reeds.webp",
+  "w": 1325,
+  "h": 203,
+  "layer": "fg",
+  "units": 1.7,
+  "base": -1.8,
+  "tile": "none",
+  "parallax": 1.5,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_fort": {
+  "file": "bg/far_fort.webp",
+  "w": 1637,
+  "h": 440,
+  "layer": "far",
+  "units": 4.0,
+  "base": 0.3,
+  "tile": "none",
+  "parallax": 0.15,
+  "zones": [
+   "B",
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_ruin_wall": {
+  "file": "bg/mid_ruin_wall.webp",
+  "w": 3072,
+  "h": 707,
+  "layer": "mid",
+  "units": 10.0,
+  "base": -0.4,
+  "tile": "repeat",
+  "parallax": 0.4,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_ruin_arch": {
+  "file": "bg/mid_ruin_arch.webp",
+  "w": 2130,
+  "h": 1408,
+  "layer": "mid",
+  "units": 11.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_columns": {
+  "file": "bg/near_columns.webp",
+  "w": 979,
+  "h": 308,
+  "layer": "near",
+  "units": 2.2,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.86,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_rubble": {
+  "file": "bg/near_rubble.webp",
+  "w": 2590,
+  "h": 280,
+  "layer": "near",
+  "units": 2.0,
+  "base": -0.3,
+  "tile": "repeat",
+  "parallax": 0.88,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "ground_flagstone": {
+  "file": "bg/ground_flagstone.webp",
+  "w": 4096,
+  "h": 429,
+  "layer": "ground",
+  "units": 3.5,
+  "base": -2.8,
+  "tile": "repeat",
+  "parallax": 1.0,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_rubble": {
+  "file": "bg/fg_rubble.webp",
+  "w": 1225,
+  "h": 167,
+  "layer": "fg",
+  "units": 1.4,
+  "base": -1.6,
+  "tile": "none",
+  "parallax": 1.4,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "sky_gold": {
+  "file": "bg/sky_gold.webp",
+  "w": 2048,
+  "h": 2048,
+  "layer": "sky",
+  "units": 13.0,
+  "base": 0.0,
+  "tile": "none",
+  "parallax": 0.0,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "clouds_gold": {
+  "file": "bg/clouds_gold.webp",
+  "w": 2560,
+  "h": 275,
+  "layer": "clouds",
+  "units": 4.6,
+  "base": 3.4,
+  "tile": "repeat",
+  "parallax": 0.03,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_mountains": {
+  "file": "bg/far_mountains.webp",
+  "w": 2560,
+  "h": 283,
+  "layer": "far",
+  "units": 3.6,
+  "base": 0.6,
+  "tile": "repeat",
+  "parallax": 0.08,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_camp_hills": {
+  "file": "bg/far_camp_hills.webp",
+  "w": 2560,
+  "h": 252,
+  "layer": "far",
+  "units": 2.8,
+  "base": 0.0,
+  "tile": "repeat",
+  "parallax": 0.16,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_terraces": {
+  "file": "bg/mid_terraces.webp",
+  "w": 3072,
+  "h": 669,
+  "layer": "mid",
+  "units": 8.5,
+  "base": -1.4,
+  "tile": "repeat",
+  "parallax": 0.34,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_depot": {
+  "file": "bg/mid_depot.webp",
+  "w": 1782,
+  "h": 845,
+  "layer": "mid",
+  "units": 6.6,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_watchtower": {
+  "file": "bg/mid_watchtower.webp",
+  "w": 922,
+  "h": 1280,
+  "layer": "mid",
+  "units": 10.0,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.45,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_camp": {
+  "file": "bg/near_camp.webp",
+  "w": 1727,
+  "h": 322,
+  "layer": "near",
+  "units": 2.3,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.86,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_posts": {
+  "file": "bg/near_posts.webp",
+  "w": 2782,
+  "h": 280,
+  "layer": "near",
+  "units": 2.0,
+  "base": -0.3,
+  "tile": "repeat",
+  "parallax": 0.88,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "ground_grass": {
+  "file": "bg/ground_grass.webp",
+  "w": 4096,
+  "h": 404,
+  "layer": "ground",
+  "units": 3.5,
+  "base": -2.8,
+  "tile": "repeat",
+  "parallax": 1.0,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_grass": {
+  "file": "bg/fg_grass.webp",
+  "w": 1294,
+  "h": 179,
+  "layer": "fg",
+  "units": 1.5,
+  "base": -1.6,
+  "tile": "none",
+  "parallax": 1.5,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_shipyard": {
+  "file": "bg/far_shipyard.webp",
+  "w": 1046,
+  "h": 176,
+  "layer": "far",
+  "units": 1.6,
+  "base": 2.52,
+  "tile": "none",
+  "parallax": 0.12,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "far_wrecks": {
+  "file": "bg/far_wrecks.webp",
+  "w": 840,
+  "h": 286,
+  "layer": "far",
+  "units": 2.6,
+  "base": 2.5,
+  "tile": "none",
+  "parallax": 0.17,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_hullwall": {
+  "file": "bg/mid_hullwall.webp",
+  "w": 1982,
+  "h": 1152,
+  "layer": "mid",
+  "units": 9.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.42,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_ribcage": {
+  "file": "bg/mid_ribcage.webp",
+  "w": 1965,
+  "h": 1280,
+  "layer": "mid",
+  "units": 10.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.45,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_bow": {
+  "file": "bg/mid_bow.webp",
+  "w": 1179,
+  "h": 1152,
+  "layer": "mid",
+  "units": 9.0,
+  "base": -0.4,
+  "tile": "none",
+  "parallax": 0.48,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_scrap": {
+  "file": "bg/mid_scrap.webp",
+  "w": 1871,
+  "h": 333,
+  "layer": "mid",
+  "units": 2.6,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.56,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_wreckage": {
+  "file": "bg/near_wreckage.webp",
+  "w": 1605,
+  "h": 308,
+  "layer": "near",
+  "units": 2.2,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.86,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "near_pilings": {
+  "file": "bg/near_pilings.webp",
+  "w": 1670,
+  "h": 364,
+  "layer": "near",
+  "units": 2.6,
+  "base": -0.3,
+  "tile": "none",
+  "parallax": 0.88,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "ground_sand": {
+  "file": "bg/ground_sand.webp",
+  "w": 4096,
+  "h": 418,
+  "layer": "ground",
+  "units": 3.5,
+  "base": -2.8,
+  "tile": "repeat",
+  "parallax": 1.0,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_anchor": {
+  "file": "bg/fg_anchor.webp",
+  "w": 830,
+  "h": 204,
+  "layer": "fg",
+  "units": 1.7,
+  "base": -1.85,
+  "tile": "none",
+  "parallax": 1.4,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "fg_chains": {
+  "file": "bg/fg_chains.webp",
+  "w": 1243,
+  "h": 155,
+  "layer": "fg",
+  "units": 1.3,
+  "base": -1.6,
+  "tile": "none",
+  "parallax": 1.45,
+  "zones": [
+   "E"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_bridge_arch": {
+  "file": "bg/mid_bridge_arch.webp",
+  "w": 1233,
+  "h": 819,
+  "layer": "mid",
+  "units": 6.4,
+  "base": 1.0,
+  "tile": "none",
+  "parallax": 0.45,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_stilt_huts": {
+  "file": "bg/mid_stilt_huts.webp",
+  "w": 1451,
+  "h": 717,
+  "layer": "mid",
+  "units": 5.6,
+  "base": 1.1,
+  "tile": "none",
+  "parallax": 0.48,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_steamer": {
+  "file": "bg/mid_steamer.webp",
+  "w": 1117,
+  "h": 538,
+  "layer": "mid",
+  "units": 4.2,
+  "base": 1.2,
+  "tile": "none",
+  "parallax": 0.5,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_reeds": {
+  "file": "bg/mid_reeds.webp",
+  "w": 2482,
+  "h": 282,
+  "layer": "mid",
+  "units": 2.2,
+  "base": 1.3,
+  "tile": "repeat",
+  "parallax": 0.56,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_camp": {
+  "file": "bg/mid_camp.webp",
+  "w": 3072,
+  "h": 310,
+  "layer": "mid",
+  "units": 4.2,
+  "base": -0.3,
+  "tile": "repeat",
+  "parallax": 0.42,
+  "zones": [
+   "D"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "play_trunk_a": {
+  "file": "bg/play_trunk_a.webp",
+  "w": 512,
+  "h": 1536,
+  "layer": "play",
+  "units": 12.0,
+  "base": -0.35,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "vrep": 3.2031,
+  "graded": 1
+ },
+ "play_trunk_b": {
+  "file": "bg/play_trunk_b.webp",
+  "w": 512,
+  "h": 1536,
+  "layer": "play",
+  "units": 12.0,
+  "base": -0.35,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "A"
+  ],
+  "v2": 1,
+  "vrep": 3.2031,
+  "graded": 1
+ },
+ "play_tower": {
+  "file": "bg/play_tower.webp",
+  "w": 1331,
+  "h": 2363,
+  "layer": "play",
+  "units": 18.46,
+  "base": -0.35,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "play_wall": {
+  "file": "bg/play_wall.webp",
+  "w": 1075,
+  "h": 790,
+  "layer": "play",
+  "units": 6.175,
+  "base": -0.35,
+  "tile": "none",
+  "parallax": 1.0,
+  "zones": [
+   "C"
+  ],
+  "v2": 1,
+  "graded": 1
+ },
+ "mid_waterfall_flow": {
+  "file": "bg/mid_waterfall_flow.webp",
+  "w": 364,
+  "h": 360,
+  "layer": "mid",
+  "units": 5.6238,
+  "base": 1.4577,
+  "tile": "none",
+  "parallax": 0.34,
+  "zones": [
+   "B"
+  ],
+  "v2": 1,
+  "graded": 1,
+  "frames": 6,
+  "fps": 8,
+  "note": "the waterfall's falling water (SPEC-V3 V3.23): frames stacked top to bottom, over mid_waterfall"
+ }
+}

@@ -1,0 +1,613 @@
+[
+ {
+  "name": "bazooka_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_hurt.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout. A quick comic flinch that plays once: frame 1 the ready stance, the stovepipe gun resting level on his right shoulder and pointing straight forward, one hand on its pistol grip and the other steadying it, exactly as in the second reference image; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, mouth open in a yelp, his helmet knocked slightly askew; frame 3 he leans back on his heels, wincing; frame 4 he starts to straighten up; frames 5 to 8 he shakes it off and settles back into the ready stance of frame 1. He keeps hold of his stovepipe gun. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "bazooka_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_death.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic slapstick knock-out that plays once and stays inside the frame: frame 1 he is hit and jolts upright; frame 2 his helmet pops off his head and flies up out of the picture (it is not drawn again after frame 2), and the stovepipe gun slides off his shoulder and drops out of the picture (it is not drawn again); frames 3 and 4 he spins half around with arms flailing and topples backward; frames 5 to 8 he lands flat on his back with his boots in the air, then lies there dazed, goggles askew; the last frame holds that pose. Gentle and funny: no blood, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "bazooka_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_bonk.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic stomp knock-out: he has just been stomped on the top of the head from above. Frame 1: he is squashed down, knees buckling, his helmet rammed down over his eyes so the goggles are hidden under its brim (only his chin shows below it), and the stovepipe gun slides off his shoulder and drops out of the picture (it is not drawn again). Frame 2: he drops straight down. Frame 3: he lands sitting down hard on his bottom on the ground, legs stretched out in front of him to the right, arms limp at his sides. Frames 4 to 8: he sits in that same place in the same pose, his helmet rammed down over his eyes so the goggles are hidden under its brim, dazed, his upper body wobbling slowly in a small circle from the waist (head swaying back, to one side, forward, to the other side), a dizzy loop so that frame 8 leads straight back into frame 4. His bottom and legs stay in the same spot on the ground from frame 3 on. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "bazooka_tumble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_tumble.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. He has been kicked and sent flying, drawn IN PLACE (the game moves him): curled up into a tight round ball, knees pulled up to his chest, arms wrapped around his shins, chin tucked, his helmet still on his head, tumbling head over heels. A seamless 8-frame loop of exactly one full turn: the whole curled-up body rotates 45 degrees clockwise per frame (frame 1 head at the top, frame 3 head at the right, frame 5 head at the bottom, frame 7 head at the left), staying exactly the same size and centred on the same point in every frame, so that frame 8 leads straight back into frame 1. His stovepipe gun is gone (not drawn); his satchel stays on his hip. No motion lines, no dust,Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_hurt.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout. A quick comic flinch that plays once: frame 1 the ready stance, the very long scoped rifle held level at waist height in both hands, pointing straight forward, its long barrel reaching far in front of him; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, mouth open in a yelp, his cap knocked slightly askew; frame 3 he leans back on his heels, wincing; frame 4 he starts to straighten up; frames 5 to 8 he shakes it off and settles back into the ready stance of frame 1. He keeps hold of his rifle. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_death.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic slapstick knock-out that plays once and stays inside the frame: frame 1 he is hit and jolts upright; frame 2 his cap pops off his head and flies up out of the picture (it is not drawn again after frame 2), and the rifle flies out of his hands and out of the picture (it is not drawn again); frames 3 and 4 he spins half around with arms flailing and topples backward; frames 5 to 8 he lands flat on his back with his boots in the air, then lies there dazed, goggles askew; the last frame holds that pose. Gentle and funny: no blood, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_bonk.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic stomp knock-out: he has just been stomped on the top of the head from above. Frame 1: he is squashed down, knees buckling, his cap rammed down over his eyes so the goggles are hidden under its peak (only his chin shows below it), and the rifle flies out of his hands and out of the picture (it is not drawn again). Frame 2: he drops straight down. Frame 3: he lands sitting down hard on his bottom on the ground, legs stretched out in front of him to the right, arms limp at his sides. Frames 4 to 8: he sits in that same place in the same pose, his cap rammed down over his eyes so the goggles are hidden under its peak, dazed, his upper body wobbling slowly in a small circle from the waist (head swaying back, to one side, forward, to the other side), a dizzy loop so that frame 8 leads straight back into frame 4. His bottom and legs stay in the same spot on the ground from frame 3 on. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_tumble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_tumble.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. He has been kicked and sent flying, drawn IN PLACE (the game moves him): curled up into a tight round ball, knees pulled up to his chest, arms wrapped around his shins, chin tucked, his cap still on his head, tumbling head over heels. A seamless 8-frame loop of exactly one full turn: the whole curled-up body rotates 45 degrees clockwise per frame (frame 1 head at the top, frame 3 head at the right, frame 5 head at the bottom, frame 7 head at the left), staying exactly the same size and centred on the same point in every frame, so that frame 8 leads straight back into frame 1. His rifle is gone (not drawn); the netting scarf wraps around him. No motion lines, no dust,Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_hurt.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout. A quick comic flinch that plays once: frame 1 the ready stance, the flame-gun wand held forward at waist height in both gauntleted hands, the nozzle pointing straight forward, the dark hose looping from the bottom of the tank on his back to the wand, exactly as in the second reference image; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, mouth open in a yelp, his helmet knocked slightly askew; frame 3 he leans back on his heels, wincing; frame 4 he starts to straighten up; frames 5 to 8 he shakes it off and settles back into the ready stance of frame 1. He keeps hold of his flame-gun wand. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_death.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic slapstick knock-out that plays once and stays inside the frame: frame 1 he is hit and jolts upright; frame 2 his helmet pops off his head and flies up out of the picture (it is not drawn again after frame 2), and the flame-gun wand drops out of his hands and dangles on its hose at his side; frames 3 and 4 he spins half around with arms flailing and topples backward; frames 5 to 8 he lands flat on his back with his boots in the air, then lies there dazed, goggles askew; the last frame holds that pose. Gentle and funny: no blood, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_tumble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_tumble.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. He has been kicked and sent flying, drawn IN PLACE (the game moves him): curled up into a tight round ball, knees pulled up to his chest, arms wrapped around his shins, chin tucked, his helmet still on his head, tumbling head over heels. A seamless 8-frame loop of exactly one full turn: the whole curled-up body rotates 45 degrees clockwise per frame (frame 1 head at the top, frame 3 head at the right, frame 5 head at the bottom, frame 7 head at the left), staying exactly the same size and centred on the same point in every frame, so that frame 8 leads straight back into frame 1. The big fuel tank is still strapped on his back and the hose is wrapped around him; the wand is gone (not drawn). No motion lines, no dust,Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_hurt.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout. A quick comic flinch that plays once: frame 1 the ready stance, the big rotary machine gun held at his hip in both hands, pointing straight forward and level, the brass belt looping from the drum on his back to the gun, exactly as in the second reference image; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, mouth open in a yelp, his helmet knocked slightly askew; frame 3 he leans back on his heels, wincing; frame 4 he starts to straighten up; frames 5 to 8 he shakes it off and settles back into the ready stance of frame 1. He keeps hold of his rotary gun. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "bazooka_walk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_walk.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping walk cycle on the spot (treadmill walk, he stays centred and walks toward the right), a stocky waddling cartoon march, the stovepipe gun resting level on his right shoulder and pointing straight forward, one hand on its pistol grip and the other steadying it, exactly as in the second reference image, the gun bobbing with his steps. A full cycle of 8 different poses: frames 1 to 4 the right foot steps forward (contact, down, passing, up), frames 5 to 8 the left foot steps forward (contact, down, passing, up), with a clear gap between the legs. A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "bazooka_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/bazooka_fire.gif",
+  "input": {
+   "prompt": "Using the BAZOOKA TROOPER, figure 1 (far left) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, carrying a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (NO flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, and a bulging canvas satchel on his hip holding three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, his back foot kept planted in the same spot throughout. He fires the stovepipe gun from one knee, playing once. Frame 1: standing ready, the stovepipe gun resting level on his right shoulder and pointing straight forward, one hand on its pistol grip and the other steadying it, exactly as in the second reference image. Frame 2: he drops down onto one knee, his front foot forward. Frames 3 and 4: kneeling on one knee, he aims the gun perfectly level and straight forward to the right, his goggles pressed to its little sight, braced and leaning into it: a tense held pause (frames 3 and 4 almost the same). Frame 5: the shot: the whole gun kicks back hard with recoil, his shoulders and helmet jolt back and his body rocks back on his heel, mouth open. Frame 6: still rocked back, the gun tipped up a little. Frame 7: he pushes himself back up off his knee. Frame 8: standing ready again exactly as in frame 1. The gun is the same plain straight tube on every frame. No muzzle flash, no smoke, no fire, no projectile, no shell casings. No back-blast. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/bazooka.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_aim",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_aim.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a HELD kneeling aim, looping on the spot. In ALL 8 frames he is kneeling on his back knee with his front foot planted forward and his front elbow resting on his raised front knee, the very long rifle levelled perfectly straight forward to the right at the height of his eyes, the stock tucked into his shoulder and his goggles pressed to the telescopic sight. He never moves the rifle: the barrel stays perfectly level and in exactly the same place on every frame. The only changes are tiny: his back and shoulders rise and fall a little as he breathes, and the tatters of his netting scarf stir in the breeze. His knee and feet never move. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "sniper_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sniper_fire.gif",
+  "input": {
+   "prompt": "Using the SNIPER, figure 2 (second from the left) of the FIRST reference image (the model sheet): a lean enemy soldier in a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a helmet, round brass goggles with glowing cyan-green lenses under the peak over a dark masked face, a ragged sage-and-khaki camouflage-netting scarf draped around his neck and shoulders with tatters hanging down his back, a steel blue-grey chest plate, charcoal-brown fatigues, dark leather webbing with pouches, brown gloves and brown boots, carrying a very long cartoonized bolt-action rifle with a wooden stock and a big telescopic sight, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. One sharp shot that plays once, kneeling on his back knee with his front foot planted forward and his front elbow resting on his raised front knee, the very long rifle levelled perfectly straight forward to the right at the height of his eyes, the stock tucked into his shoulder and his goggles pressed to the telescopic sight, exactly as in the THIRD reference image. Frame 1: the held aim. Frame 2: the shot: the rifle kicks back sharply into his shoulder and the barrel jumps up, his shoulders, head and cap jolt back. Frame 3: the barrel still tipped up a little. Frame 4: the barrel comes back down to level. Frame 5: his rear hand pulls the rifle bolt back. Frame 6: he pushes the bolt forward again. Frames 7 and 8: the held aim exactly as in frame 1. His knee and feet stay in the same spot on every frame. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. The THIRD reference image is an approved frame of this very soldier from another of his animations: match that pose exactly where the description says so. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/sniper.png",
+    "@art-src/cast2/anchors/sniper_fire_third.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_walk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_walk.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping walk cycle on the spot (treadmill walk, he stays centred and walks toward the right), a heavy, waddling cartoon march, the flame-gun wand held forward at waist height in both gauntleted hands, the nozzle pointing straight forward, the dark hose looping from the bottom of the tank on his back to the wand, exactly as in the second reference image, the big fuel tank on his back bobbing with his steps and the apron swinging. A full cycle of 8 different poses: frames 1 to 4 the right foot steps forward (contact, down, passing, up), frames 5 to 8 the left foot steps forward (contact, down, passing, up), with a clear gap between the legs. A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_spray",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_spray.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted wide in the same spot throughout: a HELD spraying pose, looping. In all 8 frames he leans forward into it, front knee bent, the flame-gun wand thrust forward at waist height in both hands, held level and pointing straight forward to the right, the nozzle at the far right. The wand and the dark hose shake and judder with the pressure from frame to frame (small jerks of the nozzle up and down), his arms and shoulders vibrate and the apron flaps a little; his feet and the fuel tank stay in place. Do NOT draw any flame, fire, smoke or spray coming out of the nozzle: the nozzle is empty. A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "flamer_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/flamer_bonk.gif",
+  "input": {
+   "prompt": "Using the FLAMETHROWER TROOPER, figure 3 (in the middle) of the FIRST reference image (the model sheet): a stocky enemy soldier with a dented steel bucket helmet painted a muted steel blue-grey with ONE bone-white painted stripe down its middle, a matching steel blue-grey chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, a quilted fire-proof neck curtain hanging from the back of his helmet, a long rust-brown leather fire-proof apron down to his shins, big padded leather gauntlets, a BIG fuel tank strapped on his back (two tall round-topped olive-drab bottles side by side with brass bands and a brass valve wheel on top), and a thick dark rubber hose looping from the bottom of the tank to a long brass-and-gunmetal flame-gun wand with a perforated nozzle, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic stomp stun: he has just been stomped on the top of the head from above. Frame 1: he is squashed down, knees buckling, his helmet rammed down over his eyes so the goggles are hidden under its brim, the flame-gun wand dropping from his hands to dangle on its hose. Frame 2: he folds forward. Frame 3: he lands kneeling on both knees, bent double forward over his knees with his head hanging low in front, so that the BIG fuel tank on his back is now on top, the highest and most visible part of him, clearly exposed. Frames 4 to 8: he stays kneeling and bent double in that same place, dazed, his head and arms wobbling slowly from side to side and the fuel tank rocking a little on his back, a dizzy loop so that frame 8 leads straight back into frame 4. The wand hangs on its hose at his side. His knees stay in the same spot on the ground from frame 3 on. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Gentle and funny. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/flamer.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "jetpack_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/jetpack_hurt.gif",
+  "input": {
+   "prompt": "Using the FLYING TROOPER, figure 4 (second from the right) of the FIRST reference image (the model sheet): a small enemy soldier in a rounded steel blue-grey helmet with ear flaps and one bone-white stripe, round brass flying goggles with glowing cyan-green lenses over a dark masked face, a brown leather flying jacket with a chest harness, charcoal-brown trousers, brown gloves and boots, a little satchel of three small round olive bombs on his chest, two control handles held in his fists at his sides, and a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, hovering in mid-air with his legs tucked up under him (knees bent, boots together) and his fists gripping the two control handles at his sides. A quick comic flinch in mid-air that plays once: frame 1 the hover; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, mouth open in a yelp, helmet knocked slightly askew, his legs kicking out; frame 3 he tilts back, wincing; frame 4 he starts to right himself; frames 5 to 8 he settles back into the hover of frame 1. He stays in the same place in the frame. Nothing comes out of the fan cans: no air, no flame, no smoke, no motion lines. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/jetpack.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "jetpack_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/jetpack_death.gif",
+  "input": {
+   "prompt": "Using the FLYING TROOPER, figure 4 (second from the right) of the FIRST reference image (the model sheet): a small enemy soldier in a rounded steel blue-grey helmet with ear flaps and one bone-white stripe, round brass flying goggles with glowing cyan-green lenses over a dark masked face, a brown leather flying jacket with a chest harness, charcoal-brown trousers, brown gloves and boots, a little satchel of three small round olive bombs on his chest, two control handles held in his fists at his sides, and a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic knock-out in mid-air, drawn IN PLACE (the game makes him fall), that plays once and stays inside the frame: frame 1 hovering in mid-air with his legs tucked up under him (knees bent, boots together) and his fists gripping the two control handles at his sides; frame 2 he is jolted by a hit, goggles knocked askew, helmet tipped, arms flung up, the control handles let go; frames 3 and 4 he tips backward, arms and legs flailing; frames 5 to 8 he goes limp, slumped with his head lolling, arms and legs dangling loosely, dazed, the fan pack still on his back; the last frame holds that pose. Nothing comes out of the fan cans: no air, no flame, no smoke, no motion lines. Gentle and funny: no blood, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/jetpack.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "jetpack_drop",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/jetpack_drop.gif",
+  "input": {
+   "prompt": "Using the FLYING TROOPER, figure 4 (second from the right) of the FIRST reference image (the model sheet): a small enemy soldier in a rounded steel blue-grey helmet with ear flaps and one bone-white stripe, round brass flying goggles with glowing cyan-green lenses over a dark masked face, a brown leather flying jacket with a chest harness, charcoal-brown trousers, brown gloves and boots, a little satchel of three small round olive bombs on his chest, two control handles held in his fists at his sides, and a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, hovering in mid-air with his legs tucked up under him (knees bent, boots together) and his fists gripping the two control handles at his sides, staying in the same place throughout. He drops a small bomb, playing once. Frame 1: the hover, both fists on the control handles. Frame 2: his front hand lets go and plucks one small round bomb from the satchel on his chest. Frame 3: he holds the bomb up at his shoulder, leaning back a little. Frame 4: the toss: he leans forward and swings that arm down and forward, his hand low in front of his knees, open and EMPTY, the bomb already gone. Frames 5 to 8: he swings back and settles into the hover of frame 1, the fist back on its handle. No bomb is drawn after frame 3, and the satchel keeps its bombs. Nothing comes out of the fan cans: no air, no flame, no smoke, no motion lines. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/jetpack.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "jetpack_spin",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/jetpack_spin.gif",
+  "input": {
+   "prompt": "Using the FLYING TROOPER, figure 4 (second from the right) of the FIRST reference image (the model sheet): a small enemy soldier in a rounded steel blue-grey helmet with ear flaps and one bone-white stripe, round brass flying goggles with glowing cyan-green lenses over a dark masked face, a brown leather flying jacket with a chest harness, charcoal-brown trousers, brown gloves and boots, a little satchel of three small round olive bombs on his chest, two control handles held in his fists at his sides, and a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames), draw a hand-drawn cel animation: 8 frames. Out of control, drawn IN PLACE (the game moves him): his fan pack has failed and he spins round and round in mid-air, head over heels, arms and legs flailing wildly, goggles askew, mouth wide open in a yell, the fan pack still strapped on his back. A seamless 8-frame loop of exactly one full turn: the whole body rotates 45 degrees clockwise per frame (frame 1 head at the top, frame 3 head at the right, frame 5 head at the bottom, frame 7 head at the left), staying exactly the same size and centred on the same point in every frame, so that frame 8 leads straight back into frame 1. No smoke, no flame, no sparks, no motion lines. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/jetpack.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_walk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_walk.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping walk cycle on the spot (treadmill walk, he stays centred and walks toward the right), a slow, ponderous, heavy stomping march, his huge body swaying from side to side, the big rotary machine gun held at his hip in both hands, pointing straight forward and level, the brass belt looping from the drum on his back to the gun, exactly as in the second reference image, the drum on his back bouncing with each step. A full cycle of 8 different poses: frames 1 to 4 the right foot steps forward (contact, down, passing, up), frames 5 to 8 the left foot steps forward (contact, down, passing, up), with a clear gap between the legs. A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_fire.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted wide in the same spot throughout: firing, a HELD juddering loop. In all 8 frames he is braced with his feet planted wide, leaning back a little against the recoil, the rotary gun held at his hip and pointing straight forward to the right, level; the cluster of barrels is a spinning blur (drawn with a few curved smear lines around the barrels), and the gun judders back and forth with recoil, his shoulders, belly and arms shaking, the brass ammunition belt jumping and jiggling. His feet and the drum on his back stay in place. No muzzle flash, no smoke, no fire, no projectile, no shell casings. A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_spinup",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_spinup.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout: spinning up the rotary gun, playing once. Frame 1: standing ready, the big rotary machine gun held at his hip in both hands, pointing straight forward and level, the brass belt looping from the drum on his back to the gun, exactly as in the second reference image. Frames 2 and 3: he plants his feet wider and braces, leaning back a little, gripping the gun hard, the barrel cluster starting to turn. Frames 4 to 6: the barrels turn faster and start to blur, a couple of curved smear lines appear around them, the gun begins to shudder in his hands. Frames 7 and 8: the barrels are a full spinning blur with smear lines and he is braced with his feet planted wide, leaning back a little against the recoil, the rotary gun held at his hip and pointing straight forward to the right, level, exactly the pose of the THIRD reference image. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. The THIRD reference image is an approved frame of this very soldier from another of his animations: match that pose exactly where the description says so. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png",
+    "@art-src/cast2/anchors/heavy_spinup_third.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_vent",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_vent.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, feet planted in the same spot throughout: his gun has overheated, a looping rest. In all 8 frames the rotary gun hangs LOWERED in his hands, its barrels tipped down toward the ground in front of his boots, and he pants heavily: his huge shoulders and chest heave up (frames 1 to 4) and down (frames 5 to 8), his head drooping a little, worn out. Do NOT draw any steam, smoke or glow (the game adds it). A smooth loop. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_bonk.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. Stomped on the top of the head, he is staggered but stays on his feet. Frame 1: he is squashed down, knees buckling, his helmet knocked crooked and tipped down over one goggle. Frames 2 and 3: he staggers one heavy step backward (to the left), arms flung out, the gun swinging up in one hand. Frames 4 to 8: he stands swaying dizzily on that spot with the helmet still askew, the gun hanging low in his hands, his upper body wobbling slowly in a small circle, a dizzy loop so that frame 8 leads straight back into frame 4. He does NOT fall and does NOT sit down. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Gentle and funny. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "heavy_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/heavy_death.gif",
+  "input": {
+   "prompt": "Using the HEAVY GUNNER, figure 5 (far right) of the FIRST reference image (the model sheet): a HUGE barrel-chested enemy soldier with enormous arms, hands and boots, a big dented steel bucket helmet (steel blue-grey with one bone-white stripe), round brass goggles with glowing cyan-green lenses, a riveted steel FACE PLATE covering his mouth and jaw, a steel blue-grey chest plate with one bone-white stripe, charcoal-brown fatigues with rolled sleeves, brown gloves and heavy boots, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle on top) at his hip in both hands, fed by a brass ammunition belt that loops from a big round ammunition drum on his back, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. He topples like a felled tree, playing once and staying inside the frame: frame 1 he is hit and jolts upright, the gun dropping out of his hands; frame 2 he stands stiff as a plank, swaying, his helmet sliding back; frames 3 and 4 he tips over backward, perfectly stiff and straight, like a falling tree; frame 5 he lands flat on his back with a big bounce; frames 6 to 8 he lies flat on his back, stiff, boots in the air, dazed; the last frame holds that pose. Gentle and funny: no blood, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that sprite, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same boots, gloves and gear, the same line weight, level of detail and colours (the steel blue-grey paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets. All his painted steel (helmet, chest plate and any painted kit) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows, exactly as in the reference images; there is NO red or orange paint anywhere on him.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png",
+    "@art-src/cast2/anchors/heavy.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

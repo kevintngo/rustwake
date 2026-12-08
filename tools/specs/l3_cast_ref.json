@@ -1,0 +1,65 @@
+[
+ {
+  "name": "l3_sapper_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/sapper_idle_v2.gif",
+  "input": {
+   "prompt": "Using the SAPPER of the FIRST reference image (the model sheet) (the second figure from the left), an engineer of the army, an ordinary-size soldier: a plain round riveted steel bowl helmet with a short even brim (no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a SHORT PALE BUFF OILSKIN CAPE over his shoulders that ends at his hips (a light, warm sand-buff waxed cloth, glossy with rain), charcoal-brown fatigues, brown gloves and short laced brown boots, and a neat COIL OF PALE BONE-WHITE CORD hung over one shoulder; he carries a small, squat WOODEN BOX by its rope handle in one gloved hand, at arm's length out in front of him, held well away from his body: a little box of pale scrubbed pine planks with dark iron corner brackets, a loop of thick rope on its lid as the handle, and one small round electric lamp in a little brass cage on the lid. Nothing is strapped to his body, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping idle, standing in the same spot throughout, leaning back a little and holding the box out at arm's length in front of him by its rope handle, the box dangling and swaying gently below his hand, his other arm out for balance, shifting his weight nervously from boot to boot and glancing about; the box's little lamp is unlit. A seamless loop. He always holds the box AWAY from his body, by its rope handle, at the end of his straight arm; it never touches his chest and nothing is strapped to him. The SECOND reference image is this very soldier cut from the model sheet and enlarged: draw EXACTLY it, with the same proportions, the same size of the head and helmet relative to the rest, the same gear in the same places and the same colours. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes, lots of lovingly drawn wear and bright wet rain highlights, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no water, no puddles, no rain streaks, no cast shadow, no other characters, no muzzle flash, no sparks, no flames, no smoke, no steam, no gas cloud, no bubbles, no splashes, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering. All painted steel (helmets, the welding mask) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere. A made-up army of no real nation: no gas mask, no badges, no armbands, no collar tabs, no medals, no long coat, nothing strapped to his body.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v2_fix.png",
+    "@art-src/l3/cast/anchors/sapper_v2_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l3_diver_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/diver_idle.gif",
+  "input": {
+   "prompt": "Using the DIVER of the FIRST reference image (the model sheet) (the third figure from the left): a stocky enemy frogman in a tight, dark charcoal rubber diving suit, glossy and wet with bright pale highlights along every edge, a snug rubber hood with one bone-white stripe over the crown, a round BRASS-RIMMED diving mask with glowing cyan-green glass, a breathing set of two short polished BRASS cylinders on his back with a ribbed rubber hose to a brass mouthpiece, a pale canvas belt and chest harness with brass buckles, short rubber boots; his HARPOON GUN has a polished brass barrel and a dark wooden stock and is loaded with a long plain steel harpoon whose short, stubby plain iron head sticks out of the muzzle (no barbs, no fins), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping idle, standing on deck in the same spot throughout, holding the loaded harpoon gun at his hip pointing straight right, breathing through the mouthpiece, dripping, glancing about. A seamless loop. The SECOND reference image is this very frogman cut from the model sheet and enlarged: draw EXACTLY it, with the same proportions, the same size of the head and helmet relative to the rest, the same gear in the same places and the same colours. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes, lots of lovingly drawn wear and bright wet rain highlights, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no water, no puddles, no rain streaks, no cast shadow, no other characters, no muzzle flash, no sparks, no flames, no smoke, no steam, no gas cloud, no bubbles, no splashes, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering. All painted steel (helmets, the welding mask) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v1b_fix.png",
+    "@art-src/l3/cast/anchors/diver_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l3_welder_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/welder_idle.gif",
+  "input": {
+   "prompt": "Using the WELDER of the FIRST reference image (the model sheet) (the big figure on the right): a BIG, broad, heavy enemy trooper with a steel blue-grey bucket helmet with one bone-white stripe and a hinged steel WELDING MASK down over his face with one narrow horizontal eye slit glowing bright cyan-green, a heavy brown LEATHER APRON with brass rivets glossy with rain, thick leather gauntlets, heavy brown boots, and strapped upright on his back a tall cream-white GAS BOTTLE with a polished brass valve and cap whose top stands up behind his head, clearly above his shoulders; a black rubber cable runs from the bottle's valve to the chunky brass-and-black ARC TORCH with a stubby nozzle in his right hand, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT: a looping idle, standing heavily in the same spot throughout, breathing deeply, the arc torch held low in his right hand with its nozzle pointing down and forward, unlit, the cable looping to the bottle, the bottle standing up on his back behind his head. A seamless loop. The SECOND reference image is this very big soldier cut from the model sheet and enlarged: draw EXACTLY it, with the same proportions, the same size of the head and helmet relative to the rest, the same gear in the same places and the same colours. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes, lots of lovingly drawn wear and bright wet rain highlights, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no water, no puddles, no rain streaks, no cast shadow, no other characters, no muzzle flash, no sparks, no flames, no smoke, no steam, no gas cloud, no bubbles, no splashes, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering. All painted steel (helmets, the welding mask) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v1b_fix.png",
+    "@art-src/l3/cast/anchors/welder_sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

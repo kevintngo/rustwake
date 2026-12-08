@@ -1,0 +1,193 @@
+[
+ {
+  "name": "far_fort",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/far_fort.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the distant ruins of an old hill fort on a forested ridge, in strict side view: low broken curtain walls with a few gaps, two squat ruined round towers no taller than they are wide with their tops crumbled away, trees growing out of the walls, dense forest covering the ridge below them; warm golden light on the stones, teal and violet-blue shade. The ridge slopes away toward both ends and stands on a flat level base along the bottom edge. It is far away: a little bluer, hazier and lower in contrast than the near scenery and simpler in detail, but still rich in colour, not pale or washed out, with warm evening light catching its upper edges. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3840,
+    "height": 1536
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_tower",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_tower.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the INSIDE of a huge ruined round stone tower of an old fort, whose front half has collapsed, so that we look straight at the inside of its curved back wall, filling the picture from the bottom edge almost to the top: tiers of round arches, tall arched window openings and a few small square windows rising storey above storey, built of big weathered blocks of warm grey-gold stone; through the openings we see deep green forest crowns and a rose and violet evening sky with peach clouds; thick ivy, hanging vines and the roots of a tree that grows from the wall pour down it; old beam holes and the stubs of fallen floors. The top of the wall is a broken, ragged rim of masonry against the open sky, about one eighth of the way down from the top edge; above the rim there is nothing (fully transparent). Shafts of golden light fall from the open top across the upper wall, while the lower half of the wall is in deep cool violet-grey and teal shade. At the left and right edges of the picture the wall ends in broken, crumbled edges where it once curved toward us; beyond them is nothing (fully transparent). IMPORTANT for the game: the bottom sixth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_ruin_wall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_ruin_wall.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long ruined curtain wall of an old fort in the middle distance, in strict side view across the whole width of the picture: high walls of big weathered grey-gold stone blocks with broken battlements at uneven heights, tall arched window openings showing deep forest and evening sky through them, buttresses, cracks, trees and bushes growing out of the top, curtains of ivy and hanging roots. The warm evening light falls on the upper wall; the lower wall is in deep cool shade. IMPORTANT for the game: the bottom quarter of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "mid_ruin_arch",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/mid_ruin_arch.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a great broken arcade of an old fort, in strict side view: three tall round arches on massive square piers, one arch broken in half with its stones hanging, a toppled column lying at its foot, ivy, roots and a small tree growing from the top; through the arches there is NOTHING: the openings are completely empty and fully transparent. Weathered warm grey-gold stone, golden light on the upper parts, deep cool shade below. IMPORTANT for the game: the bottom fifth of this picture stands directly behind the running characters. Paint that lower part in cool shade: deeper teal-green, blue-green, violet-grey and dark indigo-brown, a little softer and lower in detail and contrast than the rest, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours there. Shade, not fog: no mist, no haze, no pale or milky wash. The strongest warm light, the brightest colours and the finest detail are kept higher up in the picture. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_columns",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_columns.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a low heap of fallen ruins in strict side view: two toppled stone columns lying at angles across each other, broken column drums, a fallen carved capital, square blocks, roots and ivy creeping over them, ferns between them. It stands just behind the play lane, in shade: painted in deep cool colours (dark teal-green, moss green, violet-grey, dark brown), a step darker, softer and lower in contrast than the brightly lit path in front of it, with only a thin warm rim of light on its upper edges; no bright highlights, no yellow, orange, coral or blue-grey. Its top edge is irregular and soft, never a flat surface or a ledge. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "near_rubble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/near_rubble.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a long low band of fallen fort masonry in strict side view across the whole width of the picture: tumbled square blocks and broken stones of different sizes piled unevenly, ivy, roots, ferns and grass growing over them, rising higher in two or three places. It stands just behind the play lane, in shade: painted in deep cool colours (dark teal-green, moss green, violet-grey, dark brown), a step darker, softer and lower in contrast than the brightly lit path in front of it, with only a thin warm rim of light on its upper edges; no bright highlights, no yellow, orange, coral or blue-grey. Its top edge is irregular and soft, never a flat surface or a ledge. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Its left and right ends are cut off by the picture's side edges at about the same height, so the strip can be repeated side by side; nothing large or eye-catching sits at either end. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "ground_flagstone",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/ground_flagstone.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the GROUND of the play lane as a very wide strip of the worn flagstone floor of an old fort, seen from the side and a little above. The top fifth of the picture is the far edge of the floor: a soft dark fringe of moss, ferns and broken stones in shade. Below it the floor itself: big irregular flagstones of warm grey and gold stone, worn smooth, moss and grass in the joints, a few shallow puddles reflecting the warm evening light; it is brightest just below the far edge, where the characters walk, and comes toward the viewer getting darker and cooler, until the bottom edge is in deep violet-indigo shadow. The texture is even from the left edge to the right edge, with no single large objects, no bright column of reflection and nothing that points left or right, so the strip can be repeated side by side. Nothing stands on it: no plants standing up, no crates, no posts, no logs, no people. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "fg_rubble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/fg_rubble.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light. The SECOND is the forest keyframe of the same game, in the same technique. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: warm grey-gold weathered masonry, deep green ivy and moss, violet-grey and teal shadows, golden shafts of light, and a rose, violet and peach evening sky. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only a low heap of fallen square stone blocks and broken stones resting on the bottom edge of the picture, seen in strict side view very close to the camera, with a little ivy. The shape is low and wide: everything stays in the bottom part of the picture, nothing rises up tall, and it ends inside the picture with a little empty margin on the left and right. It is very close to the camera and in deep shadow: dark indigo-brown and deep green, almost a silhouette but still painted with its form, with only a thin warm golden rim light along its upper edges, in simple bold shapes (it will be blurred). It is a clean cut-out on a fully transparent background: it stands on a perfectly straight, level base line along the bottom edge of the picture, where it is cut off cleanly; around it is only empty transparent space: no sky, no clouds, no ground plane, no mist outside its silhouette, no cast shadow, no loose floating bits, nothing else. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "play_tower",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/play_tower.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light, which the player climbs. The SECOND is the forest keyframe of the same game, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: cool grey-violet weathered masonry, deep green ivy and moss, violet-grey and teal shadows, a little warm light at the very top. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only the INNER WALL of a huge ruined round stone tower of an old fort, seen straight on from inside, filling the whole picture: big weathered blocks of grey-violet stone laid in level courses, storey above storey of tall round-arched window openings and a few small square windows (through them we see darker evening sky and dark forest crowns), rows of empty square beam sockets and the broken stubs of old stone corbels where floors once were, cracks and stains, deep green ivy, moss and hanging vines. It is the wall behind the climb in the first reference image, without anything in front of it: no stairs, no slabs, no scaffold, no platforms, no tarp, no crates. The bottom of the wall is cut off by the straight bottom edge of the picture (the floor line). The top of the wall is a broken, ragged rim of masonry against the open sky, about one twentieth of the way down from the top edge; above the rim there is nothing (fully transparent). At the left and right edges of the picture the wall ends in broken, crumbled vertical edges with stones missing; beyond them is nothing (fully transparent). IMPORTANT for the game: this picture stands directly behind the platforms and the running and jumping characters, at every height, so ALL of it is quiet: soft even light in cool shade, a step darker, cooler and lower in contrast than the characters and platforms that will be drawn in front of it, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours. Shade, not fog: no mist, no haze, no pale or milky wash. Still richly painted, with full detail and texture, just calm in value. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/bg/v2/mid_tower.png"
+   ],
+   "image_size": {
+    "width": 2160,
+    "height": 3840
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "play_wall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/bg/v2/play_wall.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this part of the level: the inside of a ruined, overgrown stone fort tower in rich evening light, which the player climbs. The SECOND is the forest keyframe of the same game, in the same technique. The THIRD reference image is a finished piece of this game's background kit: match how it is painted and cut out as a separate layer, but not its subject or its colours. Match their painting technique and their RICHNESS exactly: hand-painted gouache with visible confident brushwork, full saturated colour, a wide value range with deep cool shadows and glowing warm light, and lots of lovingly painted detail that rewards looking. Not pale, not washed out, no milky fog. This piece belongs to the OLD FORT RUINS: cool grey-violet weathered masonry, deep green ivy and moss, violet-grey and teal shadows, a little warm light at the very top. Do NOT copy either image's composition, characters, platforms or foreground: paint only the one parallax layer described here, as a separate piece of background art. Paint only one section of a ruined fort wall in strict side view, seen straight on: big weathered grey-violet stone blocks in level courses, one tall round-arched window opening through which we see darker evening sky and forest crowns, a row of empty square beam sockets and two broken stubs of old stone corbels, deep green ivy pouring down it, moss in the joints. The bottom of the wall is cut off by the straight bottom edge of the picture (the floor line). Its top is a broken, uneven line of crumbled masonry with a few ferns; its left and right ends are broken off irregularly, stepping down; beyond them and above the top there is nothing (fully transparent). IMPORTANT for the game: this picture stands directly behind the platforms and the running and jumping characters, at every height, so ALL of it is quiet: soft even light in cool shade, a step darker, cooler and lower in contrast than the characters and platforms that will be drawn in front of it, with no bright highlights, no sunlit spots, and no mustard yellow, no orange, no coral or red and no blue-grey steel colours. Shade, not fog: no mist, no haze, no pale or milky wash. Still richly painted, with full detail and texture, just calm in value. Nothing in it looks like somewhere to stand: no platforms, no plank walkways, no rope bridges, no ladders, no shelves, no flat ledges, no bracket-fungus shelves. Absolutely none of these anywhere: no people, no soldiers, no characters, no animals of any kind, no birds, no insects, no butterflies, no moths, no bees, no frogs, no fish, no snakes, no lily pads, no flowers, no sunflowers, no campfire, no fire, no smoke, no embers, no lanterns, no lamps, no light bulbs, no bells, no wind chimes, no radios, no telephones, no antennas, no wires, no trains, no rails, no rockets, no lighthouse, no tower blocks, no volcano, no hot-air balloons, no flags, no pennants, no insignia, no emblems, no signs, no text, no letters, no numbers, no symbols. Hand-painted gouache background art for a side-scrolling game, matching the reference keyframe exactly in technique, brushwork, palette and golden-hour light (sun low on the right): coral, gold and peach light, sea-teal and indigo shadows, oxide red and rust. Strict side view with a level horizon, no perspective convergence toward a vanishing point in the middle. No characters, no vehicles in motion, no animals, no birds, no text, no numbers, no flags, no lanterns, no antennas. In these ruins, oxide red and rust appear only as small accents.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/bg/v2/mid_ruin_wall.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2304
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ }
+]

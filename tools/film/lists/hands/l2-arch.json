@@ -1,0 +1,6 @@
+[
+ { "mx": 0, "hold": ["auto"], "until": "arch_warn" },
+ { "mx": 0, "hold": ["down", "auto"], "until": "arch_pass" },
+ { "mx": 0, "hold": ["down", "auto"], "t": 0.35 },
+ { "bot": true }
+]

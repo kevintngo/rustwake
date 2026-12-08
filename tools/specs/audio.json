@@ -1,0 +1,2458 @@
+[
+ {
+  "name": "sfx_shot_carbine_1",
+  "out": "art-src/audio/sfx/shot_carbine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single crisp carbine rifle shot, a sharp bright snappy crack with a tight dry tail, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_carbine_2",
+  "out": "art-src/audio/sfx/shot_carbine_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single crisp carbine rifle shot, a sharp bright snappy crack with a tight dry tail, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_carbine_3",
+  "out": "art-src/audio/sfx/shot_carbine_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single crisp carbine rifle shot, a sharp bright snappy crack with a tight dry tail, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_mg_1",
+  "out": "art-src/audio/sfx/shot_mg_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "one single round from a heavy machine gun, a deep chunky thudding bang with low punch, dry, cartoon arcade action game sound effect, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_mg_2",
+  "out": "art-src/audio/sfx/shot_mg_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "one single round from a heavy machine gun, a deep chunky thudding bang with low punch, dry, cartoon arcade action game sound effect, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_mg_3",
+  "out": "art-src/audio/sfx/shot_mg_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "one single round from a heavy machine gun, a deep chunky thudding bang with low punch, dry, cartoon arcade action game sound effect, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_shotgun_1",
+  "out": "art-src/audio/sfx/shot_shotgun_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fat booming pump-action shotgun blast immediately followed by a quick chunky pump rack, ka-chunk, cartoon arcade action game sound effect, punchy",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_shotgun_2",
+  "out": "art-src/audio/sfx/shot_shotgun_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fat booming pump-action shotgun blast immediately followed by a quick chunky pump rack, ka-chunk, cartoon arcade action game sound effect, punchy",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_launcher_1",
+  "out": "art-src/audio/sfx/shot_launcher_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a grenade launcher tube firing, a hollow deep thoomp like a big cork popping out of a steel pipe, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shot_launcher_2",
+  "out": "art-src/audio/sfx/shot_launcher_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a grenade launcher tube firing, a hollow deep thoomp like a big cork popping out of a steel pipe, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_shot_1",
+  "out": "art-src/audio/sfx/enemy_shot_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slow enemy rifle shot from a few metres away, a round mid-pitched pop-bang with a soft whoosh, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_shot_2",
+  "out": "art-src/audio/sfx/enemy_shot_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slow enemy rifle shot from a few metres away, a round mid-pitched pop-bang with a soft whoosh, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_shot_3",
+  "out": "art-src/audio/sfx/enemy_shot_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slow enemy rifle shot from a few metres away, a round mid-pitched pop-bang with a soft whoosh, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_pistol_1",
+  "out": "art-src/audio/sfx/enemy_pistol_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small pistol shot from a few metres away, a light snappy pop, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_pistol_2",
+  "out": "art-src/audio/sfx/enemy_pistol_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small pistol shot from a few metres away, a light snappy pop, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_nest_burst_1",
+  "out": "art-src/audio/sfx/nest_burst_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy tripod machine gun firing one rapid burst of exactly five rounds, rat-tat-tat-tat-tat, chunky, slightly distant, cartoon arcade action game sound effect",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_nest_burst_2",
+  "out": "art-src/audio/sfx/nest_burst_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy tripod machine gun firing one rapid burst of exactly five rounds, rat-tat-tat-tat-tat, chunky, slightly distant, cartoon arcade action game sound effect",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_body_1",
+  "out": "art-src/audio/sfx/hit_body_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slapstick hit on a padded soldier's jacket, a soft punchy whack and thump with a little cloth rustle, comic, no voice, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_body_2",
+  "out": "art-src/audio/sfx/hit_body_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slapstick hit on a padded soldier's jacket, a soft punchy whack and thump with a little cloth rustle, comic, no voice, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_body_3",
+  "out": "art-src/audio/sfx/hit_body_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a slapstick hit on a padded soldier's jacket, a soft punchy whack and thump with a little cloth rustle, comic, no voice, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_steel_1",
+  "out": "art-src/audio/sfx/hit_steel_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet striking a thick steel plate, a bright metallic ping-clank, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_steel_2",
+  "out": "art-src/audio/sfx/hit_steel_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet striking a thick steel plate, a bright metallic ping-clank, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hit_steel_3",
+  "out": "art-src/audio/sfx/hit_steel_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet striking a thick steel plate, a bright metallic ping-clank, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ricochet_1",
+  "out": "art-src/audio/sfx/ricochet_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet ricocheting off a steel shield, a quick metallic ping then a short zinging whine as it glances away, classic cartoon ricochet, cartoon arcade action game sound effect",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ricochet_2",
+  "out": "art-src/audio/sfx/ricochet_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet ricocheting off a steel shield, a quick metallic ping then a short zinging whine as it glances away, classic cartoon ricochet, cartoon arcade action game sound effect",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ricochet_3",
+  "out": "art-src/audio/sfx/ricochet_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet ricocheting off a steel shield, a quick metallic ping then a short zinging whine as it glances away, classic cartoon ricochet, cartoon arcade action game sound effect",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_explosion_1",
+  "out": "art-src/audio/sfx/explosion_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a punchy arcade action game explosion, a deep boom with a crunchy blast of sand and scrap debris scattering, short tail, dry studio recording",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_explosion_2",
+  "out": "art-src/audio/sfx/explosion_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a punchy arcade action game explosion, a deep boom with a crunchy blast of sand and scrap debris scattering, short tail, dry studio recording",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_explosion_3",
+  "out": "art-src/audio/sfx/explosion_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a punchy arcade action game explosion, a deep boom with a crunchy blast of sand and scrap debris scattering, short tail, dry studio recording",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_explosion_big_1",
+  "out": "art-src/audio/sfx/explosion_big_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge powerful explosion, a massive deep booming blast with a long rumbling roar, then heavy scrap metal debris crashing and clattering down, arcade action game, dry studio recording",
+   "duration_seconds": 2.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_explosion_big_2",
+  "out": "art-src/audio/sfx/explosion_big_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge powerful explosion, a massive deep booming blast with a long rumbling roar, then heavy scrap metal debris crashing and clattering down, arcade action game, dry studio recording",
+   "duration_seconds": 2.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_grenade_throw_1",
+  "out": "art-src/audio/sfx/grenade_throw_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a quick swish of an arm throwing a hand grenade, a short airy whoosh with a cloth flutter, no impact, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_grenade_throw_2",
+  "out": "art-src/audio/sfx/grenade_throw_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a quick swish of an arm throwing a hand grenade, a short airy whoosh with a cloth flutter, no impact, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_grenade_bounce_1",
+  "out": "art-src/audio/sfx/grenade_bounce_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small metal hand grenade landing and bouncing once on hard ground, a dull metallic clunk with a little tink, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_grenade_bounce_2",
+  "out": "art-src/audio/sfx/grenade_bounce_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small metal hand grenade landing and bouncing once on hard ground, a dull metallic clunk with a little tink, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_drum_hit_1",
+  "out": "art-src/audio/sfx/drum_hit_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet hitting an empty steel oil drum, a dull hollow metallic bonk, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_drum_hit_2",
+  "out": "art-src/audio/sfx/drum_hit_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bullet hitting an empty steel oil drum, a dull hollow metallic bonk, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_crate_break_1",
+  "out": "art-src/audio/sfx/crate_break_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a wooden supply crate smashed apart, a cartoon splintering crunch with planks clattering down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_crate_break_2",
+  "out": "art-src/audio/sfx/crate_break_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a wooden supply crate smashed apart, a cartoon splintering crunch with planks clattering down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jump_1",
+  "out": "art-src/audio/sfx/jump_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a quick airy whoosh of a soldier leaping up, a cloth flap and a light jingle of webbing gear, short, no footstep, no voice, dry studio recording",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jump_2",
+  "out": "art-src/audio/sfx/jump_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a quick airy whoosh of a soldier leaping up, a cloth flap and a light jingle of webbing gear, short, no footstep, no voice, dry studio recording",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_land_1",
+  "out": "art-src/audio/sfx/land_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a soldier's boots landing on the ground after a jump, a solid thump with a little rattle of gear, short, no voice",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_land_2",
+  "out": "art-src/audio/sfx/land_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a soldier's boots landing on the ground after a jump, a solid thump with a little rattle of gear, short, no voice",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_roll_1",
+  "out": "art-src/audio/sfx/roll_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fast cloth whoosh and a soft body thud on sand as a soldier tumbles, a rattle of webbing gear, short, no voice, dry studio recording",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_roll_2",
+  "out": "art-src/audio/sfx/roll_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fast cloth whoosh and a soft body thud on sand as a soldier tumbles, a rattle of webbing gear, short, no voice, dry studio recording",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hurt_1",
+  "out": "art-src/audio/sfx/hurt_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a cartoon hit sting, a hollow comic bonk with a quick short grunt from a young woman, 'oof!', slapstick, not painful",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hurt_2",
+  "out": "art-src/audio/sfx/hurt_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a cartoon hit sting, a hollow comic bonk with a quick short grunt from a young woman, 'oof!', slapstick, not painful",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hero_down_1",
+  "out": "art-src/audio/sfx/hero_down_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy comic thud as a soldier is knocked flat, a body flopping down onto sand with a soft clatter of webbing gear and a canteen, no voice, dry studio recording",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_sand_1",
+  "out": "art-src/audio/sfx/step_sand_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on wet sand, a soft squelchy thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_sand_2",
+  "out": "art-src/audio/sfx/step_sand_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on wet sand, a soft squelchy thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_sand_3",
+  "out": "art-src/audio/sfx/step_sand_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on wet sand, a soft squelchy thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_steel_1",
+  "out": "art-src/audio/sfx/step_steel_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a steel deck plate, a hard metallic clank-thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_steel_2",
+  "out": "art-src/audio/sfx/step_steel_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a steel deck plate, a hard metallic clank-thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_steel_3",
+  "out": "art-src/audio/sfx/step_steel_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a steel deck plate, a hard metallic clank-thud, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_wood_1",
+  "out": "art-src/audio/sfx/step_wood_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a thick timber dock plank, a hollow wooden knock, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_wood_2",
+  "out": "art-src/audio/sfx/step_wood_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a thick timber dock plank, a hollow wooden knock, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_step_wood_3",
+  "out": "art-src/audio/sfx/step_wood_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single soldier's boot footstep on a thick timber dock plank, a hollow wooden knock, close, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_pickup_weapon_1",
+  "out": "art-src/audio/sfx/pickup_weapon_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "grabbing a heavy weapon ammunition crate, a chunky metal latch clack and a satisfying gun-cocking rack, ka-chak, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_pickup_item_1",
+  "out": "art-src/audio/sfx/pickup_item_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "picking up a pouch of hand grenades, a quick metallic clink and clack, satisfying, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_heart_1",
+  "out": "art-src/audio/sfx/heart_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "health pickup in an arcade game, a cheerful short rising jingle of three quick bright notes on xylophone and synth brass",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_captive_free_1",
+  "out": "art-src/audio/sfx/captive_free_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a knife slicing through a thick hemp rope, a quick fibrous snap and the loose rope dropping onto sand, short, dry studio recording",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_captive_thanks_1",
+  "out": "art-src/audio/sfx/captive_thanks_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "[cheerful] Thanks, Sarge!",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "stability": 0.4,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_yelp_1",
+  "out": "art-src/audio/sfx/enemy_yelp_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon henchman yelping in surprise as he gets knocked over, a short silly wordless 'whoa-ho!', comic, male, slapstick",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_yelp_2",
+  "out": "art-src/audio/sfx/enemy_yelp_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon henchman yelping in surprise as he gets knocked over, a short silly wordless 'whoa-ho!', comic, male, slapstick",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_yelp_3",
+  "out": "art-src/audio/sfx/enemy_yelp_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon henchman yelping in surprise as he gets knocked over, a short silly wordless 'whoa-ho!', comic, male, slapstick",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_enemy_yelp_4",
+  "out": "art-src/audio/sfx/enemy_yelp_4.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon henchman yelping in surprise as he gets knocked over, a short silly wordless 'whoa-ho!', comic, male, slapstick",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rusher_yell_1",
+  "out": "art-src/audio/sfx/rusher_yell_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon soldier charging in with a short silly wordless battle cry, 'yaaah!', comic, male, slapstick",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rusher_yell_2",
+  "out": "art-src/audio/sfx/rusher_yell_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon soldier charging in with a short silly wordless battle cry, 'yaaah!', comic, male, slapstick",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rusher_yell_3",
+  "out": "art-src/audio/sfx/rusher_yell_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a goofy cartoon soldier charging in with a short silly wordless battle cry, 'yaaah!', comic, male, slapstick",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_canopy_1",
+  "out": "art-src/audio/sfx/canopy_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a parachute canopy snapping open with a big cloth whump and a brief flutter, short",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_engine_1",
+  "out": "art-src/audio/sfx/tank_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge diesel bulldozer tank rumbling at idle inside a steel hangar, a deep chugging engine with steady clanking steel tracks and a grinding chassis, continuous and steady, heavy machinery only, no ambience",
+   "duration_seconds": 5.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_tank_shove_1",
+  "out": "art-src/audio/sfx/tank_shove_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a giant heavy bulldozer pushing a pile of scrap, a deep diesel engine roaring under load, a steel blade scraping and grinding along concrete, metal debris crunching and tumbling, heavy machinery, no ambience",
+   "duration_seconds": 2.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_cannon_1",
+  "out": "art-src/audio/sfx/tank_cannon_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big tank cannon firing, a deep booming cannon blast with a metallic recoil clank, cartoon arcade action game sound effect, short tail",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_cannon_2",
+  "out": "art-src/audio/sfx/tank_cannon_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big tank cannon firing, a deep booming cannon blast with a metallic recoil clank, cartoon arcade action game sound effect, short tail",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_hurt_1",
+  "out": "art-src/audio/sfx/tank_hurt_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy round striking a huge thick steel armour plate, a deep metallic clank-ping with a short rattle, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_hurt_2",
+  "out": "art-src/audio/sfx/tank_hurt_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy round striking a huge thick steel armour plate, a deep metallic clank-ping with a short rattle, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_hurt_3",
+  "out": "art-src/audio/sfx/tank_hurt_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy round striking a huge thick steel armour plate, a deep metallic clank-ping with a short rattle, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_tank_death_1",
+  "out": "art-src/audio/sfx/tank_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge armoured bulldozer breaking down, the engine sputters and coughs, metal panels clang and fall off, then a big rumbling cartoon explosion with scrap metal raining down",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_shell_whistle_1",
+  "out": "art-src/audio/sfx/shell_whistle_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "cartoon falling bomb whistle, one long descending whistling tone from high to low as a shell drops out of the sky, no explosion",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bonk_1",
+  "out": "art-src/audio/sfx/bonk_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "cartoon metal bonk: a boot stomping on an empty steel helmet, a hollow tinny metallic clonk like a mallet hitting an empty steel bucket, short metallic resonance, slapstick, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bonk_2",
+  "out": "art-src/audio/sfx/bonk_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "cartoon metal bonk: a boot stomping on an empty steel helmet, a hollow tinny metallic clonk like a mallet hitting an empty steel bucket, short metallic resonance, slapstick, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bonk_3",
+  "out": "art-src/audio/sfx/bonk_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "cartoon metal bonk: a boot stomping on an empty steel helmet, a hollow tinny metallic clonk like a mallet hitting an empty steel bucket, short metallic resonance, slapstick, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_boing_1",
+  "out": "art-src/audio/sfx/boing_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "trampoline bounce: a body landing on a taut canvas trampoline bed, a deep stretchy fabric thwump as the canvas stretches and springs back up, springy, dry studio recording, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_boing_2",
+  "out": "art-src/audio/sfx/boing_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "trampoline bounce: a body landing on a taut canvas trampoline bed, a deep stretchy fabric thwump as the canvas stretches and springs back up, springy, dry studio recording, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_kick_1",
+  "out": "art-src/audio/sfx/kick_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fast martial arts boot kick, a sharp loud swoosh of a leg cutting through the air instantly followed by a solid punchy thud of the boot connecting, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_kick_2",
+  "out": "art-src/audio/sfx/kick_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fast martial arts boot kick, a sharp loud swoosh of a leg cutting through the air instantly followed by a solid punchy thud of the boot connecting, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_kick_3",
+  "out": "art-src/audio/sfx/kick_3.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fast martial arts boot kick, a sharp loud swoosh of a leg cutting through the air instantly followed by a solid punchy thud of the boot connecting, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_splash_1",
+  "out": "art-src/audio/sfx/splash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a soldier falling into a river, a big heavy water splash with a deep plunge and a short spray of water droplets, no voice, no ambience, dry studio recording, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_splash_2",
+  "out": "art-src/audio/sfx/splash_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a soldier falling into a river, a big heavy water splash with a deep plunge and a short spray of water droplets, no voice, no ambience, dry studio recording, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_pop_1",
+  "out": "art-src/audio/sfx/pop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a parachute canopy bursting: a sharp fast rip of tearing nylon fabric, then a quick flutter of loose cloth, dry studio recording, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_pop_2",
+  "out": "art-src/audio/sfx/pop_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a parachute canopy bursting: a sharp fast rip of tearing nylon fabric, then a quick flutter of loose cloth, dry studio recording, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_crumble_1",
+  "out": "art-src/audio/sfx/crumble_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an old plank and stone ledge breaking under a soldier's weight, a sharp splintering crack of old timber, then broken planks and stone chunks collapsing and clattering down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_crumble_2",
+  "out": "art-src/audio/sfx/crumble_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an old plank and stone ledge breaking under a soldier's weight, a sharp splintering crack of old timber, then broken planks and stone chunks collapsing and clattering down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_dud_thunk_1",
+  "out": "art-src/audio/sfx/dud_thunk_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy steel artillery shell slamming into soft sand without exploding, a deep heavy thud with a crunch of sand, followed by a soft steady hiss of smoke from the smouldering shell, dry studio recording, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_arc_zap_1",
+  "out": "art-src/audio/sfx/arc_zap_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single electric spark discharge from a coil gun, one dry sharp snapping crack of high voltage with a very short crackling electrical tail, mid-high pitched, tight and clean, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_arc_zap_2",
+  "out": "art-src/audio/sfx/arc_zap_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single electric spark discharge from a coil gun, one dry sharp snapping crack of high voltage with a very short crackling electrical tail, mid-high pitched, tight and clean, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rocket_fire_1",
+  "out": "art-src/audio/sfx/rocket_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a recoilless rifle firing: a loud hollow boom with a sharp burst of hissing gas blasting out of the back of the tube, a short whoosh of smoke, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rocket_dud_1",
+  "out": "art-src/audio/sfx/rocket_dud_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy iron artillery shell falling onto rocky ground: a loud dull heavy thud and a dead iron clunk, it rolls to a stop, then a short fizzling hiss of smoke, dry studio recording, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.7,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_sniper_lock_1",
+  "out": "art-src/audio/sfx/sniper_lock_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "two quick dry mechanical clicks of a rifle scope turret being adjusted, tick-tick, tiny hard metal clicks close up, no tone, dry studio recording, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_sniper_shot_1",
+  "out": "art-src/audio/sfx/sniper_shot_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single hard long-range sniper rifle shot, one loud sharp supersonic crack followed by a long thin fading tail, cartoon arcade action game sound effect",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_flame_loop_1",
+  "out": "art-src/audio/sfx/flame_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "the steady roar of a flamethrower jet held wide open, an unbroken roaring rush of burning fuel under pressure, constant volume, no pauses, continuous",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_tank_burst_1",
+  "out": "art-src/audio/sfx/tank_burst_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a fuel tank exploding, a deep heavy WHOOMP of igniting gasoline with a big rushing roar of flame, short tail, cartoon arcade action game sound effect, dry studio recording",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jet_loop_1",
+  "out": "art-src/audio/sfx/jet_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small jet turbine engine running at a steady hover, a high whining turbine with a fast fluttering pulse of exhaust, constant pitch, continuous and steady, machine only, no ambience",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_jet_sputter_1",
+  "out": "art-src/audio/sfx/jet_sputter_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small turbine engine cutting out: its whine coughs and sputters three times, then spins down in pitch and stops dead, machine only, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_heavy_spinup_1",
+  "out": "art-src/audio/sfx/heavy_spinup_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an electric motor spinning up the barrels of a rotary gatling gun, a whirring mechanical whine rising quickly in pitch, no shots fired, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_heavy_fire_1",
+  "out": "art-src/audio/sfx/heavy_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rotary gatling minigun firing continuously, a very fast burring rattle of shots, steady and constant, cartoon arcade action game sound effect",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_steam_vent_1",
+  "out": "art-src/audio/sfx/steam_vent_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a burst of pressurized steam venting from a valve on a machine, a loud rushing hiss that quickly tails off to nothing, no whistle, dry studio recording",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_boat_engine_1",
+  "out": "art-src/audio/sfx/boat_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small old diesel river launch motoring along, a steady put-put-put engine chug with water slapping against the wooden hull, continuous and steady, machine and water only",
+   "duration_seconds": 2.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_jeep_engine_1",
+  "out": "art-src/audio/sfx/jeep_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rough old four-cylinder military jeep engine idling, a steady lumpy rumbling idle with a slight rattle of loose metal, continuous and steady, machine only, no ambience",
+   "duration_seconds": 2.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_ram_1",
+  "out": "art-src/audio/sfx/ram_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a roaring motorboat engine surging to full throttle as the hull slams forward through the river, engine roar and a loud rushing spray of bow wave water together, short",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ram_hit_1",
+  "out": "art-src/audio/sfx/ram_hit_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a boat ramming through a heavy timber log barrier, a huge wooden crash, thick logs smashing and splintering with a big splash of water, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_beach_1",
+  "out": "art-src/audio/sfx/beach_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a wooden boat hull running aground on a pebble beach, a heavy grinding scrape of the keel over shingle and gravel, slowing down and stopping with a final crunch, short",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ride_on_1",
+  "out": "art-src/audio/sfx/ride_on_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "grabbing the handles of a heavy mounted machine gun, a solid metallic clunk then a quick bolt being racked, clack-chak, dry studio recording, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_veh_wreck_1",
+  "out": "art-src/audio/sfx/veh_wreck_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a car exploding into pieces: one big boom, then pop, pop, pop of smaller blasts, and metal car parts and panels clanging and rattling as they land, cartoon arcade action game sound effect",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_log_creak_1",
+  "out": "art-src/audio/sfx/log_creak_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "thick hemp ropes and a heavy timber log creaking and groaning under strain, a tense stretching wooden creak, then a sudden snap as it lets go, dry studio recording, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_log_whoosh_1",
+  "out": "art-src/audio/sfx/log_whoosh_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge heavy log swinging past fast, a deep low airy whoosh, no impact, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_spike_break_1",
+  "out": "art-src/audio/sfx/spike_break_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a barricade of sharpened timber stakes smashed apart, a sharp splintering crack of thick wood and stakes clattering down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_mine_click_1",
+  "out": "art-src/audio/sfx/mine_click_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a single ominous metal click of a landmine pressure plate being stepped on, one heavy dull mechanical click, close up, no tone, dry studio recording, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_wire_snag_1",
+  "out": "art-src/audio/sfx/wire_snag_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "snagging on barbed wire, a taut steel wire twanging and sharp metal barbs scraping and rattling, dry studio recording, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rock_crumble_1",
+  "out": "art-src/audio/sfx/rock_crumble_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy stone wall collapsing: big rocks and stone blocks crashing down with deep heavy thuds, crunching rubble, then a trickle of gravel and dust, all stone, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.6,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_boulder_rumble_1",
+  "out": "art-src/audio/sfx/boulder_rumble_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy stone ball rolling steadily over stone flagstones, a continuous deep grinding rumble at constant volume, gravel crunching, no impacts",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_fire_crackle_1",
+  "out": "art-src/audio/sfx/fire_crackle_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a patch of spilled petrol burning on the ground, a soft steady roaring flutter of flames with light hissing and sizzling, continuous and steady",
+   "duration_seconds": 2.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_zap_water_1",
+  "out": "art-src/audio/sfx/zap_water_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an electric arc striking a sheet of water, a sharp crackling electrical discharge spreading across the surface with a sizzling fizz, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_nitro_1",
+  "out": "art-src/audio/sfx/nitro_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rough old military jeep engine suddenly surging to full throttle, a snarling roar that kicks up hard with a rushing whoosh of air as it lunges forward, machine only, no ambience, short",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jeep_hop_1",
+  "out": "art-src/audio/sfx/jeep_hop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small jeep bouncing up off a bump, its steel leaf springs creaking up with a springy twang and the tyres leaving the ground with a quick scuff of dirt, no engine, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jeep_land_1",
+  "out": "art-src/audio/sfx/jeep_land_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small jeep landing hard on a dirt road after a jump, a heavy rubbery thump of tyres with the suspension clunking and a spray of gravel, no engine, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bike_engine_1",
+  "out": "art-src/audio/sfx/bike_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small fat-tyred three-wheeled motor buggy cruising at one constant speed, a buzzy single-cylinder motor held at a steady throttle with chunky tyres rolling on dirt, no revving, no gear changes, constant volume, continuous, machine only, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.6,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_bike_crash_1",
+  "out": "art-src/audio/sfx/bike_crash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small three-wheeled motor buggy crashing on a dirt road, a hard crunch as it flips, then tumbling and clattering over and over, loose metal parts rattling, scraping to a stop, no explosion, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_mortar_fire_1",
+  "out": "art-src/audio/sfx/mortar_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a mortar firing, one hollow deep thump as a shell pops out of a short steel tube, a dull thoonk with a little puff of air, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hatch_pop_1",
+  "out": "art-src/audio/sfx/hatch_pop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy steel hatch lid flung open, a sharp metallic clang as it bangs back on its hinge with a short rattle, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_truck_rumble_1",
+  "out": "art-src/audio/sfx/truck_rumble_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy old army truck driving steadily along a dirt road, a deep diesel engine drone with big tyres rumbling and crunching over gravel and a loose tailgate rattling, continuous and steady, machine only, no ambience",
+   "duration_seconds": 3.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_arch_whoosh_1",
+  "out": "art-src/audio/sfx/arch_whoosh_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge low stone archway rushing past just overhead at speed, a deep heavy airy whoosh that swells and drops away, no impact, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rotor_loop_1",
+  "out": "art-src/audio/sfx/rotor_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy twin-rotor helicopter hovering close overhead, a thick deep chopping wop-wop-wop of big rotor blades with a turbine whine under it, steady even beat, continuous, machine only, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_vulture_rake_1",
+  "out": "art-src/audio/sfx/vulture_rake_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy machine gun firing down from above, one fast long burst of about ten rounds, a rapid deep chunky rat-tat-tat-tat-tat-tat, slightly distant, cartoon arcade action game sound effect",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vbomb_drop_1",
+  "out": "art-src/audio/sfx/vbomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a cartoon falling bomb whistle: one loud clear whistling tone sliding down from high to low as a heavy bomb drops, starting with a single quick metal clack of a release latch, no explosion, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.7,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vulture_hit_1",
+  "out": "art-src/audio/sfx/vulture_hit_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy round slamming into the armoured belly of a helicopter, a hard bright metallic clang with a short rattle of loose plates, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vulture_death_1",
+  "out": "art-src/audio/sfx/vulture_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big helicopter's engine failing: the turbine coughs and the rotor whine spins downward in pitch as it spirals down, then a heavy crash into rock and scrap metal clattering and raining down, cartoon arcade action game, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_barricade_smash_1",
+  "out": "art-src/audio/sfx/barricade_smash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a jeep ramming through a timber barricade, a big splintering crash as thick planks and beams burst apart and clatter down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_gate_open_1",
+  "out": "art-src/audio/sfx/gate_open_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a pair of huge heavy stone and timber gates grinding slowly open, a deep rumbling scrape of stone on stone, big wooden beams creaking and groaning, iron chains clanking, ending with a deep thud as they stop, no voice, no ambience",
+   "duration_seconds": 2.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rain_loop_1",
+  "out": "art-src/audio/sfx/rain_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "heavy rain pouring steadily onto steel ship decks and into the sea, a dense even hiss of rain with fine metallic pattering on steel plates, constant volume, continuous, no thunder, no wind, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_thunder_1",
+  "out": "art-src/audio/sfx/thunder_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a close thunderclap: one sharp splitting crack of thunder right overhead, then a long deep rolling rumble that fades away, no rain, dry",
+   "duration_seconds": 3.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_thunder_2",
+  "out": "art-src/audio/sfx/thunder_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a close thunderclap: one sharp splitting crack of thunder right overhead, then a long deep rolling rumble that fades away, no rain, dry",
+   "duration_seconds": 3.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bolt_strike_1",
+  "out": "art-src/audio/sfx/bolt_strike_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a lightning bolt hitting a steel ship's deck right next to you, a blinding sharp explosive crack of high voltage, then a short sizzling electric crackle and buzz on the hot steel, no rain, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_plane_engine_1",
+  "out": "art-src/audio/sfx/plane_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small old propeller float-plane flying steadily, a radial piston engine droning with a fast throbbing propeller buzz, constant pitch, continuous and steady, machine only, no wind, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_plane_roll_1",
+  "out": "art-src/audio/sfx/plane_roll_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small propeller plane doing a fast barrel roll, a quick rising and falling whoosh of air with the engine note swooping up and down, no ambience, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_plane_guns_1",
+  "out": "art-src/audio/sfx/plane_guns_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "twin light machine guns on a small plane firing one short tight burst of about six rounds, a fast crisp rattling brrrat, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bomb_drop_1",
+  "out": "art-src/audio/sfx/bomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a short cartoon falling bomb whistle: one quick clear whistling tone sliding down from high to low as a small bomb drops away, no explosion, very short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.7,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_flak_burst_1",
+  "out": "art-src/audio/sfx/flak_burst_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an anti-aircraft shell bursting in the air nearby, a sharp dry crump, one hard short bang with a puff of smoke, no debris, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_wave_warn_1",
+  "out": "art-src/audio/sfx/wave_warn_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "the sea heaving up against a steel ship's hull, a deep rising rush and swell of water building and gathering, no crash, no wind, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_wave_crash_1",
+  "out": "art-src/audio/sfx/wave_crash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big ocean wave breaking over a ship's steel deck, a heavy crashing slam of water, then a rushing wash of water pouring across the steel and draining away, no wind, no voice",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_harpoon_fire_1",
+  "out": "art-src/audio/sfx/harpoon_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a spring-loaded harpoon gun firing, a sharp twanging thwang of a released spring and a short hiss of line whipping out, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_harpoon_stick_1",
+  "out": "art-src/audio/sfx/harpoon_stick_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a steel spear thudding deep into a thick wooden post, a solid thunk followed by a quick springy quivering vibration of the shaft, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_fuse_tick_1",
+  "out": "art-src/audio/sfx/fuse_tick_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "one single short dry electrical tick of a timer relay, a tiny hard click, close up, no tone, no beep, dry studio recording, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_torch_ground_1",
+  "out": "art-src/audio/sfx/torch_ground_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an arc welding torch striking a steel plate, a harsh loud buzzing electrical crackle and a sputtering spray of sparks, dry studio recording, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_salvo_1",
+  "out": "art-src/audio/sfx/turret_salvo_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "two huge battleship guns firing almost together, a deep double BOOM-BOOM of heavy naval cannons, a huge concussive blast with a long rumbling tail, cartoon arcade action game, dry studio recording",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_blast_1",
+  "out": "art-src/audio/sfx/turret_blast_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge naval gun fired right next to you, one single enormous concussive blast that punches the air with a deep shock, a short rumbling tail, cartoon arcade action game, dry studio recording",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_death_1",
+  "out": "art-src/audio/sfx/turret_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a giant steel gun turret torn from its mounting: deep groaning and screeching of twisting metal, then a huge explosion, then the heavy turret falling into the sea with a long massive splash, cartoon arcade action game, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_sea_loop_1",
+  "out": "art-src/audio/sfx/sea_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rough night sea against a stone quay, heavy waves sloshing and slapping against the wall with gusts of wind, constant and continuous, no rain, no thunder, no voice, no music",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_ui_tap_1",
+  "out": "art-src/audio/sfx/ui_tap_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a chunky steel push button being pressed, a short solid metallic click, tactile, dry",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_ui_start_1",
+  "out": "art-src/audio/sfx/ui_start_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy rifle bolt racked with a chunky metal clack, followed by one big punchy drum hit, dry",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_go_1",
+  "out": "art-src/audio/sfx/go_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a short punchy big band brass section stab, two quick bold notes, bah-BAH!, arcade game cue",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_combo_1",
+  "out": "art-src/audio/sfx/combo_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a quick bright arcade score blip, a short rising synth ding, cheerful, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_checkpoint_1",
+  "out": "art-src/audio/sfx/checkpoint_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a short triumphant big band jingle played by a trumpet section, three quick rising trumpet notes and a snare drum hit, checkpoint reached",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_mission_complete_1",
+  "out": "art-src/audio/sfx/mission_complete_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a triumphant swaggering big band brass fanfare with a snare drum roll and a cymbal crash on the last chord, arcade victory jingle",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vo_machine_gun_1",
+  "out": "art-src/audio/sfx/vo_machine_gun_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "Machine gun!",
+   "voice": "2EiwWnXFnvU5JabPnv8n",
+   "stability": 0.45,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vo_shotgun_1",
+  "out": "art-src/audio/sfx/vo_shotgun_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "Shotgun!",
+   "voice": "2EiwWnXFnvU5JabPnv8n",
+   "stability": 0.45,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vo_launcher_1",
+  "out": "art-src/audio/sfx/vo_launcher_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "Launcher!",
+   "voice": "2EiwWnXFnvU5JabPnv8n",
+   "stability": 0.45,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vo_mission_start_1",
+  "out": "art-src/audio/sfx/vo_mission_start_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "Mission start!",
+   "voice": "2EiwWnXFnvU5JabPnv8n",
+   "stability": 0.45,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vo_mission_complete_1",
+  "out": "art-src/audio/sfx/vo_mission_complete_1.mp3",
+  "endpoint": "elevenlabs/tts/eleven-v4",
+  "input": {
+   "text": "[excited] Mission complete!",
+   "voice": "2EiwWnXFnvU5JabPnv8n",
+   "stability": 0.45,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "music_title",
+  "endpoint": "elevenlabs/music/v2.5",
+  "out": "art-src/audio/music/title.mp3",
+  "input": {
+   "composition_plan": {
+    "chunks": [
+     {
+      "text": "[Fanfare]",
+      "duration_ms": 6857,
+      "positive_styles": [
+       "instrumental",
+       "big band brass fanfare: loud trumpets and trombones in unison",
+       "snare drum roll",
+       "cymbal crash",
+       "surf rock band with twangy electric guitar and drum kit",
+       "140 bpm",
+       "confident heroic swagger",
+       "great production quality"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out"
+      ]
+     },
+     {
+      "text": "[Groove]",
+      "duration_ms": 20571,
+      "positive_styles": [
+       "swaggering surf rock big band groove",
+       "twangy reverb electric guitar riff",
+       "punchy trumpet and trombone stabs",
+       "tight drum kit",
+       "electric bass",
+       "140 bpm",
+       "keeps going, no ending"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out"
+      ]
+     },
+     {
+      "text": "[Groove]",
+      "duration_ms": 6857,
+      "positive_styles": [
+       "swaggering surf rock big band groove",
+       "twangy reverb electric guitar riff",
+       "punchy trumpet and trombone stabs",
+       "tight drum kit",
+       "electric bass",
+       "140 bpm",
+       "keeps going, no ending"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out"
+      ]
+     }
+    ]
+   },
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "music_level",
+  "endpoint": "elevenlabs/music/v2.5",
+  "out": "art-src/audio/music/level.mp3",
+  "input": {
+   "composition_plan": {
+    "chunks": [
+     {
+      "text": "[Main groove]",
+      "duration_ms": 12800,
+      "positive_styles": [
+       "instrumental",
+       "big band brass section playing the lead melody: trumpets, trombones and saxophones",
+       "brass-led swaggering surf rock big band",
+       "punchy horn stabs and riffs",
+       "twangy reverb electric guitar accents",
+       "tight drum kit with snare fills",
+       "walking electric bass",
+       "clanking scrap metal percussion",
+       "150 bpm",
+       "cartoon action",
+       "great production quality"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     },
+     {
+      "text": "[Horn theme]",
+      "duration_ms": 25600,
+      "positive_styles": [
+       "the horn section plays the main melody",
+       "twangy guitar answers",
+       "driving drums"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     },
+     {
+      "text": "[Guitar and horns]",
+      "duration_ms": 25600,
+      "positive_styles": [
+       "twangy surf guitar melody answered by punchy horn stabs",
+       "driving drums",
+       "clanking metal percussion"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     },
+     {
+      "text": "[Junkyard break]",
+      "duration_ms": 12800,
+      "positive_styles": [
+       "drum and scrap metal percussion break",
+       "walking bass",
+       "short horn hits"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     },
+     {
+      "text": "[Horn theme]",
+      "duration_ms": 12800,
+      "positive_styles": [
+       "the horn section plays the main melody",
+       "full band",
+       "builds back into the main groove"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     },
+     {
+      "text": "[Main groove]",
+      "duration_ms": 12800,
+      "positive_styles": [
+       "instrumental",
+       "big band brass section playing the lead melody: trumpets, trombones and saxophones",
+       "brass-led swaggering surf rock big band",
+       "punchy horn stabs and riffs",
+       "twangy reverb electric guitar accents",
+       "tight drum kit with snare fills",
+       "walking electric bass",
+       "clanking scrap metal percussion",
+       "150 bpm",
+       "cartoon action",
+       "great production quality"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ],
+      "context_adherence": "high"
+     },
+     {
+      "text": "[Horn theme]",
+      "duration_ms": 9600,
+      "positive_styles": [
+       "the horn section plays the main melody",
+       "twangy guitar answers",
+       "driving drums",
+       "keeps driving, no ending"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "guitar solo"
+      ]
+     }
+    ]
+   },
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "music_boss",
+  "endpoint": "elevenlabs/music/v2.5",
+  "out": "art-src/audio/music/boss.mp3",
+  "input": {
+   "composition_plan": {
+    "chunks": [
+     {
+      "text": "[Intro stomp]",
+      "duration_ms": 5647,
+      "positive_styles": [
+       "instrumental",
+       "heavy swaggering big band surf rock showdown",
+       "low brass and a twangy baritone guitar play the riff in unison",
+       "trombones, tuba and baritone saxophones",
+       "shrieking trumpet stabs",
+       "pounding tom-toms and kick drum",
+       "clanging anvil and scrap metal percussion",
+       "170 bpm",
+       "menacing but comic",
+       "great production quality"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Boss riff]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "low brass and baritone guitar riff in unison",
+       "pounding drums",
+       "anvil hits"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Attack]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "shrieking trumpet stabs over the low brass riff",
+       "driving drums"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Brass shout chorus]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "full brass section shout chorus",
+       "crashing cymbals",
+       "pounding toms"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Junkyard break]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "drums and clanging scrap metal percussion break",
+       "tuba riff"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Attack]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "shrieking trumpet stabs over the low brass riff",
+       "driving drums"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     },
+     {
+      "text": "[Boss riff]",
+      "duration_ms": 11294,
+      "positive_styles": [
+       "low brass and baritone guitar riff in unison",
+       "pounding drums",
+       "anvil hits"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ],
+      "context_adherence": "high"
+     },
+     {
+      "text": "[Attack]",
+      "duration_ms": 5647,
+      "positive_styles": [
+       "shrieking trumpet stabs",
+       "driving drums",
+       "keeps driving, no ending"
+      ],
+      "negative_styles": [
+       "piano",
+       "cello",
+       "vocals",
+       "singing",
+       "choir",
+       "strings",
+       "orchestral",
+       "cinematic trailer",
+       "synth pads",
+       "bells",
+       "whistling",
+       "slow tempo",
+       "ending",
+       "fade out",
+       "heavy metal",
+       "distorted guitar",
+       "synthesizer",
+       "violin",
+       "string section"
+      ]
+     }
+    ]
+   },
+   "output_format": "mp3_44100_192"
+  }
+ }
+]

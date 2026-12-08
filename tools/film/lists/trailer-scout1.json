@@ -1,0 +1,17 @@
+{
+ "out": "film/shots/trailer-scout",
+ "frame": [1920, 1080],
+ "scale": 1,
+ "flash": 0.15,
+ "snap": "20261208-194640",
+ "shots": {
+  "l1_start": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 500, "frames": 200 },
+  "l1_rocket": { "replay": "film/runs/p2/l1-w15-high-s2024.json", "at": 1220, "frames": 320 },
+  "l1_rusher": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 5520, "frames": 330 },
+  "l1_air": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 6480, "frames": 320 },
+  "l1_heavy": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 8880, "frames": 260 },
+  "l1_boat": { "replay": "film/runs/p2/l1-w16-low-s7.json", "at": 2660, "frames": 300 },
+  "l1_combo": { "replay": "film/runs/p2/l1-w20t-high-s2024.json", "at": 10690, "frames": 220 },
+  "l1_kill": { "replay": "film/runs/p2/l1-w20t-high-s2024.json", "at": 12060, "frames": 300 }
+ }
+}

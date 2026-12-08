@@ -1,0 +1,13 @@
+{
+ "out": "film/shots/trailer-scout",
+ "frame": [1920, 1080],
+ "scale": 1,
+ "flash": 0.15,
+ "snap": "20261208-194640",
+ "shots": {
+  "l1_drums16": { "replay": "film/runs/p2/l1-w16-low-s7.json", "at": 3230, "frames": 150 },
+  "l1_drums15": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 2730, "frames": 150 },
+  "l1_shield16": { "replay": "film/runs/p2/l1-w16-low-s4242.json", "at": 4860, "frames": 140 },
+  "l1_shield15": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 4470, "frames": 120 }
+ }
+}

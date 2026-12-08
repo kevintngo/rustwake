@@ -1,0 +1,406 @@
+[
+ {
+  "name": "boat",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/boat_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image is the approved keyframe of the river ride: match the rendering, paint, rust, rope, rivet and tyre detail of the olive-and-steel gunboat the girl rides in it. Draw one small river gunboat of an invented army on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A small river gunboat, a riveted armoured patrol launch, about three times as long as it is tall from its keel to its cabin roof, drawn with exactly the richness of the girl's gunboat in the THIRD image: the same heavy riveted olive-drab steel hull plates with darker steel-grey patches, rows of fat rivets along every plate seam, thick rust-brown streaks running down from the rivets, dents, scrapes, chipped paint showing bare metal and older paint beneath; three old black rubber TYRES hung on short ropes over the side as fenders, and a thick hemp rope slung in loose swags along the hull just below the deck edge, tied off at iron cleats. The HULL: a long, deep, riveted steel hull whose side, from the deck edge down to its flat bottom, is about one sixth as deep as the boat is long; a thick timber rubbing strake runs along its top edge; its bow at the RIGHT rakes up and forward to a heavy, blunt, riveted steel RAM plate; its stern at the LEFT is a squared transom with a small rudder. The WHOLE hull is shown, right down to its flat bottom, as if the boat stood on an invisible slipway. On top a long, FLAT, LEVEL, OPEN main deck of weathered honey-coloured timber planks runs from the bow back to the cabin: completely clear and empty, with nothing standing on it, perfectly straight along its whole top edge, and it is the top edge of the hull's outline there (no railing, no posts, no stanchions, no canopy, no frame over it). At the stern, only in the LEFT QUARTER of the boat's length, sits a low, boxy armoured CABIN BLOCK of riveted steel plate in a worn steel blue-grey, about as tall above the deck as the hull side is deep, with a FLAT, LEVEL roof, one small round porthole, a heavy riveted steel door and a short stubby exhaust pipe at its back. Near the bow, in the RIGHT quarter of the deck, one short, stubby, EMPTY steel pintle socket stands on the deck, about as tall as a boot, with no gun on it. Unlike the THIRD image: NO canvas canopy, NO crates, NO cargo, NO barrels, NO railing, NO gun, nobody aboard, no water, no spray, no bow wave, no wake, no lettering or markings on the hull, and strict side view with no perspective (the deck is seen exactly edge-on as one straight line). No mast, no flagpole, no aerial, no radar, no searchlight, no lamp. Every surface someone stands on is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and is the LIGHTEST part of that piece: a pale, warm, sunlit top band lit from the upper left, with the face below it a clear step darker. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Nobody on board. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@concept/11-river-run-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "jeep",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/jeep.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one open military field car of an invented army on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. An open, boxy military field car of an invented army (not any real make: no real grille, no badge, no lettering), about two and a half times as long as it is tall. Flat slab sides of riveted steel painted a worn olive drab with rust-brown wear, scratches and chipped paint; a long, FLAT, LEVEL bonnet at the front (the RIGHT) with a plain panel of simple horizontal steel slats at its very front and a chunky steel bumper; the windscreen frame folded down flat onto the bonnet; a small steering wheel on its column; two canvas-covered seats; over the seats a sturdy box-shaped ROLL BAR of thick dark steel tube: two upright tubes joined at the top by one straight, LEVEL horizontal tube, its top about as high above the bonnet as the bonnet is above the ground; behind the seats a flat rear deck with a short, stubby, EMPTY steel pintle socket standing on it (no gun on it), a strapped-down jerry can and a rolled olive canvas tarp on the back, and a chunky rear bumper. THE WHEELS HAVE BEEN TAKEN OFF: the two big round wheel arches under the flat mudguards are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The car floats in the air with nothing under it. Every surface someone stands on is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and is the LIGHTEST part of that piece: a pale, warm, sunlit top band lit from the upper left, with the face below it a clear step darker. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Nobody in it. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2816,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "wheel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/wheel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one chunky off-road wheel of a military field car on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One chunky off-road wheel, seen exactly from the side so it is a perfect circle: a fat dark brown-black rubber tyre with a bold, chunky tread of big square blocks all round its edge and a worn sidewall, on a steel disc wheel painted olive drab with a ring of five big bolts round a domed hub cap. Clear ASYMMETRIC marks so its turning reads: one big rust stain running from the hub toward the rim on one side only, one bright patch of chipped paint showing bare steel at another spot of the disc, and one deep gash in the tyre's sidewall. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "gunner_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/gunner_idle.gif",
+  "input": {
+   "prompt": "Using a vehicle MACHINE GUNNER of the enemy army: a stocky soldier with a dented oxide-red steel bucket helmet with ONE bone-white painted stripe down its middle, a matching oxide-red steel chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, exactly the soldier of the SECOND reference image and figure 1 (far left) of the FIRST reference line-up sheet, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. He is seen only from the BELT UP, as if he stood inside a hatch: his body is cut off by a perfectly straight, level, horizontal line at his belt, and that line is the bottom of the drawing. In front of him (to the RIGHT) stands a stout vertical steel PINTLE POST that rises from that same bottom line up to a swivel cradle at the height of his chest; on the cradle sits a chunky air-cooled machine gun with a thick perforated barrel jacket and a fat blunt muzzle, pointing straight forward to the RIGHT, a short brass ammunition belt hanging from its side, and a small square riveted steel splinter plate (gun shield) fixed on the gun just in front of his chest; he grips the two spade handles at the back of the gun with both gloved hands, his helmet and goggles above the top edge of the splinter plate, so his head is fully visible. His helmet is about one third as wide as the gun is long. A looping idle: he keeps watch, scanning the river bank: over the 8 frames he slowly swings the gun a few degrees up (frames 1 to 4) and back down to level (frames 5 to 8), turning his head with it, his shoulders breathing. The post and its bottom do not move: they stay in exactly the same place on every frame. No muzzle flash, no smoke, no bullets. The SECOND reference image is an approved frame of a soldier of this army from the game: draw EXACTLY that soldier, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same gloves and gear, the same line weight, level of detail and colours (the oxide-red paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole drawing fits inside the frame with a little margin, the straight bottom line near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms and the gun kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png",
+    "@art-src/chars/anchors/rifleman.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "log",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/log_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one swinging log trap on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A heavy swinging log trap of a forest ambush: one THICK, SHORT, stubby section of a big tree trunk lying perfectly horizontal, ONLY three and a half times as long as it is thick (a fat, heavy log, not a long thin pole), its two ends sawn flat showing pale wood rings, rough dark furrowed bark with patches of bright moss; two thick rope lashings, each wound several times round the log about a quarter of its length in from each end and knotted on top, and on top of each knot one big round rusty IRON RING standing upright (two rings in all, clearly separate, each about as wide as a fist, with an open centre). The top of the log is fairly flat and level along its length. The log and its two rings fill the picture from its left edge to its right edge AND from near the top to near the bottom, with only a small margin all round. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2304,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "peg",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/peg.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one tripwire release peg on a stake on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. The release of a forest tripwire trap: a short, stout, sharpened wooden stake standing upright, driven into the ground (it ends in a straight flat cut at the bottom, where the ground would be), about three times as tall as it is wide, with a carved notch near its top in which a small wooden trigger peg is wedged crosswise, held by a tight rope knot wound round the stake; a short end of thin pale twine is tied in a small knot on the RIGHT side of the stake at about half its height and sticks out a little to the right. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "spikes",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/spikes.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one timber spike barricade on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A timber spike barricade (a cheval-de-frise): six or seven sharpened log stakes lashed together crossing in X shapes along one horizontal log rail, their sharpened pale points sticking up and out to both sides; rough bark, fresh pale-cut points, thick rope lashings at every crossing; the feet of the stakes rest on a straight, level line at the bottom. About one and four fifths as wide as it is tall. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "mine",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/mine.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one land mine half buried in dirt on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A flat, dull-metal disc land mine half buried in a small mound of earth: a wide, flat, round steel disc seen exactly from the side (so it shows as a low, wide, flat drum shape with a ribbed rim), dull gunmetal grey-olive with a rusty edge and chipped paint, a small round pressure cap in the middle of its top, dull and dark (not lit); its lower half is sunk in a low, wide mound of brown earth with a few pebbles and two or three blades of grass at the sides; the mound's bottom is a straight, level line. About three times as wide as it is tall. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "wire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/wire_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one coil of barbed wire on two stakes on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A coil of rusty barbed wire on the ground between two timber stakes: one loose, springy helix of rusty barbed wire with sharp barbs, lying horizontally, made of only FIVE or SIX BIG, TALL, round loops, each loop as tall as the stakes, all the same size and evenly spaced (so a slice of the middle can be repeated to make it longer); a stout wooden stake at each end, as tall as the loops, with the wire wrapped round it; the bottoms of the stakes and the lowest loops rest on one straight, level line at the bottom. The whole thing is ONLY two and a half times as long as it is tall: a tall, bulky coil, not a long thin spring. It fills the picture from its left edge to its right edge AND from near the top to near the bottom, with only a small margin all round. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "crack",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/crack.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one cracked overhanging piece of an old fort arch on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Cracked, overhanging stone masonry of an old fort archway, about to fall: a cluster of five or six big pale weathered limestone voussoir blocks of an arch, wedged together, hanging DOWN from a flat, level, straight top edge (where it is fixed to the wall above: a clean straight cut along its top), deep dark cracks running right through them, two blocks slipped down a little out of line, small stones and crumbs hanging below, a little moss, a tuft of grass and a strand of ivy. About twice as wide as it is tall. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2304,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "rubble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/rubble_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one compact step of fallen fort masonry on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A landed pile of broken fort masonry forming a chunky, compact STEP: big pale weathered limestone blocks and broken chunks stacked into a solid, squat block-like heap; its top is FLAT and LEVEL to stand on (two big flat-topped blocks side by side make one straight, level top edge across MOST of its width, at least three quarters of it, the lightest part of the heap, sunlit from the upper left); its left and right sides drop STEEPLY, almost vertically, with only a few small broken stones at their foot, to a straight, level bottom line. ONLY a little more than twice as wide as it is tall: a tall, solid step, not a low spread-out heap. It fills its outline solidly, with no holes. It fills the picture from its left edge to its right edge AND from near the top to near the bottom, with only a small margin all round. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "boulder",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/boulder.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one big round stone boulder on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A big, rough, round stone boulder, almost a perfect ball: pale grey-violet weathered stone with a rough pitted surface, and clear ASYMMETRIC marks so its rolling reads: one long, deep, dark crack running across its right side and forking, one big patch of bright green moss on its upper left and a smaller one low on its right, one pale chipped scar near the bottom, a few lichen spots. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "marker",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/marker.png",
+  "input": {
+   "prompt": "Using the reference image only for its gouache paint style, draw a shell-landing target MARKER painted on the ground, seen from DIRECTLY ABOVE (a flat top-down view, a perfect circle): a big flat DASHED RING of bold, pale cream-white paint brushstrokes (twelve thick dashes with even gaps between them), and four short, bold, straight TICKS pointing inward from the ring toward the centre, at the top, the bottom, the left and the right; the centre is empty. The paint is pale cream with a thin warm coral-red edge, hand-painted gouache brushwork with crisp edges. Nothing else: no ground, no other marks, no text, no numbers, no symbols. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "shell_fall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/shell_fall.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image is a sheet of this game's projectiles. Draw one falling artillery shell on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One artillery shell, falling, drawn like the big fat cannon shell (the seventh item) on the THIRD reference sheet: lying horizontally and pointing RIGHT: a dark steel nose that is rounded and BLUNT at the right, a copper driving band, a fat dull olive-grey steel body, and a flat base at the left with a brass ring. It has NO fins, no tail, no nozzle, no flame, no trail. About two and a half times as long as it is thick. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/props/sheet_proj.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "drift_log",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/drift_log_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image is the approved keyframe of the river ride: match the round floating logs in its water (their bark, their sawn ends with growth rings, their moss). Draw one big round floating log on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One big, heavy, ROUND tree-trunk log that floats in a river, drawn whole: a thick cylinder lying perfectly horizontal, about four times as long as it is thick, with rough dark-brown furrowed bark whose ridges and cracks run ALONG its length. It must read clearly as a ROUND log, not a plank: a bright, warm, sunlit upper RIM along its top edge (lit from the upper left), the bark turning darker and cooler down its near flank as the round trunk curves under, and its lower half dark, wet and slick with a little dark-green weed. Its top edge is a long, softly bumpy line of bark ridges along the whole length, the highest line of the log, gently rounded down at both ends. Both ends are sawn off and show ROUND, pale honey-coloured end faces with clear concentric growth rings and a few radial cracks, each seen as a slightly oval disc so the whole end face shows. Two or three dark knots on its near side, and one short broken-off branch stub growing out of its near side near the left end, pointing up and to the left, not rising above the top edge. The middle part looks the same all along (so a slice of the middle can be repeated to make it longer). No water drawn, no splash, no ripples, no reflection. Both ends fully inside the picture with a small margin. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@concept/11-river-run-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sandbags",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/sandbags_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image is this game's own sandbag prop, which these bags must match. Draw one sandbag wall on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A TALL sandbag wall made of exactly the same sandbags as the THIRD reference image (the same worn tan burlap, colour, tied ears, stitched tears and patches): plump bags stacked in exactly FOUR rows, each row shifted by half a bag like brickwork, three bags in the bottom row and fewer above, the wall a little more than half as tall as it is wide (much taller for its width than the reference), its bottom row resting on a straight, level line, its top row a little uneven. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/props/sandbags_v2.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "heap",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/heap.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one low heap of shingle and mud on a river bank on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A low, wide mound of wet river shingle, rounded pebbles, gravel and dark glistening mud on a river bank, freshly pushed up into a ridge as if a boat had just been driven hard into it: churned mud and stones, a few snapped reeds and a broken plank sticking out, a little green weed; highest a little right of its middle, tapering to both ends; its bottom is one straight, level line. About four and a half times as wide as it is tall. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "boom",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/boom.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one floating log boom across a river on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A floating log BOOM, a barrier laid across a river: three huge round logs lying horizontally and stacked into a low wall (two side by side low down, one on top of them), lashed together at even intervals by thick rope wraps and heavy rusty iron chains; the top log's upper side is worn flat and walkable: one straight, level top edge, the lightest part of the piece, sunlit from the upper left. The lowest third is dark, wet and slick with trailing green weed, as if it floats in the river, but no water is drawn. Its two ends are sawn log ends bound with chain. The same all along its length (the same lashings repeating) so a slice of the middle can be repeated to make it longer. About two and a half times as long as it is tall. Both ends fully inside the picture with a small margin. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "gate",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/gate.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one timber river gate between two piles on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A heavy timber river GATE that closes a river: two massive square timber PILES (tall, thick posts bound with iron bands) stand upright at the left and the right; between them a gate of heavy vertical planks, cross-braced with a big timber X and two horizontal rails, iron straps and big bolts; on top, resting on the gate and both piles and spanning them, a small flat timber PLATFORM: a plank deck with a low timber parapet at each end, an empty place for a machine-gun nest. The lowest fifth of the piles and planks is dark, wet and weedy as if they stand in the river (no water drawn), and the piles' feet are cut off straight at the bottom. About one and a quarter times as tall as it is wide. Every surface someone stands on is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and is the LIGHTEST part of that piece: a pale, warm, sunlit top band lit from the upper left, with the face below it a clear step darker. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "float_mine",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/float_mine.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one floating river mine on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A horned iron buoy MINE: a round, rusty iron sphere with six short, blunt, stubby horns sticking out evenly round its upper half, a riveted seam band round its middle, a small iron ring hanging from the bottom of its underside for its mooring chain, rust streaks, and dark green weed and slime clinging to its lower half. Plain: no symbols, no skull, no markings, no text. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "hint_up",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/hint_up_v2.png",
+  "input": {
+   "prompt": "Keep this round badge exactly as it is: the same thick riveted gunmetal-blue steel ring with its rivets, chipped paint and warm coral rim highlight, the same warm CREAM enamel face, the same size and position, on the same transparent background. Change only the pictogram on the face: remove the hands, the gun grips, the arrow and the little burst lines completely, and paint instead the carbine of the SECOND image (an assault carbine with a short grenade tube under its barrel) at EXACTLY the angle it has in the SECOND image: steeply tilted, its muzzle pointing UP and to the RIGHT at sixty degrees, much closer to upright than to level, the muzzle near the top right of the face and the stock near the bottom left. Paint it exactly in the style of the pictogram that is on this badge now: a BOLD, SOLID, FILLED deep indigo-brown silhouette, almost entirely dark like the gloves and the grips, with only a few thin cream lines picking out its parts; not a light outline drawing. It fills about half of the face. Beside its muzzle, one short, bold coral-red arrow pointing the same way, steeply up and to the right, the same coral-red as the arrow that is there now. No hands, no person, no letters, no words, no numbers, no other marks. Transparent background.",
+   "image_urls": [
+    "@art-src/haz/ref/hint_ride_src.png",
+    "@art-src/haz/ref/carbine_icon_60.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

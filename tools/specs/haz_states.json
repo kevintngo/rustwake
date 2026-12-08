@@ -1,0 +1,298 @@
+[
+ {
+  "name": "boat_battered",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/boat_battered_v2.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same boat, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it is badly battered after a fight: the olive hull plates are dented and punched with many bullet holes with bright bare-metal edges, two plates are buckled and torn, the timber rubbing strake is splintered, several deck planks are scorched black and split and one is broken off at its end, the cabin's porthole is smashed and its plates scorched dark around it, one tyre fender hangs by a torn rope and the rope swags are snapped and dangling. It is still the same shape and size, still afloat, its outline, its deck line and its bottom exactly where they are, the deck still flat and level. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/boat.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "jeep_driver",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/jeep_driver.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same field car, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: a soldier of the enemy army now sits in the DRIVER'S seat, in strict side view facing RIGHT, both gloved hands on the steering wheel, seen from the chest up above the side of the car: he is exactly the soldier of the SECOND image (an approved sprite of this game) and figure 1 of the THIRD image: a stocky soldier with a dented oxide-red steel bucket helmet with ONE bone-white painted stripe down its middle, a matching oxide-red steel chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots. He is drawn in the same rich hand-inked ink-and-gouache style as the car, and to scale: his helmet is about one tenth as long as the car, and its top is a little lower than the roll bar's top. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/jeep.png",
+    "@art-src/chars/anchors/rifleman.png",
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 2816,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "jeep_wreck",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/jeep_wreck.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same field car, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it is a burnt-out WRECK: the olive paint is burnt off to scorched black-brown and rusty bare steel, blistered and flaking, the canvas seats are burnt away to bare spring frames, the panels are dented and holed by bullets, the bumpers bent, the jerry can and tarp gone, the steering wheel bent; the bonnet is dented but still flat and level on top, the roll bar is scorched but still standing straight, and the two wheel arches stay completely EMPTY (no wheels). Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/jeep.png"
+   ],
+   "image_size": {
+    "width": 2816,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "peg_sprung",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/peg_sprung.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same stake, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the trap has been SPRUNG: the small wooden trigger peg has popped out of its notch and now hangs loose on its rope at the side of the stake, the knot pulled undone and the rope slack, a couple of wood chips knocked off the notch. The stake itself stays exactly where it is. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/peg.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "spikes_smashed",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/spikes_smashed.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same barricade, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has been SMASHED apart: only short, broken, splintered stumps of the stakes still stand along the bottom line (none taller than a third of the original height), with snapped rope lashings and a few broken pieces of stake lying at their foot. The bottom line and the left and right ends stay in the same place. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/spikes.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "mine_armed",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/mine_armed.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same mine, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it is ARMED: one small round dot in the middle of the pressure cap is lit, a hot glowing coral-red dot with a white centre, about a quarter as wide as the cap. Nothing else changes: no glow round the mine, no rays, no symbols. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/mine.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "mine_dug",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/mine_dug.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same mine, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the mine has been DUG OUT whole: the mound of earth, the pebbles and the grass are completely gone, and the whole flat round steel disc mine is shown on its own, the same size and in the same place, its lower half now visible too (a flat round steel disc with a ribbed rusty rim and the dull cap on top), a few crumbs of dirt clinging to its underside. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/mine.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "wire_flat",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/wire_flat_v2.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same barbed-wire coil, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has been BLOWN FLAT by an explosion: the coil is torn and squashed down into a low, loose tangle of wire lying flat along the bottom line, no taller than a quarter of the original height, and the two stakes are snapped off short and tilted. The left and right ends and the bottom line stay in the same place. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/wire.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "marker_thin",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/marker_thin.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same marker, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: every dash and every tick is painted THINNER, about half as thick as now, in exactly the same places, with the same thin coral-red edge. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/marker.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sandbags_slumped",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/sandbags_slumped.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same sandbag wall, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the wall has been knocked about: the top row has slumped and slid sideways, two bags are split open with sand spilling out of the tears, the wall sags so its top is lower and uneven (about three quarters of the original height). The bottom line and the left and right ends stay in the same place. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/sandbags.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "boom_smashed",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/boom_smashed.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same log boom, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: it has been SMASHED by a boat ramming it: the logs are snapped through near both ends, with jagged, pale, splintered wood at the breaks, the chains and ropes there broken and hanging loose, and the top log is cracked and knocked a little askew. The bottom line and the overall size stay the same. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/boom.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "gate_burst",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/gate_burst.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same river gate, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the gate has been BURST OPEN by a boat ramming it: the middle of the plank gate is smashed through into a big jagged opening from its bottom up to about two thirds of its height, with splintered plank ends bent inward and the X brace snapped; the two piles and the platform on top still stand exactly where they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/gate.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sandbags_burst",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/sandbags_burst.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same sandbag wall, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the wall has been blown apart: only the bottom row of bags is left, torn and burst open, with low heaps of spilled sand and shreds of burlap, no taller than a third of the original height. The bottom line stays in the same place. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols, no fire, no smoke, no water.",
+   "image_urls": [
+    "@art-src/haz/in/sandbags.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "chunk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/chunk.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image is the cracked arch this piece breaks off from: draw exactly that stone. Draw one falling cluster of fort masonry on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A cluster of four big pale weathered limestone blocks from the THIRD image's arch, still stuck together with old mortar, broken loose and falling: rough broken edges all round, deep dark cracks, a little moss and grass, a few small stones breaking away at its edges. About one and a third times as wide as it is tall. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/haz/in/crack.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "gunner_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/gunner_fire.gif",
+  "input": {
+   "prompt": "Using a vehicle MACHINE GUNNER of the enemy army: a stocky soldier with a dented oxide-red steel bucket helmet with ONE bone-white painted stripe down its middle, a matching oxide-red steel chest plate with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide his eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots, exactly the soldier of the SECOND reference image and figure 1 (far left) of the FIRST reference line-up sheet, and the THIRD reference image, which is frame 1 of this very gunner's idle loop: draw EXACTLY that gunner, gun, splinter plate and post, at the same size and in the same place in the frame, as a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. He is seen only from the BELT UP, as if he stood inside a hatch: his body is cut off by a perfectly straight, level, horizontal line at his belt, and that line is the bottom of the drawing. In front of him (to the RIGHT) stands a stout vertical steel PINTLE POST that rises from that same bottom line up to a swivel cradle at the height of his chest; on the cradle sits a chunky air-cooled machine gun with a thick perforated barrel jacket and a fat blunt muzzle, pointing straight forward to the RIGHT, a short brass ammunition belt hanging from its side, and a small square riveted steel splinter plate (gun shield) fixed on the gun just in front of his chest; he grips the two spade handles at the back of the gun with both gloved hands, his helmet and goggles above the top edge of the splinter plate, so his head is fully visible. His helmet is about one third as wide as the gun is long. A looping burst of fire: frame 1 he aims, still, the gun level; frames 2, 4 and 6 the gun fires and KICKS back toward him with a hard recoil (the whole gun jolts back and its muzzle jumps up a little, his shoulders and helmet jolt back); frames 3, 5 and 7 it returns forward; frame 8 is like frame 1; the ammunition belt jumps. The post and its bottom do not move: they stay in exactly the same place on every frame. No muzzle flash, no smoke, no bullets, no spent cases. The SECOND reference image is an approved frame of a soldier of this army from the game: draw EXACTLY that soldier, with the same head and helmet size relative to the body, the same body proportions and build, the same limb thickness, the same gloves and gear, the same line weight, level of detail and colours (the oxide-red paint exactly as in that image); only the pose changes. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole drawing fits inside the frame with a little margin, the straight bottom line near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms and the gun kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png",
+    "@art-src/chars/anchors/rifleman.png",
+    "@art-src/haz/in/gunner_idle_f0.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "gun_level",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/gun_level.png",
+  "input": {
+   "prompt": "The image shows a machine gunner of this game behind a machine gun on a pintle post. Draw the SAME machine gun, the same splinter plate, the same ammunition belt and the same post, exactly as they are: the same size, the same place, the barrel still level and pointing right, in the same rich hand-inked ink-and-gouache style, but with NOBODY at it: the soldier is gone completely, and where his body, arms and hands were there is only empty transparent background; the parts of the gun and its two spade handles that his hands covered are drawn in. Strict side view. Nothing else: no person, no hands, no muzzle flash, no smoke, no text. Transparent background.",
+   "image_urls": [
+    "@art-src/haz/in/gunner_idle_f0.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

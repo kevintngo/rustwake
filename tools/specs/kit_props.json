@@ -1,0 +1,20 @@
+[
+ {
+  "name": "dud",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/dud.png",
+  "input": {
+   "prompt": "Using the reference image for the style, draw the big fat artillery cannon shell from it (the seventh item: a dark steel ogive nose, a copper driving band and a brass body) as a DUD: lying on its side on the ground, pointing RIGHT and tilted very slightly nose-down, dented and scorched black at the nose, with one thin, short curl of pale grey smoke rising from its nose. No flame, no sparks, no fins. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/props/sheet_proj.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

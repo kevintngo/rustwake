@@ -1,0 +1,277 @@
+[
+ {
+  "name": "plane",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plane.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. The THIRD image is the army's armoured gunship and the FOURTH its field car and gunboat: the aeroplane belongs to that army, so match their paint, rust, rivets and patches exactly. Draw one military float-plane on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. A stubby single-engine military FLOAT-PLANE of an invented army, not any real aircraft, a propeller biplane (no jet, no rocket): a short, fat, barrel-like riveted fuselage; at the RIGHT end (the nose) a big round radial-engine cowling ring painted dull red-oxide, three short exhaust stubs on its side, and at its very front a round domed propeller HUB. THE PROPELLER BLADES HAVE BEEN TAKEN OFF: nothing sticks out of the hub. Two short machine-gun barrels lie along the top of the cowling pointing straight forward to the RIGHT, one a little higher and further back than the other so both show. A long straight UPPER WING held above the fuselage on slanted struts and a LOWER WING low on the fuselage, both seen exactly edge-on as long thin horizontal shapes, stubby (each wing hardly longer than the fuselage). An OPEN COCKPIT in the middle of the fuselage top, BEHIND the upper wing: a wide, EMPTY round opening with a padded leather rim and a small curved glass windscreen in front of it, nobody in it, and nothing (no wing, no strut) over the space above it where a pilot's head and shoulders would be; two small foot steps on the fuselage side below it. A tall rounded tail fin and tailplane at the LEFT end. Under the belly between the float struts a small empty bomb rack. Under it all, on sturdy struts, a BIG FLOAT (twin floats, the far one hidden exactly behind the near one): a long boat-shaped pontoon nearly as long as the fuselage, its TOP one straight, LEVEL line along most of its length (a person walks along it to the cockpit), its bow curving up at the right, a step in its keel. Worn OLIVE-DRAB riveted metal and doped fabric with rust streaks running from the rivets, dents, patched panels of blue-grey steel riveted on, and two broad faded BONE-WHITE bands around the rear fuselage like the gunship's stripes. The whole aeroplane is about three times as long as it is tall from the bottom of the float to the top of the upper wing. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no pilot, no people, no animals, no birds, no propeller blades, no jet engine, no flames, no exhaust fire, no smoke, no muzzle flash, no tracers, no water, no splashes, no rain drops, no antennas, no aerial wire, no radio mast, no searchlight, no lamps lit, no rockets, no bombs, no letters, no numbers, no roundels, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l3/haz/ref/livery.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "barge",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/barge_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. The THIRD image is the army's armoured gunship and the FOURTH its field car and gunboat: the aeroplane belongs to that army, so match their paint, rust, rivets and patches exactly. Draw one flat harbour flak barge on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. A flat, low steel harbour BARGE of the same invented army, seen from the side: a long rectangular riveted steel hull with blunt, raked ends and a heavy rubbing strake, worn olive and blue-grey paint with rust running from its rivets, two old rubber tyres hung on ropes along its side as fenders; its DECK is one straight, LEVEL line along its whole length, a little above its middle height; on the deck a low wall of grey-khaki SANDBAGS stacked two high runs along the left and right thirds, and in the MIDDLE stands a round steel GUN PEDESTAL: a short thick riveted drum with a flat turntable ring on top, EMPTY (no gun on it). The whole hull is shown down to its flat bottom, as if it stood on an invisible slipway. The FIFTH image is an earlier drawing of this barge: keep its look, paint, sandbags and tyres, but NOT its proportions, which were too long and low. Now the hull is DEEP: from its flat bottom to its deck the hull's side is a fifth as tall as the hull is long, and the round gun pedestal is a TALL riveted steel drum TOWER that rises above the deck by more than half the hull's height, its flat turntable ring on top the highest point. The whole barge is about THREE times as long as it is tall from its bottom to the top of the pedestal. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l3/haz/ref/livery.png",
+    "@art-src/l2/haz/ref/army.png",
+    "@art-src/l3/haz/barge.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "gun_bomb",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/gun_bomb_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. The THIRD image is the army's armoured gunship and the FOURTH its field car and gunboat: the aeroplane belongs to that army, so match their paint, rust, rivets and patches exactly. Draw one made-up twin gun and one drum bomb on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate objects side by side in a row with a wide empty gap between them, both of the same invented army (olive and blue-grey paint, rust, rivets), chunky and toy-like, not modelled on any real weapon. At the LEFT: the elevating part of a plain, made-up TWIN gun, seen from the side, barrels LEVEL and pointing straight to the RIGHT: a squat, rounded, riveted steel cradle box with a big round trunnion pivot boss on its side and a small rounded steel plate at its front, and two THICK, plain, SMOOTH round gun barrels one above the other, simple round tubes each with two plain bands and a blunt, square-cut muzzle: no holes, no perforated jackets, no cooling fins, no flash hiders, no magazines, no sights, no handles; no pedestal, no base, no seat, no crew. At the RIGHT, much smaller: a blunt, finless FLOAT-BOMB: a short fat steel drum with rounded ends, two riveted bands round it and one bone-white stripe, about one and a half times as long as it is wide, with no fins, no nose cone, no fuse cap. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l3/haz/ref/livery.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plate",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plate.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one strip of steel deck plating on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. It is one long, perfectly straight, LEVEL strip, about twenty times as long as it is thick, reaching from near the left edge of the picture to near the right edge, its TOP one straight, level line that is the LIGHTEST part of it (a bright lit, wet top edge where a person walks), its bottom one straight level line; it is made of FIVE identical heavy STEEL deck plates laid end to end with a straight seam between each, each plate about four times as long as the strip is thick: COLD, dark BLUE-GREY painted steel, worn and wet, two neat rows of round rivet heads along each plate, a raised diamond tread texture on the lit top edge, a little rust at the seams; each END of the strip is squared off with a bolted angle-iron edge. It must read at once as cold metal: blue-grey, riveted, hard and smooth, no warm colours. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "plank",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/plank.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one strip of wooden dock planking on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. It is one long, perfectly straight, LEVEL strip, about twenty times as long as it is thick, reaching from near the left edge of the picture to near the right edge, its TOP one straight, level line that is the LIGHTEST part of it (a bright lit, wet top edge where a person walks), its bottom one straight level line; it is wooden dock DECKING seen from the side: the face shows the ends of a row of thick cross planks laid side by side (a row of tall rectangular plank ends with end grain, small gaps between them) sitting on a long timber stringer beam with big iron nail heads; WARM, honey and amber-brown timber, weathered and wet, the lit top edge warm gold; at even spacing a slightly darker plank. Each END of the strip is a plain squared plank end. It must read at once as warm wood: golden brown grain, plank ends, no grey, no blue. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "puddles",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/puddles.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw two rain puddles on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate shallow RAIN PUDDLES side by side with a wide empty gap between them, each lying flat on an invisible level deck and seen from the side at a very low angle, so each is a long, very thin, flat sheet of water (about twelve times as long as it is thick) with soft rounded ends, its bottom one straight level line: dark glossy teal-black water reflecting a warm floodlight as a few bright broken streaks along it, a thin bright rim along its top, two or three small rain rings on it. The left puddle longer than the right one. Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "container",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/container.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one steel shipping container on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. One steel SHIPPING CONTAINER seen exactly from the side (its long side): a long box exactly twice as long as it is tall, deep vertical CORRUGATION ribs along its whole side, a heavy steel frame round its edges with a corner casting block at each of its four corners; its TOP is one straight, LEVEL line and so is its BOTTOM (so two stack cleanly), the top edge the lightest part (a lit, wet top rail). Muted, worn RUST-RED paint with darker rust streaks, dents and scrapes. Completely plain: no markings, no letters, no numbers, no codes, no logos, no labels, no doors on this side. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "props_low",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/props_low.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw four deck props on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. Four separate objects side by side in a row with wide empty gaps between them, each standing on the same straight, level bottom line, each with a flat LEVEL top a person can stand on (its lit top edge the lightest part): (1) at the LEFT a stack of three old black rubber TYRES lying flat one on another, seen from the side as three thick rounded bands with worn tread, about as tall as it is wide; (2) a ship's deck HATCH: a low steel coaming box with a heavy WOODEN hatch cover of thick warm golden-brown planks on top held by iron straps, about five times as long as it is tall; (3) a steel deck LOCKER: a riveted cold blue-grey steel box with a hinged lid and a hasp, a little taller than it is wide; (4) at the RIGHT a squat cast-iron mooring BOLLARD: two short thick round posts with flared caps on one base plate, rusty, about as tall as the tyre stack. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "props_tall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/props_tall.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw four tall deck fittings on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. Four separate objects side by side in a row with wide empty gaps between them, each standing upright on the same straight, level bottom line: (1) at the LEFT a ship's VENTILATOR cowl: a thick vertical steel pipe rising from a round flange, topped by a big curved bell-mouthed cowl turned to face the RIGHT, its inside dark, painted cream with rust; (2) a ship's CAPSTAN: a short thick iron drum with vertical whelps and a row of square holes for capstan bars near its domed cap, on a round base, about as tall as it is wide; (3) a LIGHTNING ROD: a tall, thin, straight steel pole with a sharp pointed copper tip, a few copper bands along it, standing on a heavy round cast-iron WEIGHTED FOOT (a thick disc), about seven times as tall as its foot is wide; (4) at the RIGHT a tall steel POLE carrying a caged electric FLOODLIGHT at its top: a round drum-shaped lamp housing facing the RIGHT, its glass lens glowing warm white (switched ON) behind a wire guard cage, a small junction box and a cable on the pole, a base flange at its foot; it is the tallest, about one and a half times as tall as the lightning rod. Only one electric lamp, no lanterns. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no other lamps, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "lamp",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/lamp.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one dockside floodlight post on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. One tall dockside FLOODLIGHT POST of the same invented harbour, standing upright on a straight, level bottom line: a tall, straight, plain riveted steel POLE (cold blue-grey paint, rust streaks) on a round base flange bolted down at its foot, a small square junction box and a cable clipped along the pole, and a plain FLAT CAP closing the pole's top. Just below the top, a short sturdy steel BRACKET arm sticks out sideways to the RIGHT, and from its end hangs a FLAT RECTANGULAR FLOODLIGHT held in a U-shaped yoke at its two sides: a shallow, wide, squared-off steel BOX (much wider than it is deep, square corners, a thick rim and a few cooling ribs on its back), its whole front one flat glass LENS of fine horizontal RIBS (ribbed glass), TILTED DOWN about thirty degrees so the lens faces down and to the RIGHT. The ribbed lens GLOWS warm white (switched ON), the rim and the bracket lit by it. The floodlight box is about as wide as a fifth of the pole's height. The pole and base are seen exactly from the side; the floodlight head is turned a little toward us so its glowing ribbed lens face shows. The whole thing is about three times as tall as it is wide. Nothing round at the top: no globe, no round drum lamp, no bulb, no cage, no wire guard, no lantern, no hood over a bulb. Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no globes, no other lamps, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2560
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "railing",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/railing.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one strip of ship's deck railing on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. One long, straight, LEVEL ship's deck RAILING reaching from near the left edge of the picture to near the right edge: SIX identical steel stanchion posts at exactly even spacing, each standing on a small foot plate on the straight, level bottom line, joined by a round steel top rail (one straight level line) and one middle rail; cold blue-grey paint, rust at the joints, wet highlights along the top rail. The railing is about one sixth as tall as it is long. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "load",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/load.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's night harbour level: its rich, crisp finish and its night lighting are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one netted crane load on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It is NIGHT in a rainstorm: it is lit by a warm electric floodlight from the upper LEFT, which lays a bright lit edge along every top edge and warm light on the upper faces, and by a cool teal-blue storm light on its shadow side; it is WET: small crisp white specular highlights on rivets, bolt heads, edges and curved surfaces and a few thin wet streaks. The shadow faces stay a readable deep teal-blue, never black, so it holds its shape as a bold, clear silhouette in low light even when it is tiny. Do not copy any characters, background or other objects from the references. A crane's cargo LOAD hanging still in the air: a big, sturdy WOODEN cargo crate (warm brown planks, iron corner brackets) a little wider than it is tall, wrapped in a coarse rope cargo NET whose meshes cover its sides; the net's corners gather up above the crate into four rope legs that meet at ONE iron lifting RING at the top centre of the picture. The crate's TOP is one flat, level line under the net, the lightest part (lit and wet). Symmetric about the vertical through the ring. Absolutely none of these anywhere: no people, no animals, no birds, no bats, no moths, no insects, no lanterns, no candles, no radios, no antennas, no aerials, no radar dishes, no masts, no flags or pennants, no signs, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no lightning-bolt symbols, no skulls, no fire, no flames, no smoke, no rockets, no flares, no rain drops, no splashes, no muzzle flash. Strict side view, as in a side-scrolling game. Only this, centred with a little margin: no ground, no water surface, no cast shadow, no rain drops, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "flak",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/flak.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the night harbour keyframe, with its dark flak bursts in the sky) for its style and palette, draw one anti-aircraft FLAK shell bursting in the night sky, playing once over 8 frames: frame 1 a small bright orange-white flash with a few dark fragments; frames 2 and 3 it blooms into a ragged ball of DARK sooty grey-brown smoke with a brief hot orange core glowing inside it and short dark streaks flying out; frames 4 to 6 the core dies away, the dark smoke puff swells and rolls; frames 7 and 8 the puff thins into wisps and fades out. Mostly dark smoke, the orange only brief and small, no fire on the ground. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background; no people, no aircraft, no ship, no buildings, no text.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 80
+  }
+ },
+ {
+  "name": "wave",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/haz/wave.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the night harbour keyframe, with its green-black sea and white foam) for its style and palette, draw one big sea WAVE breaking over the side of a ship and sweeping across its flat deck, seen from the side, playing once over 8 frames. The bottom edge of every frame is the deck: one straight, level line along the very bottom of the picture (the deck itself is not drawn), and the wave comes from the LEFT edge: frame 1 a dark green-black hump of sea water with a white crest rising at the LEFT edge; frames 2 and 3 it rears up tall (most of the picture's height) and its crest curls over to the RIGHT; frames 4 and 5 it crashes down onto the deck line and a surge of white foam and green water rushes to the RIGHT; frames 6 and 7 a long low sheet of foaming water sweeps along the deck line to the right edge, thinning; frame 8 only a thin film of foam draining away along the bottom. Wet, glossy, lit by warm floodlight on the foam, the water deep green-black with teal lights. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background; no people, no aircraft, no ship drawn, no rail, no buildings, no text.",
+   "image_urls": [
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

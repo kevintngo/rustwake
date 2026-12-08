@@ -1,0 +1,82 @@
+[
+ {
+  "name": "fx2_arc_hit",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/arc_hit.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: An ELECTRIC ARC STRIKE where a crackling arc of electricity hits a target, centred in the frame, playing once over 8 frames, drawn as bold, jagged cartoon lightning: crooked zig-zag strokes with sharp corners, each with a white-hot core, an electric cyan body and a thin violet-purple ink edge. Frame 1: a white-hot flash blob at the centre with three short jagged prongs. Frame 2: a crackling knot of electricity: five or six short jagged zig-zag arcs shoot out from the centre in uneven directions and of different lengths, each with sharp corners and little side forks, around a bright white core blob. Frame 3: the biggest: the arcs at full length, reaching about half way to the frame's edges, one curling round, small bright cyan sparks flicking off. Frame 4: different, shorter arcs in new directions. Frames 5 and 6: two or three small arcs flicker and a few little cyan sparks fly out. Frames 7 and 8: one tiny arc and a couple of sparks, almost gone. Uneven and lopsided. It is an effect in motion, never a symbol, never an icon, never a logo, never a snowflake or a regular star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_arc_muzzle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/arc_muzzle.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: An ELECTRIC DISCHARGE leaping from the tip of a coil gun, playing once over 8 frames, drawn as bold, jagged cartoon lightning: crooked zig-zag strokes with sharp corners, each with a white-hot core, an electric cyan body and a thin violet-purple ink edge. There is NO gun, NO nozzle and NO object anywhere in the picture: the effect starts exactly at the LEFT edge of the picture, at the middle of its height, touching the left edge, as if its source were just outside the picture, and it points to the RIGHT. Frame 1: a small white-hot spark ball touching the left edge with tiny crackles. Frame 2: three or four short jagged zig-zag arcs fan out to the right from that point, reaching about a third of the way across. Frame 3: one long jagged arc leaps to the right, half way across, with small side forks, the others shorter. Frame 4: only small crackles at the left edge. Frames 5 to 8: a second discharge, the same as frames 1 to 4 with different arc shapes. It stays in the left half of the picture. It is an effect in motion, never a symbol, never an icon, never a logo, never a snowflake or a regular star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_muzzle.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_zap_loop",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/zap_loop.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: ELECTRICITY CRACKLING over an electrified object, a looping animation of 8 frames, centred in the frame, drawn as bold, jagged cartoon lightning: crooked zig-zag strokes with sharp corners, each with a white-hot core, an electric cyan body and a thin violet-purple ink edge. In every frame: four to six small, crooked zig-zag electric arcs with sharp corners and tiny side forks dance over a roughly round area in the middle of the frame, about two thirds of the frame wide, each arc short and jumping between invisible points, with a few little bright cyan sparks. Each frame shows DIFFERENT arcs in different places, like a random crackle, but always the same overall size and amount. The overall size and position stay the same on every frame, so the 8 frames loop seamlessly, frame 8 flowing straight back into frame 1. No object, no ball, no sphere, no circle outline: only the arcs and sparks. It is an effect in motion, never a symbol, never an icon, never a logo, never a snowflake or a regular star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx2_bolt_strike",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx2/bolt_strike_v2.gif",
+  "input": {
+   "prompt": "Using the reference images only for their drawing style, line and palette, draw: A LIGHTNING STRIKE from the sky hitting the ground, playing once over 8 frames, drawn as bold, jagged cartoon lightning: crooked zig-zag strokes with sharp corners, each with a white-hot core, an electric cyan body and a thin violet-purple ink edge. An invisible flat ground line runs straight across the frame one eighth of the way up from the bottom edge, and the effect sits ON that line, centred left to right: nothing is ever drawn below that line, and the effect's flat base rests on it in every frame. The bolt comes down from the TOP edge of the picture and strikes the ground line at the centre. Frame 1: the LEADER: a thin, faint, crooked cyan zig-zag line feeling its way down from the top edge with a few short branches, reaching most of the way to the ground. Frame 2: the FULL BOLT: one thick, bold, jagged bolt from the top edge all the way down to the ground, with two or three thinner branches forking off it; where it hits the ground a bright white and cyan flat flash spreads sideways along the ground line, only about a QUARTER of the frame wide, and chips and sparks fly up. Frame 3: the bolt still there in a slightly different zig-zag, thinner; the ground flash at its widest, a low splash of white and cyan shapes along the ground about a THIRD of the frame wide with small arcs crawling outward. Frame 4: AFTERGLOW: the bolt is a thin violet and cyan ghost line, broken in places; small arcs crawl on the ground. Frame 5: FLICKER: the bolt flashes back thick and bright for a moment along the same path. Frame 6: a thin broken fading line, a few sparks on the ground. Frame 7: only a few small crackles and sparks on the ground. Frame 8: completely empty, nothing left. Tall and narrow: the main bolt is about one fifteenth of the frame wide, and nothing ever reaches the left or right edge of the frame. It is an effect in motion, never a symbol, never an icon, never a logo, never a snowflake or a regular star. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@art-src/fx2/ref/ref_spark.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "name": "cast2_sniper_idle_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_idle_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_idle_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_aim_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_aim_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_aim_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_fire_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_fire_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_fire_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_hurt_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_hurt_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background. In the frames where his head jolts back, the helmet and hood jolt with it and stay on.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_hurt_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_death_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_death_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background. In this fall the helmet and the hood STAY ON HIS HEAD in every frame: nothing flies off, there is no cap or hat anywhere in the air or on the ground.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_death_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_bonk_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_bonk_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background. The helmet and hood sit a little askew on his dazed head.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_bonk_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cast2_sniper_tumble_hood",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/hood/sniper_tumble_hood.png",
+  "input": {
+   "prompt": "The FIRST image is EIGHT separate animation frames of one cartoon soldier, a sniper, laid out in a grid of two rows of four (left to right, top row first), each frame its own square picture of the same soldier. Edit ONLY his headwear and the cloth over his face, in every one of the eight frames, and keep EVERYTHING else exactly as it is, pixel for pixel: the grid, the place, size and pose of the soldier in each square, his rifle, his cape, his body, hands, boots, colours and line work. The change: his peaked field cap is gone completely. Instead he wears a plain ROUND riveted steel BUCKET HELMET with a short, even brim all round (no peak, no neck flare, no brow step), painted steel blue-grey with one bone-white stripe, exactly like the helmet of the soldier in the SECOND reference image, and over it a RAGGED GHILLIE HOOD made of the same tattered sand-and-olive netting and burlap strips as his cape: the hood drapes over the top and back of the helmet and hangs in short ragged strips at the sides and back of his head onto his shoulders, joining his cape; the helmet's brim and his round brass goggles with glowing cyan-green lenses show clearly at the front under the hood's edge. His face below the goggles is covered by a plain SLATE-GREY cloth wrap with a visible edge at his neck (not dark brown, not black). The new headwear keeps the head's size: the hood's top is no higher than a hand's width above where the cap's top was. Keep the rendering exactly as in the image: rich hand-drawn ink-and-gouache animation cels, brush-pen ink outlines in deep indigo-brown. No peaked cap, no visor, no badge, no insignia, no emblem, no text, no numbers anywhere. Transparent background. He is curled up in a ball and turning: his helmet and hood stay on his head, curled in with him; there is no cap or hat flying round the ball.",
+   "image_urls": [
+    "@art-src/cast2/hood/sniper_tumble_grid.png",
+    "@art-src/cast2/hood/ref_helmet.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

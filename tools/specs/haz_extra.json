@@ -1,0 +1,79 @@
+[
+ {
+  "name": "pickup_arc",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/pickup_arc.png",
+  "input": {
+   "prompt": "Keep this ammunition crate exactly as it is: the same olive-green riveted steel crate with its lid, corner brackets, clasps and rope handles, the same rust and chipped paint, the same size, position, angle, outline weight, colours, light and brushwork, on the same transparent background. Change only the pictogram painted on its front: remove the machine gun completely (bare worn olive steel where it was) and paint instead, in exactly the same flat bold cream paint, the same style and about the same size, a pictogram of the ARC CASTER of the SECOND image (the stubby coil gun the girl holds; copy only the gun): a short wooden stock and pistol grip at the left, a short, thick, stubby gunmetal body with a round dome-shaped glass cell on top, and TWO short, thick barrels one above the other with a clear gap between them, each wrapped in copper wire coils and ending in a rounded copper prong, like the two tines of a big tuning fork seen from the side, seen from the side and pointing to the RIGHT. At the tips of the two prongs, one small soft teal-white glow: the only colour in the pictogram besides the cream. No lightning bolt, no zigzag, no sparks, no hands, no person, no letters, no numbers, no other marks. Transparent background.",
+   "image_urls": [
+    "@art-src/haz/ref/pickup_mg_in.png",
+    "@art-src/haz/ref/arc_caster.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "icon_arc",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/icon_arc.png",
+  "input": {
+   "prompt": "The FIRST image shows the four weapon icons of this game's interface (a carbine, a machine gun, a pump shotgun and a stubby grenade launcher). Paint ONE more icon for this set, in EXACTLY their style: the same thick, even, dark indigo-brown ink outline around the whole silhouette, the same bold painted finish with flat colour areas, crisp shadow shapes and small bright highlights, the same strict side view pointing to the RIGHT, the same light from the upper left. The weapon is the ARC CASTER of the SECOND image (the stubby coil gun the girl holds; copy only the gun): a short wooden stock and pistol grip at the left, a short, thick, stubby gunmetal body with a round dome-shaped glass cell on top, and TWO short, thick barrels one above the other with a clear gap between them, each wrapped in copper wire coils and ending in a rounded copper prong, like the two tines of a big tuning fork seen from the side. Its glass cell glows teal-white inside, and a small soft teal-white glow sits at the tips of the two prongs. Make it CHUNKY and simple, big clear shapes and few small details, the outline as thick as on the launcher icon, so that it reads instantly when it is shrunk to 44 pixels wide; about as stubby as the launcher icon (about one and a half times as long as it is tall). Only this one icon, centred, filling most of the width of the frame. No lightning bolt, no zigzag, no sparks, no hands, no person, no text, no letters, no numbers. Transparent background.",
+   "image_urls": [
+    "@art-src/haz/ref/icons_weapons.png",
+    "@art-src/haz/ref/arc_caster.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "checkpoint",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/checkpoint.gif",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one CHECKPOINT FLAG POLE, animated over 12 frames on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One tall, slender, perfectly straight BAMBOO POLE stands exactly upright, planted in the ground: its foot is wedged in a small low heap of three or four grey stones, and the bottom of those stones is the bottom of the drawing. The bamboo is pale golden-green and sun-bleached, with clear darker ring nodes every hand's width, and a small rounded cap at its top; a thin rope runs up along the pole to a tiny wooden pulley at the top. The pole is about eight times as tall as the stone heap is wide and fills almost the whole height of the frame; it stands at EXACTLY the same place and size in every frame, a little LEFT of the middle of the frame, so the cloth can fly out to the RIGHT. The CLOTH is a long, tapering, triangular PENNANT of faded cotton, about one third as long as the pole is tall, in the warm red-orange of the heroine's scarf (a faded coral orange: about #E8603F where it is lit and #A9402C in its folds), with ONE broad CREAM stripe running along its whole length; plain cloth, nothing on it. Frame 1: the pennant is LOWERED: rolled up and tied with its rope in a small neat bundle at the FOOT of the pole, resting just above the stones. Frames 2 to 6: the pennant is run up the pole: in frame 2 it starts to rise, unrolling, hanging limp a fifth of the way up; in frames 3, 4 and 5 it climbs fast, a third, then half, then three quarters of the way up, starting to stream out to the right; in frame 6 it reaches the top. Frames 7 and 8: at the top it catches the wind and spreads out fully. Frames 9 to 12: it flies at the top, straight out to the right, its cloth rippling in the wind in one smooth flutter cycle (the waves run along the cloth from the pole to its tip), so that frame 12 leads straight back into frame 9. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, the pole exactly vertical. Absolutely none of these anywhere: no people, no hands, no animals, no birds, no lanterns or lamps, no radios, no antennas, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no ground strip, no grass, no cast shadow. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground strip, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 768,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 12,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hint_duck",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/haz/hint_duck.png",
+  "input": {
+   "prompt": "Keep this round badge exactly as it is: the same thick riveted gunmetal-blue steel ring with its rivets, chipped paint and warm coral rim highlight, the same warm CREAM enamel face, the same size and position, on the same transparent background. Change only the pictogram on the face: remove the carbine and the arrow completely, and paint instead, in exactly the same bold flat style, ONE big, bold coral-red CHEVRON pointing straight DOWN (a thick V shape with a dark ink outline, the same coral-red as the arrow that is there now), centred on the face and filling about half of it, and just above the chevron one short, thick, flat, LEVEL deep indigo-brown bar (a low ceiling). No hands, no person, no letters, no words, no numbers, no other marks. Transparent background.",
+   "image_urls": [
+    "@art-src/haz/ref/hint_up_in.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

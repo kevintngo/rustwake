@@ -1,0 +1,602 @@
+{
+ "_doc": "Level 3 (STORM HARBOUR) background layout, stage 2. Rows per zone as level 2's (name, at, p, flip, stream, x0/x1 runs phased at x0 and fading over 1.5 units unless `hard`, arrive, state); `base` on a row overrides the piece's base (units over the walk line; in 3B over the waterline). THE SEA (SPEC-V3 V3.23) is l3_sea (kind water: data only, the waterlines) and its swell bands l3_swell_* (kind swell, group l3_sea: two behind the lane, three in front of the cast, each one wide animated strip; tools/swell_l3.py); the row's `waterline`: 3A -0.9 (the quay's face drops 0.9 to it; the front runs under the WHOLE quay), 3B 0 (the flight: the sea at the walk line's height), 3C/3D -1.0 (the warship's freeboard); `back_line`: the line the back bands stand on (3C/3D -0.3: the far horizon 1.2 over the deck; 3A -1.6: the slots, their crests under the walk line). Sea and sky never tilt. In 3A the back bands are NOT drawn whole: they show only in `sea_slots` (hard runs between quay ends, drawn behind the ground; the ends cover their cuts); the front bands run over the quay's foot everywhere. QUAY ENDS l3_quay_end_l / _r: bg.json `corner` is the finished corner (units from the piece's centre); a slot is two ends with a `sea_slots` run between; the strip's runs (hard) stop 0.6 inside each end, whose far 0.5 fades over the strip. `slots` lists 3A's slots corner to corner; the quay's last corner is `quay_end` (the float-plane moors beyond it). 3B STREAMS at 7.6 u/s: rows marked `stream` run at camX + S; the pier (`pier`: corners and height) is the quay strip and two ends raised 0.9 (row `base`), and its cranes stand on it (row `base`). A SKY row with `cross` {x0, x1, fade} (3B l3_sky_cell, the storm cell) is drawn over the zone's sky with alpha 1 while camX + S is inside [x0, x1], easing to 0 over `fade` units either side. `state: 'dawn'` (3D l3_sky_dawn): hidden until the boss dies, then cross-faded in over l3_sky in about 3 s, the clouds fading to 0.3 with it. `cables` (3B): mooring cables between two freighters' mast tops, from/to [x, y] in camX + S units and units over the waterline, `sag` units at mid-span; a dark line about 0.05 thick. The warship (`arrive`) rides in with the stream and rests centred `dx` right of the camera centre when the stream stops; its after deck then spans that centre + bg.json after_deck[0..1] at after_deck[2] over the water. `ship: true` (3C/3D): the piece belongs to the warship and TILTS with the deck (+-5 degrees; the mocks pivot on the walk line at the camera centre; kit on the deck tilts with it, the cast stands upright on it). Every ship piece carries 0.5 units of spare art at its ends and 1.25 under the waterline. `turret`: the boss's spot on the foredeck and what is painted behind it.",
+ "version": 2,
+ "level": 3,
+ "stage": 2,
+ "zones": {
+  "3A": {
+   "x0": 0,
+   "x1": 110
+  },
+  "3B": {
+   "x0": 110,
+   "x1": 400
+  },
+  "3C": {
+   "x0": 400,
+   "x1": 470
+  },
+  "3D": {
+   "x0": 470,
+   "x1": 520
+  }
+ },
+ "stream": {
+  "zones": [
+   "3B"
+  ],
+  "speed": 7.6,
+  "end": 400.0
+ },
+ "slots": [
+  [
+   42.7,
+   45.3
+  ],
+  [
+   74.4,
+   77.6
+  ]
+ ],
+ "quay_end": 106.0,
+ "pier": {
+  "x0": 168.0,
+  "x1": 232.0,
+  "y": 0.4
+ },
+ "cables": [
+  {
+   "zone": "3B",
+   "stream": true,
+   "from": [
+    127.344,
+    2.436
+   ],
+   "to": [
+    136.291,
+    2.448
+   ],
+   "sag": 0.4
+  },
+  {
+   "zone": "3B",
+   "stream": true,
+   "from": [
+    325.709,
+    2.448
+   ],
+   "to": [
+    336.656,
+    2.436
+   ],
+   "sag": 0.49
+  }
+ ],
+ "turret": {
+  "x0": 500.0,
+  "x1": 507.0,
+  "behind": "500 to 503.6: the midships run's last stretch (deckhouse wall, rail and vents, 1 to 4 units high, stopping hard at 505.5 behind the bridge); 503.6 to 507: the bridge front's left end (the lower deckhouse wall with a side floodlight, its rail at about 3, the wheelhouse windows lit above 4); the bridge rises to 508.9, 8.191 (its mast cap) over the turret's right half; sky and storm over the left"
+ },
+ "3A": [
+  {
+   "name": "l3_sky",
+   "at": 0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_clouds",
+   "at": 0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_far_harbour",
+   "at": 0,
+   "base": 0.3,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_mid_docks",
+   "at": 0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_crane",
+   "at": 33.0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_crane_b",
+   "at": 59.0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_crane",
+   "at": 91.0,
+   "zones": [
+    "3A"
+   ],
+   "flip": true
+  },
+  {
+   "name": "l3_sea",
+   "at": 0,
+   "waterline": -0.9,
+   "zones": [
+    "3A"
+   ],
+   "back_line": -1.55
+  },
+  {
+   "name": "l3_quay",
+   "at": 0,
+   "x0": -44.733,
+   "x1": 41.298,
+   "hard": true,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay",
+   "at": 0,
+   "x0": 46.271,
+   "x1": 72.998,
+   "hard": true,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay",
+   "at": 0,
+   "x0": 78.571,
+   "x1": 104.598,
+   "hard": true,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay_end_l",
+   "at": 41.706,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay_end_r",
+   "at": 46.295,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay_end_l",
+   "at": 73.406,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay_end_r",
+   "at": 78.595,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_quay_end_l",
+   "at": 105.006,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_fg_4",
+   "at": 25.6,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_fg_1",
+   "at": 38.6,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_fg_2",
+   "at": 50.0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_fg_6",
+   "at": 64.0,
+   "zones": [
+    "3A"
+   ],
+   "flip": true
+  },
+  {
+   "name": "l3_fg_3",
+   "at": 84.0,
+   "zones": [
+    "3A"
+   ]
+  },
+  {
+   "name": "l3_fg_5",
+   "at": 99.0,
+   "zones": [
+    "3A"
+   ]
+  }
+ ],
+ "3B": [
+  {
+   "name": "l3_sky_flight",
+   "at": 0,
+   "stream": false,
+   "zones": [
+    "3B"
+   ]
+  },
+  {
+   "name": "l3_sky_cell",
+   "at": 0,
+   "stream": false,
+   "cross": {
+    "x0": 230.0,
+    "x1": 300.0,
+    "fade": 8.0
+   },
+   "zones": [
+    "3B"
+   ]
+  },
+  {
+   "name": "l3_clouds",
+   "at": 0,
+   "base": 4.8,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_far_harbour",
+   "at": 0,
+   "x0": -400.0,
+   "x1": 185.0,
+   "base": 1.1,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_breakwater",
+   "at": 152.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_freighter",
+   "at": 126.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_freighter_b",
+   "at": 140.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_freighter_b",
+   "at": 322.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true,
+   "flip": true
+  },
+  {
+   "name": "l3_freighter",
+   "at": 338.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true,
+   "flip": true
+  },
+  {
+   "name": "l3_crane",
+   "at": 177.0,
+   "base": 0.35,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_crane_b",
+   "at": 194.0,
+   "base": 0.35,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  },
+  {
+   "name": "l3_crane",
+   "at": 211.0,
+   "base": 0.35,
+   "zones": [
+    "3B"
+   ],
+   "stream": true,
+   "flip": true
+  },
+  {
+   "name": "l3_crane_b",
+   "at": 225.0,
+   "base": 0.35,
+   "zones": [
+    "3B"
+   ],
+   "stream": true,
+   "flip": true
+  },
+  {
+   "name": "l3_quay",
+   "at": 0,
+   "x0": 168.971,
+   "x1": 230.598,
+   "hard": true,
+   "zones": [
+    "3B"
+   ],
+   "base": -1.068,
+   "stream": true
+  },
+  {
+   "name": "l3_quay_end_r",
+   "at": 168.995,
+   "zones": [
+    "3B"
+   ],
+   "base": -1.068,
+   "stream": true
+  },
+  {
+   "name": "l3_quay_end_l",
+   "at": 231.006,
+   "zones": [
+    "3B"
+   ],
+   "base": -1.068,
+   "stream": true
+  },
+  {
+   "name": "l3_warship",
+   "at": 0,
+   "arrive": {
+    "run": 40.0,
+    "dx": 9.0
+   },
+   "zones": [
+    "3B"
+   ]
+  },
+  {
+   "name": "l3_sea",
+   "at": 0,
+   "waterline": 0.0,
+   "zones": [
+    "3B"
+   ],
+   "stream": true
+  }
+ ],
+ "3C": [
+  {
+   "name": "l3_sky",
+   "at": 0,
+   "zones": [
+    "3C"
+   ]
+  },
+  {
+   "name": "l3_clouds",
+   "at": 0,
+   "zones": [
+    "3C"
+   ]
+  },
+  {
+   "name": "l3_sea",
+   "at": 0,
+   "waterline": -1.0,
+   "back_line": -0.3,
+   "zones": [
+    "3C"
+   ]
+  },
+  {
+   "name": "l3_midships",
+   "at": 0,
+   "zones": [
+    "3C"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_deck",
+   "at": 0,
+   "zones": [
+    "3C"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_fg_1",
+   "at": 409.0,
+   "zones": [
+    "3C"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_fg_6",
+   "at": 428.0,
+   "zones": [
+    "3C"
+   ],
+   "flip": true,
+   "ship": true
+  },
+  {
+   "name": "l3_fg_2",
+   "at": 447.0,
+   "zones": [
+    "3C"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_fg_5",
+   "at": 463.0,
+   "zones": [
+    "3C"
+   ],
+   "ship": true
+  }
+ ],
+ "3D": [
+  {
+   "name": "l3_sky",
+   "at": 0,
+   "zones": [
+    "3D"
+   ]
+  },
+  {
+   "name": "l3_sky_dawn",
+   "at": 0,
+   "state": "dawn",
+   "zones": [
+    "3D"
+   ]
+  },
+  {
+   "name": "l3_clouds",
+   "at": 0,
+   "zones": [
+    "3D"
+   ]
+  },
+  {
+   "name": "l3_sea",
+   "at": 0,
+   "waterline": -1.0,
+   "back_line": -0.3,
+   "zones": [
+    "3D"
+   ]
+  },
+  {
+   "name": "l3_midships",
+   "at": 0,
+   "x0": 318.732,
+   "x1": 505.5,
+   "hard": true,
+   "zones": [
+    "3D"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_bridge",
+   "at": 509.0,
+   "zones": [
+    "3D"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_deck",
+   "at": 0,
+   "x0": 307.998,
+   "x1": 514.504,
+   "hard": true,
+   "zones": [
+    "3D"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_bow",
+   "at": 516.959,
+   "zones": [
+    "3D"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_fg_6",
+   "at": 476.0,
+   "zones": [
+    "3D"
+   ],
+   "ship": true
+  },
+  {
+   "name": "l3_fg_1",
+   "at": 489.0,
+   "zones": [
+    "3D"
+   ],
+   "flip": true,
+   "ship": true
+  }
+ ],
+ "sea_slots": [
+  {
+   "zone": "3A",
+   "x0": 42.4,
+   "x1": 45.6
+  },
+  {
+   "zone": "3A",
+   "x0": 74.1,
+   "x1": 77.9
+  },
+  {
+   "zone": "3A",
+   "x0": 105.7,
+   "x1": 125.0
+  }
+ ]
+}

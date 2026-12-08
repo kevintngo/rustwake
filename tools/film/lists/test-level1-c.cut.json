@@ -1,0 +1,16 @@
+{
+ "shots": "film/shots/test-level1-c",
+ "size": [1920, 1080],
+ "music": [{ "file": "public/assets/audio/music/level.mp3", "bpm": 75, "first": 0.775, "from": 11, "beats": 20 }],
+ "edit": [
+  { "shot": "rocket_boot", "beats": 4, "first": 35 },
+  { "shot": "para_hops", "beats": 2, "first": 56 },
+  { "shot": "boat_wreck", "beats": 5, "first": 24 },
+  { "shot": "boss_combo", "beats": 3, "first": 13 },
+  { "shot": "finale", "beats": 6, "first": 104 }
+ ],
+ "sfx": { "under": -9, "trim": 18, "lid": -2, "level": 0, "skip": [], "width": 1 },
+ "tail": 0.5,
+ "music_end": { "at": 16.12, "fade": 0.38 },
+ "lufs": -14
+}

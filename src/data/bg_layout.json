@@ -1,0 +1,811 @@
+{
+ "version": 2,
+ "zones": {
+  "A": {
+   "x0": 0,
+   "x1": 60
+  },
+  "B": {
+   "x0": 60,
+   "x1": 148
+  },
+  "C": {
+   "x0": 148,
+   "x1": 206
+  },
+  "D": {
+   "x0": 206,
+   "x1": 251
+  },
+  "E": {
+   "x0": 251,
+   "x1": 286
+  }
+ },
+ "A": [
+  {
+   "name": "sky_day",
+   "at": 0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "clouds_day_a",
+   "at": 0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "clouds_day_b",
+   "at": 0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "far_hills_a",
+   "at": 0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "far_falls",
+   "at": 40,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_forest_deep",
+   "at": 0,
+   "x0": -30,
+   "x1": 10,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_forest_grove",
+   "at": 13,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_forest_grove",
+   "at": 60,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_plane",
+   "at": 31,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_trunk_a",
+   "at": 17,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_trunk_b",
+   "at": 48,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "mid_canopy",
+   "at": 0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 10,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 24,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 50,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "near_trunk",
+   "at": 2,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "near_roots",
+   "at": 0,
+   "x0": -14,
+   "x1": 59.5,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "near_trunk",
+   "at": 58,
+   "p": 0.86,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "fg_leaves_a",
+   "at": 6,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "fg_root",
+   "at": 14,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "fg_leaves_a",
+   "at": 26,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "fg_root",
+   "at": 40,
+   "flip": true,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "fg_leaves_a",
+   "at": 54,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "play_trunk_a",
+   "at": 20.63,
+   "p": 1.0,
+   "zones": [
+    "A"
+   ]
+  },
+  {
+   "name": "play_trunk_b",
+   "at": 33.5,
+   "p": 1.0,
+   "zones": [
+    "A"
+   ]
+  }
+ ],
+ "B": [
+  {
+   "name": "sky_day",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "clouds_day_a",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "clouds_day_b",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "far_hills_a",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "far_gorge",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "far_fort",
+   "at": 154,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_cliffs",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_waterfall",
+   "at": 112,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_waterfall_flow",
+   "at": 113.287,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_bridge",
+   "at": 74,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_bridge_arch",
+   "at": 92,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_stilt_huts",
+   "at": 108,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_steamer",
+   "at": 124,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_reeds",
+   "at": 0,
+   "x0": 90,
+   "x1": 134,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "mid_river",
+   "at": 0,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 86,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 112,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_rocks",
+   "at": 68,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_trunk",
+   "at": 89,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_trunk",
+   "at": 131,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_rocks",
+   "at": 133,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_rocks",
+   "at": 139.5,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "near_rocks",
+   "at": 146,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "fg_rocks",
+   "at": 64,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "fg_reeds",
+   "at": 71,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "fg_reeds",
+   "at": 135,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  },
+  {
+   "name": "fg_rocks",
+   "at": 137,
+   "flip": true,
+   "zones": [
+    "B"
+   ]
+  }
+ ],
+ "C": [
+  {
+   "name": "sky_day",
+   "at": 0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "clouds_day_a",
+   "at": 0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "clouds_day_b",
+   "at": 0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "far_hills_a",
+   "at": 0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "far_fort",
+   "at": 154,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "mid_ruin_wall",
+   "at": 0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "mid_ruin_arch",
+   "at": 187,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "mid_ruin_arch",
+   "at": 204,
+   "flip": true,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 161,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "shafts",
+   "at": 188,
+   "flip": true,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_rubble",
+   "at": 0,
+   "x0": 147,
+   "x1": 157,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 147.5,
+   "p": 0.88,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 156.5,
+   "p": 0.88,
+   "flip": true,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_rubble",
+   "at": 0,
+   "x0": 172,
+   "x1": 205,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 172.5,
+   "p": 0.88,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 183,
+   "flip": true,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 199,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "fg_rubble",
+   "at": 155,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "fg_rubble",
+   "at": 192,
+   "flip": true,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "play_wall",
+   "at": 153.6,
+   "p": 1.0,
+   "zones": [
+    "C"
+   ]
+  },
+  {
+   "name": "play_tower",
+   "at": 162.4,
+   "p": 1.0,
+   "zones": [
+    "C"
+   ]
+  }
+ ],
+ "D": [
+  {
+   "name": "sky_gold",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "clouds_gold",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "far_mountains",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "far_camp_hills",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "mid_terraces",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "mid_camp",
+   "at": 0,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "mid_watchtower",
+   "at": 214,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "mid_depot",
+   "at": 227,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "mid_watchtower",
+   "at": 243,
+   "flip": true,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "near_posts",
+   "at": 0,
+   "x0": 207,
+   "x1": 232,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "near_columns",
+   "at": 206,
+   "p": 0.88,
+   "flip": true,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "near_camp",
+   "at": 217,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "near_posts",
+   "at": 0,
+   "x0": 238,
+   "x1": 256,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "near_camp",
+   "at": 235,
+   "p": 0.88,
+   "flip": true,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "fg_grass",
+   "at": 212,
+   "zones": [
+    "D"
+   ]
+  },
+  {
+   "name": "fg_grass",
+   "at": 233,
+   "flip": true,
+   "zones": [
+    "D"
+   ]
+  }
+ ],
+ "E": [
+  {
+   "name": "sky",
+   "at": 0,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "clouds_a",
+   "at": 0,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "clouds_b",
+   "at": 0,
+   "flip": true,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "sea",
+   "at": 274.3,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "sun",
+   "at": 353.47,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "far_shipyard",
+   "at": 224,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "far_wrecks",
+   "at": 265,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "mid_hullwall",
+   "at": 250,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "mid_ribcage",
+   "at": 258,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "mid_bow",
+   "at": 300,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "mid_scrap",
+   "at": 283,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "near_pilings",
+   "at": 256,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "near_wreckage",
+   "at": 275,
+   "flip": true,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "fg_chains",
+   "at": 266.6,
+   "zones": [
+    "E"
+   ]
+  },
+  {
+   "name": "fg_anchor",
+   "at": 273.9,
+   "flip": true,
+   "zones": [
+    "E"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "out": "film/shots/scout-l1",
+ "scale": 2,
+ "view": [
+  10.8,
+  8.64,
+  0
+ ],
+ "runs": {
+  "film/runs/l1-a.json": {
+   "bot": "tools/sim/bot.ts",
+   "seeds": [
+    4242,
+    99,
+    7,
+    1234,
+    2024
+   ],
+   "args": [
+    "--variant",
+    "low"
+   ]
+  },
+  "film/runs/l1-b.json": {
+   "bot": "tools/sim/bot.ts",
+   "seeds": [
+    4242,
+    99,
+    7,
+    1234,
+    2024
+   ],
+   "args": [
+    "--variant",
+    "high"
+   ]
+  }
+ },
+ "shots": {
+  "log_trap": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "log_hit",
+    "offset": -50
+   },
+   "frames": 120
+  },
+  "bazooka_hop": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "hop",
+    "s": "bazooka",
+    "offset": -40
+   },
+   "frames": 120
+  },
+  "para_hops": {
+   "replay": "film/runs/l1-b.json",
+   "at": {
+    "event": "hop",
+    "s": "para",
+    "offset": -120
+   },
+   "frames": 300
+  },
+  "boat_wreck": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "veh_wreck",
+    "s": "boat",
+    "offset": -90
+   },
+   "frames": 150
+  },
+  "gate_ram": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "ram_hit",
+    "s": "gate",
+    "offset": -70
+   },
+   "frames": 150
+  },
+  "drums": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "explode",
+    "cause": "drum",
+    "offset": -40
+   },
+   "frames": 120
+  },
+  "boulder": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "boulder_crush",
+    "offset": -60
+   },
+   "frames": 120
+  },
+  "fuel": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "explode",
+    "cause": "fuel",
+    "offset": -70
+   },
+   "frames": 120
+  },
+  "heavy_chain": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "pickup_weapon",
+    "s": "launcher",
+    "offset": -150
+   },
+   "frames": 200
+  },
+  "boss_hop": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "hop",
+    "s": "commander",
+    "offset": -70
+   },
+   "frames": 150
+  },
+  "boss_dud": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "boss_phase",
+    "nth": 1,
+    "offset": -180
+   },
+   "frames": 210
+  },
+  "boss_final": {
+   "replay": "film/runs/l1-a.json",
+   "at": {
+    "event": "boss_death",
+    "offset": -30
+   },
+   "frames": 240
+  }
+ }
+}

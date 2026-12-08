@@ -1,0 +1,1577 @@
+{
+ "sheets": {
+  "props": {
+   "w": 4080,
+   "h": 2020
+  }
+ },
+ "anims": {
+  "block.fortwall": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     6,
+     6,
+     320,
+     1022,
+     0,
+     5.2
+    ]
+   ],
+   "kind": "block",
+   "vslice": [
+    102,
+    474
+   ],
+   "vtile": 223,
+   "slice": [
+    80,
+    80
+   ],
+   "mid": "stretch",
+   "top": 5.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    2.0,
+    6.388
+   ],
+   "feet": 1022,
+   "hang": 6.355,
+   "natural": 2.0
+  },
+  "plat.mast": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     332,
+     6,
+     402,
+     917,
+     8,
+     84.7
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    112,
+    112
+   ],
+   "mid": "stretch",
+   "vslice": [
+    279,
+    47
+   ],
+   "vtile": 591.0,
+   "top": 84.7,
+   "inset": [
+    8,
+    6
+   ],
+   "size": [
+    2.513,
+    5.731
+   ],
+   "feet": 917,
+   "hang": 5.202,
+   "support": "self",
+   "natural": 2.513
+  },
+  "plat.lookout": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     740,
+     6,
+     407,
+     671,
+     4,
+     78.8
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    171,
+    92
+   ],
+   "tile": 144,
+   "mid": "tile",
+   "vslice": [
+    246,
+    20
+   ],
+   "vtile": 81.0,
+   "top": 78.8,
+   "inset": [
+    4,
+    4
+   ],
+   "size": [
+    2.544,
+    4.194
+   ],
+   "feet": 671,
+   "hang": 3.702,
+   "support": "self",
+   "natural": 4.225
+  },
+  "plat.scaffold": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1154,
+     6,
+     578,
+     631,
+     1,
+     39.0
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    159,
+    149
+   ],
+   "tile": 270,
+   "mid": "tile",
+   "vslice": [
+    239,
+    25
+   ],
+   "vtile": 91.75,
+   "top": 39.0,
+   "inset": [
+    1,
+    1
+   ],
+   "size": [
+    3.612,
+    3.944
+   ],
+   "feet": 631,
+   "hang": 3.7,
+   "support": "self",
+   "natural": 3.469
+  },
+  "plat.watchtower": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1738,
+     6,
+     418,
+     582,
+     1,
+     101.7
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    96,
+    96
+   ],
+   "mid": "stretch",
+   "top": 101.7,
+   "inset": [
+    1,
+    1
+   ],
+   "size": [
+    2.612,
+    3.638
+   ],
+   "feet": 582,
+   "hang": 3.002,
+   "support": "self",
+   "natural": 2.612
+  },
+  "block.stub": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2162,
+     6,
+     606,
+     528,
+     0,
+     4.2
+    ]
+   ],
+   "kind": "block",
+   "slice": [
+    160,
+    230
+   ],
+   "tile": 216,
+   "mid": "tile",
+   "top": 4.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    3.788,
+    3.3
+   ],
+   "feet": 528,
+   "hang": 3.274,
+   "flip": true,
+   "natural": 4.925
+  },
+  "block.pier": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2774,
+     6,
+     356,
+     528,
+     0,
+     6.2
+    ]
+   ],
+   "kind": "block",
+   "slice": [
+    144,
+    116
+   ],
+   "tile": 96,
+   "mid": "tile",
+   "top": 6.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    2.225,
+    3.3
+   ],
+   "feet": 527,
+   "hang": 3.255,
+   "natural": 2.675
+  },
+  "sup.strut_steel": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3136,
+     6,
+     89,
+     356,
+     44.0,
+     0.0
+    ]
+   ],
+   "kind": "support",
+   "origin": "top",
+   "vslice": [
+    73,
+    98
+   ],
+   "vtile": 185,
+   "width": 0.3,
+   "size": [
+    0.556,
+    2.225
+   ]
+  },
+  "bouncer.tent": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3232,
+     6,
+     691,
+     346,
+     107,
+     61.8
+    ],
+    [
+     6,
+     1034,
+     691,
+     346,
+     107,
+     61.8
+    ],
+    [
+     704,
+     1034,
+     691,
+     346,
+     107,
+     61.8
+    ]
+   ],
+   "kind": "bouncer",
+   "slice": [
+    80,
+    80
+   ],
+   "mid": "stretch",
+   "top": 61.8,
+   "inset": [
+    107,
+    104
+   ],
+   "size": [
+    4.319,
+    2.163
+   ],
+   "feet": 288,
+   "hang": 1.414,
+   "support": "self",
+   "natural": 4.319
+  },
+  "prop.post": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1402,
+     1034,
+     140,
+     304,
+     70.0,
+     304
+    ]
+   ]
+  },
+  "sup.post": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1548,
+     1034,
+     120,
+     285,
+     59.5,
+     0.0
+    ]
+   ],
+   "kind": "support",
+   "origin": "top",
+   "vslice": [
+    73,
+    72
+   ],
+   "vtile": 140,
+   "width": 0.35,
+   "size": [
+    0.75,
+    1.781
+   ]
+  },
+  "bouncer.canopy": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1674,
+     1034,
+     426,
+     265,
+     13,
+     55.2
+    ],
+    [
+     2106,
+     1034,
+     426,
+     265,
+     13,
+     55.2
+    ],
+    [
+     2538,
+     1034,
+     426,
+     265,
+     13,
+     55.2
+    ]
+   ],
+   "kind": "bouncer",
+   "slice": [
+    72,
+    72
+   ],
+   "mid": "stretch",
+   "top": 55.2,
+   "inset": [
+    13,
+    15
+   ],
+   "size": [
+    2.663,
+    1.656
+   ],
+   "feet": 215,
+   "hang": 0.999,
+   "support": "self",
+   "natural": 2.663
+  },
+  "sup.chain": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2970,
+     1034,
+     48,
+     254,
+     24.0,
+     254.0
+    ]
+   ],
+   "kind": "support",
+   "origin": "bottom",
+   "vslice": [
+    49,
+    86
+   ],
+   "vtile": 119,
+   "width": 0.14,
+   "size": [
+    0.3,
+    1.587
+   ]
+  },
+  "plat.walkway": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3024,
+     1034,
+     585,
+     244,
+     7,
+     120.6
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    148,
+    150
+   ],
+   "tile": 287,
+   "mid": "tile",
+   "top": 120.6,
+   "inset": [
+    7,
+    7
+   ],
+   "size": [
+    3.656,
+    1.525
+   ],
+   "feet": 243,
+   "hang": 0.765,
+   "support": "ropes",
+   "under": 0.352,
+   "natural": 6.162
+  },
+  "sup.rope": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3616,
+     1034,
+     38,
+     241,
+     12.5,
+     241.0
+    ]
+   ],
+   "kind": "support",
+   "origin": "bottom",
+   "vslice": [
+    19,
+    74
+   ],
+   "vtile": 148,
+   "width": 0.12,
+   "size": [
+    0.237,
+    1.506
+   ]
+  },
+  "bouncer.tarp": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3660,
+     1034,
+     321,
+     234,
+     0,
+     39.8
+    ],
+    [
+     6,
+     1386,
+     321,
+     234,
+     0,
+     39.8
+    ],
+    [
+     334,
+     1386,
+     321,
+     234,
+     0,
+     39.8
+    ]
+   ],
+   "kind": "bouncer",
+   "slice": [
+    64,
+    64
+   ],
+   "mid": "stretch",
+   "top": 39.8,
+   "inset": [
+    0,
+    1
+   ],
+   "size": [
+    2.006,
+    1.462
+   ],
+   "feet": 184,
+   "hang": 0.901,
+   "support": "self",
+   "natural": 2.006
+  },
+  "plat.bough": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     662,
+     1386,
+     547,
+     231,
+     2,
+     52.8
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    172,
+    166
+   ],
+   "tile": 209,
+   "mid": "tile",
+   "top": 52.8,
+   "inset": [
+    2,
+    2
+   ],
+   "size": [
+    3.419,
+    1.444
+   ],
+   "feet": 230,
+   "hang": 1.107,
+   "support": "trunk",
+   "under": 0.507,
+   "flip": true,
+   "natural": 6.475
+  },
+  "block.log": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1216,
+     1386,
+     480,
+     226,
+     0,
+     69.2
+    ]
+   ],
+   "kind": "block",
+   "slice": [
+    144,
+    120
+   ],
+   "tile": 216,
+   "mid": "tile",
+   "top": 69.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    3.0,
+    1.413
+   ],
+   "feet": 226,
+   "hang": 0.98,
+   "flip": true,
+   "natural": 4.438
+  },
+  "block.wall_low": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1702,
+     1386,
+     523,
+     220,
+     0,
+     31.2
+    ]
+   ],
+   "kind": "block",
+   "slice": [
+    80,
+    80
+   ],
+   "mid": "stretch",
+   "top": 31.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    3.269,
+    1.375
+   ],
+   "feet": 220,
+   "hang": 1.18,
+   "natural": 3.269
+  },
+  "debris.shield": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2232,
+     1386,
+     121,
+     216,
+     60.5,
+     108.0
+    ]
+   ]
+  },
+  "sup.brace": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2360,
+     1386,
+     202,
+     204,
+     18.2,
+     183.5
+    ]
+   ],
+   "kind": "support",
+   "origin": "lower",
+   "angle": 45,
+   "len": 1.6,
+   "flip": true,
+   "size": [
+    1.262,
+    1.275
+   ]
+  },
+  "prop.container": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2568,
+     1386,
+     640,
+     192,
+     320.0,
+     192
+    ]
+   ]
+  },
+  "block.terrace": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3214,
+     1386,
+     860,
+     190,
+     0,
+     18.2
+    ]
+   ],
+   "kind": "block",
+   "vslice": [
+    60,
+    38
+   ],
+   "vtile": 92,
+   "slice": [
+    91,
+    84
+   ],
+   "tile": 685,
+   "mid": "tile",
+   "top": 18.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    5.375,
+    1.188
+   ],
+   "feet": 190,
+   "hang": 1.074,
+   "natural": 5.85
+  },
+  "prop.dock": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     6,
+     1626,
+     383,
+     190,
+     2,
+     61.0
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    20,
+    196
+   ],
+   "tile": 167,
+   "mid": "tile",
+   "top": 61.0,
+   "inset": [
+    2,
+    3
+   ],
+   "size": [
+    2.394,
+    1.188
+   ],
+   "feet": 190,
+   "hang": 0.806,
+   "support": "self",
+   "natural": 3.956
+  },
+  "plat.fungus": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     396,
+     1626,
+     480,
+     180,
+     1,
+     42.0
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    112,
+    96
+   ],
+   "mid": "stretch",
+   "top": 42.0,
+   "inset": [
+    1,
+    15
+   ],
+   "size": [
+    3.0,
+    1.125
+   ],
+   "feet": 179,
+   "hang": 0.856,
+   "support": "trunk",
+   "under": 0.312,
+   "flip": true,
+   "natural": 3.0
+  },
+  "prop.drum": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     882,
+     1626,
+     112,
+     168,
+     56.0,
+     168
+    ]
+   ]
+  },
+  "proj.scrap_wave": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1000,
+     1626,
+     463,
+     166,
+     231.5,
+     166
+    ]
+   ]
+  },
+  "block.step": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1470,
+     1626,
+     307,
+     162,
+     0,
+     5.2
+    ]
+   ],
+   "kind": "block",
+   "slice": [
+    64,
+    64
+   ],
+   "mid": "stretch",
+   "top": 5.2,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    1.919,
+    1.012
+   ],
+   "feet": 162,
+   "hang": 0.98,
+   "natural": 1.919
+  },
+  "prop.sandbags": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1784,
+     1626,
+     352,
+     144,
+     176.0,
+     144
+    ]
+   ]
+  },
+  "prop.crate": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2142,
+     1626,
+     152,
+     140,
+     76.0,
+     140
+    ]
+   ]
+  },
+  "sup.bracket_wood": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2300,
+     1626,
+     144,
+     132,
+     3,
+     5
+    ]
+   ],
+   "kind": "support",
+   "origin": "topleft",
+   "flip": true,
+   "size": [
+    0.9,
+    0.825
+   ]
+  },
+  "plat.ledge": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2450,
+     1626,
+     336,
+     132,
+     11,
+     30.6
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    96,
+    96
+   ],
+   "mid": "stretch",
+   "top": 30.6,
+   "inset": [
+    11,
+    1
+   ],
+   "size": [
+    2.1,
+    0.825
+   ],
+   "feet": 132,
+   "hang": 0.634,
+   "support": "bracket",
+   "under": 0.353,
+   "natural": 2.1
+  },
+  "plat.gantry": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2792,
+     1626,
+     521,
+     131,
+     9,
+     26.1
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    126,
+    115
+   ],
+   "tile": 280,
+   "mid": "tile",
+   "top": 26.1,
+   "inset": [
+    9,
+    10
+   ],
+   "size": [
+    3.256,
+    0.819
+   ],
+   "feet": 128,
+   "hang": 0.637,
+   "support": "legs",
+   "under": 0.468,
+   "natural": 5.963
+  },
+  "plat.slab": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3320,
+     1626,
+     467,
+     123,
+     15,
+     8.8
+    ],
+    [
+     6,
+     1822,
+     467,
+     123,
+     15,
+     8.8
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    106,
+    152
+   ],
+   "tile": 209,
+   "mid": "tile",
+   "top": 8.8,
+   "inset": [
+    15,
+    5
+   ],
+   "size": [
+    2.919,
+    0.769
+   ],
+   "feet": 117,
+   "hang": 0.677,
+   "support": "bracket",
+   "under": 0.502,
+   "natural": 3.6
+  },
+  "plat.stair": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     480,
+     1822,
+     510,
+     110,
+     80,
+     7.9
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    192,
+    190
+   ],
+   "tile": 128,
+   "mid": "tile",
+   "top": 7.9,
+   "inset": [
+    80,
+    2
+   ],
+   "size": [
+    3.188,
+    0.688
+   ],
+   "feet": 110,
+   "hang": 0.638,
+   "support": "bracket",
+   "under": 0.425,
+   "natural": 3.5
+  },
+  "plat.plank": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     996,
+     1822,
+     226,
+     95,
+     8,
+     14.9
+    ],
+    [
+     1228,
+     1822,
+     226,
+     95,
+     8,
+     14.9
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    65,
+    71
+   ],
+   "tile": 90,
+   "mid": "tile",
+   "top": 14.9,
+   "inset": [
+    8,
+    14
+   ],
+   "size": [
+    1.413,
+    0.594
+   ],
+   "feet": 88,
+   "hang": 0.457,
+   "support": "legs",
+   "under": 0.282,
+   "natural": 4.069
+  },
+  "pickup.grenades": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1460,
+     1822,
+     128,
+     89,
+     64.0,
+     89
+    ]
+   ]
+  },
+  "sup.bracket_stone": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1594,
+     1822,
+     112,
+     89,
+     0,
+     2
+    ]
+   ],
+   "kind": "support",
+   "origin": "topleft",
+   "flip": true,
+   "size": [
+    0.7,
+    0.556
+   ]
+  },
+  "plat.raft": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1712,
+     1822,
+     459,
+     89,
+     6,
+     12.2
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    69,
+    116
+   ],
+   "tile": 274,
+   "mid": "tile",
+   "top": 12.2,
+   "inset": [
+    6,
+    28
+   ],
+   "size": [
+    2.869,
+    0.556
+   ],
+   "feet": 88,
+   "hang": 0.474,
+   "support": "float",
+   "under": 0.405,
+   "natural": 4.463
+  },
+  "pickup.heart": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2178,
+     1822,
+     96,
+     86,
+     48.0,
+     86
+    ]
+   ]
+  },
+  "pickup.mg": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2280,
+     1822,
+     136,
+     81,
+     68.0,
+     81
+    ]
+   ]
+  },
+  "pickup.shotgun": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2422,
+     1822,
+     136,
+     81,
+     68.0,
+     81
+    ]
+   ]
+  },
+  "pickup.launcher": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2564,
+     1822,
+     136,
+     81,
+     68.0,
+     81
+    ]
+   ]
+  },
+  "pickup.medal": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2706,
+     1822,
+     72,
+     77,
+     36.0,
+     77
+    ]
+   ]
+  },
+  "proj.dud": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2784,
+     1822,
+     152,
+     70,
+     76.0,
+     70
+    ]
+   ]
+  },
+  "plat.deck": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     2942,
+     1822,
+     494,
+     69,
+     0,
+     7.4
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    141,
+    78
+   ],
+   "tile": 275,
+   "mid": "tile",
+   "top": 7.4,
+   "inset": [
+    0,
+    0
+   ],
+   "size": [
+    3.087,
+    0.431
+   ],
+   "feet": 69,
+   "hang": 0.385,
+   "support": "legs",
+   "under": 0.335,
+   "natural": 4.812
+  },
+  "proj.cannon_shell": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3442,
+     1822,
+     128,
+     63,
+     64.0,
+     31.5
+    ]
+   ]
+  },
+  "prop.plank": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     3576,
+     1822,
+     128,
+     60,
+     64.0,
+     30.0
+    ]
+   ]
+  },
+  "prop.platform": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     6,
+     1952,
+     640,
+     59,
+     320.0,
+     0
+    ]
+   ]
+  },
+  "proj.enemy_bullet": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     652,
+     1952,
+     54,
+     55,
+     27.0,
+     27.5
+    ]
+   ]
+  },
+  "debris.helmet": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     712,
+     1952,
+     80,
+     54,
+     40.0,
+     27.0
+    ]
+   ]
+  },
+  "debris.shovel": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     798,
+     1952,
+     152,
+     52,
+     76.0,
+     26.0
+    ]
+   ]
+  },
+  "proj.grenade": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     956,
+     1952,
+     42,
+     51,
+     21.0,
+     25.5
+    ]
+   ]
+  },
+  "proj.enemy_grenade": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1004,
+     1952,
+     34,
+     48,
+     17.0,
+     24.0
+    ]
+   ]
+  },
+  "proj.shell": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1044,
+     1952,
+     61,
+     38,
+     30.5,
+     19.0
+    ]
+   ]
+  },
+  "proj.pellet": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1112,
+     1952,
+     26,
+     26,
+     13.0,
+     13.0
+    ]
+   ]
+  },
+  "proj.bullet": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1144,
+     1952,
+     120,
+     17,
+     60.0,
+     8.5
+    ]
+   ]
+  },
+  "proj.brass": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1270,
+     1952,
+     22,
+     12,
+     11.0,
+     6.0
+    ]
+   ]
+  },
+  "plat.lift": {
+   "sheet": "props",
+   "ppm": 160,
+   "dur": 0.1,
+   "frames": [
+    [
+     1154,
+     6,
+     578,
+     631,
+     1,
+     39.0
+    ]
+   ],
+   "kind": "plat",
+   "slice": [
+    159,
+    149
+   ],
+   "tile": 270,
+   "mid": "tile",
+   "vslice": [
+    239,
+    25
+   ],
+   "vtile": 91.75,
+   "top": 39.0,
+   "inset": [
+    1,
+    1
+   ],
+   "size": [
+    3.612,
+    3.944
+   ],
+   "feet": 631,
+   "hang": 3.7,
+   "support": "self",
+   "natural": 3.469
+  }
+ }
+}

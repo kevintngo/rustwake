@@ -1,0 +1,338 @@
+[
+ {
+  "name": "l2_mortar_load",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_load.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, kneeling in the same spot throughout. He loads the mortar, playing once. Frame 1: kneeling ready, a hand on the tube. Frame 2: he reaches back and takes one blunt round-nosed shell out of the bag. Frame 3: he lifts it up to the mouth of the tube in both hands. Frame 4: he holds it just inside the mouth of the tube. Frame 5: he lets go and the shell has dropped inside (it is not drawn any more); he ducks his head down, clapping both hands over his ears. Frames 6 to 8: he stays ducked down, hands over his ears, eyes squeezed shut behind the goggles, waiting. The tube and its baseplate never move. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_mortar_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_fire.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, kneeling in the same spot throughout. The shot, playing once. Frame 1: he is ducked down beside the tube with both hands clapped over his ears. Frame 2: the shot: the whole tube KICKS, jolting down hard on its baseplate and shuddering, its legs flexing, and he flinches, his helmet jolting up off his head a little. Frame 3: the tube springs back up. Frame 4: it settles. Frames 5 to 7: he straightens up, takes his hands off his ears and peers ahead to see where it landed. Frame 8: kneeling ready, a hand on the tube, as at the start of his idle. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_mortar_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_hurt.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, kneeling in the same spot throughout. A quick comic flinch that plays once: frame 1 kneeling ready; frame 2 he is jolted backward by a hit: shoulders hunched up, head snapped back, helmet knocked slightly askew; frame 3 he leans back, wincing; frame 4 he starts to straighten up; frames 5 to 8 he shakes it off and settles back to kneeling ready. The tube and the bag never move. Gentle and funny, no wound. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_mortar_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_death.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. A comic slapstick knock-out that plays once and stays inside the frame: frame 1 he is hit and jolts upright on his knees; frame 2 his helmet pops off and flies up out of the picture (it is not drawn again after frame 2); frames 3 and 4 he topples over backward to the LEFT, away from the tube, arms flailing; frames 5 to 8 he lands flat on his back with his boots in the air, then lies there dazed, goggles askew; the last frame holds that pose. Gentle and funny: no blood, no wound. The mortar tube on its baseplate and the shell bag stay exactly where they were on the ground. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_mortar_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_bonk.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, kneeling in the same spot throughout. His mortar has just been JAMMED by somebody landing on it from above. Frame 1: the tube is squashed down at an angle on its stand, its mouth dented and crumpled half shut, and he jumps in surprise. Frame 2: he leans over to look at it. Frame 3: he grabs the bent tube in both hands. Frames 4 to 8: he FUSSES with the jammed tube in a loop: he bangs on its side with his fist, peers into the crumpled mouth, shakes it, scratches his helmet, bangs it again, so that frame 8 leads straight back into frame 4. From frame 1 on the tube stays dented, crumpled and tipped at the same place on its baseplate. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Gentle and funny. The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_mortar_tumble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/mortar_tumble.gif",
+  "input": {
+   "prompt": "Using the MORTAR TROOPER of the FIRST reference image (the model sheet): a stocky enemy soldier KNEELING on his right knee, with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, and his short, fat, stubby MORTAR TUBE (dark gunmetal with two bands) standing on its square steel baseplate on the ground just in front of his knees, angled steeply up to the upper right on its small two-legged stand, and his canvas bag of three blunt round-nosed shells on the ground behind his heel. His low wall is NOT drawn (the game draws it in front of him), draw a hand-drawn cel animation: 8 frames. He has been kicked away from his mortar and sent flying, drawn IN PLACE (the game moves him): curled up into a tight round ball, knees pulled up to his chest, arms wrapped round his shins, chin tucked, his helmet still on his head, his cape wrapped round him, tumbling head over heels. The mortar tube and the bag are NOT drawn. A seamless 8-frame loop of exactly one full turn: the whole curled-up body rotates 45 degrees clockwise per frame (frame 1 head at the top, frame 3 head at the right, frame 5 head at the bottom, frame 7 head at the left), staying exactly the same size and centred on the same point in every frame. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very soldier from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/mortar.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_pillbox_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/pillbox_fire.gif",
+  "input": {
+   "prompt": "Using the PILLBOX of the FIRST reference image (the model sheet): a long, low, heavy bunker of stacked fat sandbags held in by thick timber corner posts and beams, with a perfectly FLAT roof of thick timber planks whose top edge is one straight level line, a flush square trapdoor hatch with an iron ring set into the roof left of centre, and a long, narrow firing slit framed in timber across the right half of the front wall with the dark barrel of a machine gun poking out of it to the right and a pair of glowing cyan-green goggles glinting in the dark of the slit, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. The bunker itself is EXACTLY the bunker of the second reference image and does not move at all: the same size and place, every sandbag, beam and plank identical on every frame, the roof's top edge one straight level line at the same height on every frame. Only the machine gun in the firing slit moves: it fires a burst of four, the barrel jolting back into the slit with recoil on frames 2, 4, 6 and 8 and pushing out again on frames 1, 3, 5 and 7, the goggles in the slit narrowing as he fires. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. The SECOND reference image is an approved frame of this very bunker from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/pillbox.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_pillbox_hatch",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/pillbox_hatch.gif",
+  "input": {
+   "prompt": "Using the PILLBOX of the FIRST reference image (the model sheet): a long, low, heavy bunker of stacked fat sandbags held in by thick timber corner posts and beams, with a perfectly FLAT roof of thick timber planks whose top edge is one straight level line, a flush square trapdoor hatch with an iron ring set into the roof left of centre, and a long, narrow firing slit framed in timber across the right half of the front wall with the dark barrel of a machine gun poking out of it to the right and a pair of glowing cyan-green goggles glinting in the dark of the slit, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. The bunker itself is EXACTLY the bunker of the second reference image and does not move at all: the same size and place, every sandbag, beam and plank identical on every frame, the roof's top edge one straight level line at the same height on every frame. Only the roof hatch and the crewman move, playing once. Frame 1: the flush trapdoor is shut. Frame 2: the trapdoor bursts open, flipping up on its back hinge to stand upright on the roof. Frames 3 to 5: a dazed crewman pops up out of the hatch to his waist (an ordinary-size soldier of the army: steel bucket helmet with one bone-white stripe knocked askew, goggles, sand scarf), arms flung up, mouth open. Frames 6 to 8: he sags, dizzy, swaying half out of the hatch, his arms dangling over the rim. Only his upper body shows above the roof; the roof stays flat. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very bunker from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/pillbox.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_pillbox_open",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/pillbox_open.gif",
+  "input": {
+   "prompt": "Using the PILLBOX of the FIRST reference image (the model sheet): a long, low, heavy bunker of stacked fat sandbags held in by thick timber corner posts and beams, with a perfectly FLAT roof of thick timber planks whose top edge is one straight level line, a flush square trapdoor hatch with an iron ring set into the roof left of centre, and a long, narrow firing slit framed in timber across the right half of the front wall with the dark barrel of a machine gun poking out of it to the right and a pair of glowing cyan-green goggles glinting in the dark of the slit, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. The bunker itself is EXACTLY the bunker of the second reference image and does not move at all: the same size and place, every sandbag, beam and plank identical on every frame, the roof's top edge one straight level line at the same height on every frame. The roof trapdoor stands OPEN, upright on its back hinge, and a dazed crewman (an ordinary-size soldier of the army: steel bucket helmet with one bone-white stripe knocked askew, goggles, sand scarf) sticks out of the hatch from the waist up, slumped forward over its rim, arms dangling, swaying slowly in a small dizzy circle: a smooth loop in which frame 8 leads straight back into frame 1. Only his upper body shows above the roof; the roof stays flat. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). The SECOND reference image is an approved frame of this very bunker from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/pillbox.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_pillbox_wreck",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/pillbox_wreck.gif",
+  "input": {
+   "prompt": "Using the PILLBOX of the FIRST reference image (the model sheet): a long, low, heavy bunker of stacked fat sandbags held in by thick timber corner posts and beams, with a perfectly FLAT roof of thick timber planks whose top edge is one straight level line, a flush square trapdoor hatch with an iron ring set into the roof left of centre, and a long, narrow firing slit framed in timber across the right half of the front wall with the dark barrel of a machine gun poking out of it to the right and a pair of glowing cyan-green goggles glinting in the dark of the slit, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It collapses, playing once and staying inside the frame, its foot staying in the same place on the ground. Frame 1: the whole bunker exactly as in the second reference image. Frame 2: the roof planks crack and sag in the middle. Frame 3: the timber posts buckle and lean. Frames 4 to 6: the roof caves in, the sandbag walls slump and burst outward, the machine gun barrel tips down and the goggles are gone. Frames 7 and 8: a low wrecked heap of burst, slumped sandbags and broken, splintered timbers and planks, as long as the bunker was and about half as tall, settled; the last frame holds. No fire, no smoke, no dust cloud. The SECOND reference image is an approved frame of this very bunker from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/pillbox.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_fire_fwd",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_fire_fwd.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the bike rolls along to the right on the spot (the game moves it), its wheels turning, the scarves of the rider and the gunner streaming out behind them in the wind, all three wheels on one level ground line. The GUNNER fires his swivel machine gun straight FORWARD, to the RIGHT, level, a burst of three: the gun jolts back with recoil on frames 2, 4 and 6 and his shoulders shake, frames 7 and 8 he holds his aim. The rider rides on, hunched over the bars. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_fire_back",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_fire_back.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the bike rolls along to the right on the spot (the game moves it), its wheels turning, the scarves of the rider and the gunner streaming out behind them in the wind, all three wheels on one level ground line. The GUNNER has twisted right round in the sidecar tub to face BACKWARD and swung his swivel machine gun round so it points straight BACKWARD, to the LEFT, level, over the back of the tub, firing a burst of three: the gun jolts with recoil on frames 2, 4 and 6, frames 7 and 8 he holds his aim. The rider rides on, hunched over the bars, glancing back. A smooth loop. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_swerve",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_swerve.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It lunges in to RAM, playing once: frame 1 riding along; frame 2 the rider hunches low over the bars and guns the engine, teeth gritted; frames 3 and 4 the bike surges forward with its front wheel lifting off the ground in a small wheelie, the sidecar rising on its spring, the gunner bracing against the rim; frame 5 the front wheel slams back down; frames 6 to 8 riding along again. The rear wheel stays on the ground throughout. Scarves streaming. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_hurt.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, riding: the bike rolls along to the right on the spot (the game moves it), its wheels turning, the scarves of the rider and the gunner streaming out behind them in the wind, all three wheels on one level ground line. A quick comic jolt that plays once: frame 1 riding; frame 2 a hit: the rider and the gunner both jolt and yelp, helmets knocked askew, the whole bike jolting and dipping on its springs; frame 3 they wince; frames 4 to 8 they shake it off and ride on as in frame 1. Gentle and funny, no wound. PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_wobble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_wobble.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. The rider has been knocked silly and the bike WEAVES out of control, a loop: the rider slumps back in the saddle, dazed, goggles askew, his hands slipping off the flapping handlebars; the front wheel swings and the whole bike pitches nose-down and nose-up in turn, wobbling (frames 1 to 4 one way, frames 5 to 8 back), the gunner clinging to the rim of the tub in panic, mouth wide. The wheels stay on the ground line. A smooth loop in which frame 8 leads back into frame 1. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "l2_biker_crash",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/cast/biker_crash.gif",
+  "input": {
+   "prompt": "Using the BIKER of the FIRST reference image (the model sheet): a long, sturdy army motorcycle with a SIDECAR on our side, painted steel blue-grey with one bone-white stripe on the tank and on the boat-shaped sidecar tub, three big chunky wheels (rear, front, and the sidecar's wheel under the middle of the tub, all separate and fully visible), each a knobbly dark tyre on a plain pressed-steel disc wheel; the RIDER, a soldier with a steel blue-grey bucket helmet with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a dusty sand-khaki scarf wrapped up over his lower face, a short sand-khaki canvas cape over his shoulders, charcoal-brown fatigues, leather webbing with pouches, canvas gaiters, brown gloves and boots, sits up in the saddle gripping the wide handlebars; the GUNNER, dressed the same, sits in the sidecar tub behind a small machine gun on a swivel post at the front of the tub, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT. It CRASHES, drawn IN PLACE (the game moves it), playing once and staying inside the frame. Frame 1: wobbling along. Frame 2: the front wheel digs in and the bike pitches forward, its back end rising. Frame 3: it flips over forward; the rider and the gunner are flung up and out of the picture (they are not drawn again from frame 3 on). Frame 4: the bike and sidecar crash down upside down. Frames 5 and 6: the upside-down wreck skids along the ground. Frames 7 and 8: it comes to rest: a low crumpled wreck lying upside down, the sidecar tub turned over with its long flat bottom on top forming a flat, level top, the bike crushed down beside it, the wheels bent and folded under it, about as long as the bike and a third as tall; the last frame holds. No muzzle flash, no smoke, no fire, no projectile, no shell casings. PROPORTIONS (most important): the machine is LONG AND LOW, exactly as in the second reference image: from the back of the rear wheel to the front of the front wheel it is 1.8 times as long as it is tall from the ground to the top of the rider's helmet. The riders are SMALL beside the machine: each rider's helmet is only two thirds as wide as one wheel, and the rider's helmet top is no higher than twice the height of a wheel. Use the whole width of the frame for the long machine. The SECOND reference image is an approved frame of this very motorbike and its two riders from the game: draw EXACTLY that, with the same proportions and build, the same size of the heads and helmets relative to the rest, the same gear in the same places, the same line weight, level of detail and colours; only the pose and what the description changes may change. Rendered exactly like the reference images: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, lots of lovingly drawn wear and dust, chunky squat cartoon soldiers about three heads tall. Exactly the same design, proportions, colours, gear and size on every frame, at the same scale across all frames, with the small details in the same places. The whole subject fits inside the frame with a little margin, its lowest point near the bottom. Nothing else: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no dust clouds, no sparks, no motion lines, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, clear shapes kept apart, big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lamps, no numbers, no lettering. All painted steel (helmets, the motorbike, the sidecar) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l2/cast/sheet/lineup_v2b.png",
+    "@art-src/l2/cast/anchors/biker.png"
+   ],
+   "image_size": {
+    "width": 1280,
+    "height": 704
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

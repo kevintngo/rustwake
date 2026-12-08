@@ -1,0 +1,72 @@
+[
+ {
+  "name": "lineup_v1a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sheet/lineup_v1a.png",
+  "input": {
+   "prompt": "A cast line-up model sheet of FIVE NEW enemy soldiers for an original hand-drawn 2D run-and-gun arcade game, on plain warm off-white paper. They belong to the same scrappy brigade as the soldiers in the FIRST reference image (the line-up sheet), with the same chunky squat cartoon build about three heads tall, oversized hands, boots and gear: dented steel bucket helmets with ONE bone-white painted stripe down the middle, steel chest plates with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide the eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots. Their paint is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and chipped edges, like the soldiers in the SECOND reference image (the forest painting); there is NO oxide red or orange paint anywhere on them. Five separate figures in a row with wide gaps between them, each in STRICT SIDE VIEW (profile) facing RIGHT, all drawn at the same scale and standing on one thin pencil ground line, with one faint thin pencil height line running across the whole sheet at the height of an ordinary soldier's helmet top (the heavy gunner rises well above it). Left to right: (1) BAZOOKA TROOPER: a stocky soldier in the standard steel bucket helmet, a long fat olive-drab launcher tube resting on his right shoulder, level and pointing straight forward, with a pistol grip, a simple flip-up sight and a flared back end sticking out well behind his shoulder; a bulging canvas satchel on his hip with the rounded olive noses of three spare rounds poking out of it. (2) SNIPER: a lean, lanky soldier, clearly thinner and narrower than the others, wearing a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a bucket helmet, the cyan-green goggles worn under the peak, a ragged camouflage-netting scarf in dull sage and khaki draped around his neck and shoulders with tatters hanging down his back, carrying a very long cartoonized bolt-action rifle with a big telescopic sight, held level in both hands, its barrel reaching far in front of him. (3) FLAMETHROWER TROOPER: a stocky soldier in the standard helmet with a quilted fire-proof neck curtain hanging from its back rim, a long heavy brown leather fire-proof apron down to his shins, big padded leather gauntlets up to his elbows, a BIG fuel tank strapped on his back (two fat round-ended olive-drab cylinders banded together, with a brass valve on top), a thick dark rubber hose looping from the tank to a long flame-gun wand held forward at waist height in both hands, its nozzle pointing straight ahead (no flame). (4) JETPACK TROOPER: a small soldier hovering a little above the ground line with his legs TUCKED UP under him (knees bent, boots together), a twin-cylinder jet pack strapped on his back (two upright steel blue-grey cylinders with brass bands and short flared nozzles pointing straight down, ending just below his seat, and a control handle at each side of his waist that he grips), big round flying goggles with cyan-green lenses over a rounded steel helmet with ear flaps and one bone-white stripe, and a canvas satchel of small round bombs slung across his chest. No flames, no exhaust, no smoke. (5) HEAVY GUNNER: a HUGE soldier, one and a half times as tall and twice as wide as the others, barrel-chested with enormous arms, hands and boots, a big steel helmet with one bone-white stripe, a riveted steel FACE PLATE covering his mouth and jaw below the cyan-green goggles, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle) at his hip in both hands, pointing straight forward, fed by a brass ammunition belt from a big round ammunition drum on his back. Each one must be recognisable from the others, and from the soldiers on the first reference image, by silhouette alone. Draw it in EXACTLY the rendering style of the reference images: rich hand-drawn ink-and-gouache animation art. Confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache cel colours with crisp shadow shapes and a thin warm coral rim light, a faint dry-brush grain inside the colour shapes. Chunky squat cartoon proportions about three heads tall (the heavy gunner bigger in every way), with lots of lovingly drawn small detail (stitching, straps, buckles, canvas folds, rivets, dents, scuffs, worn paint), in the spirit of richly detailed 1990s arcade run-and-gun character art but drawn as high-resolution ink-and-gouache animation cels, not pixel art. Comic and slapstick, not grim. Use the reference images for the army's look and the finish only; do not copy their poses. No muzzle flashes, no flames, no smoke, no bullets, no text, no labels, no numbers, no tick marks, no logos, no insignia, no emblems, no flags, no radios, no antennas, no headsets, no animals, no background scenery.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "lineup_v1b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sheet/lineup_v1b.png",
+  "input": {
+   "prompt": "A cast line-up model sheet of FIVE NEW enemy soldiers for an original hand-drawn 2D run-and-gun arcade game, on plain warm off-white paper. They belong to the same scrappy brigade as the soldiers in the FIRST reference image (the line-up sheet), with the same chunky squat cartoon build about three heads tall, oversized hands, boots and gear: dented steel bucket helmets with ONE bone-white painted stripe down the middle, steel chest plates with one bone-white stripe, round brass goggles with glowing cyan-green lenses that hide the eyes over a dark masked face, charcoal-brown fatigues with rolled sleeves, dark leather webbing with pouches, brown gloves and heavy brown boots. Their paint is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and chipped edges, like the soldiers in the SECOND reference image (the forest painting); there is NO oxide red or orange paint anywhere on them. Five separate figures in a row with wide gaps between them, each in STRICT SIDE VIEW (profile) facing RIGHT, all drawn at the same scale and standing on one thin pencil ground line, with one faint thin pencil height line running across the whole sheet at the height of an ordinary soldier's helmet top (the heavy gunner rises well above it). Left to right: (1) BAZOOKA TROOPER: a stocky soldier in the standard steel bucket helmet, a long fat olive-drab launcher tube resting on his right shoulder, level and pointing straight forward, with a pistol grip, a simple flip-up sight and a flared back end sticking out well behind his shoulder; a bulging canvas satchel on his hip with the rounded olive noses of three spare rounds poking out of it. (2) SNIPER: a lean, lanky soldier, clearly thinner and narrower than the others, wearing a soft PEAKED FIELD CAP (steel blue-grey with one bone-white stripe and a long stiff peak) instead of a bucket helmet, the cyan-green goggles worn under the peak, a ragged camouflage-netting scarf in dull sage and khaki draped around his neck and shoulders with tatters hanging down his back, carrying a very long cartoonized bolt-action rifle with a big telescopic sight, held level in both hands, its barrel reaching far in front of him. (3) FLAMETHROWER TROOPER: a stocky soldier in the standard helmet with a quilted fire-proof neck curtain hanging from its back rim, a long heavy brown leather fire-proof apron down to his shins, big padded leather gauntlets up to his elbows, a BIG fuel tank strapped on his back (two fat round-ended olive-drab cylinders banded together, with a brass valve on top), a thick dark rubber hose looping from the tank to a long flame-gun wand held forward at waist height in both hands, its nozzle pointing straight ahead (no flame). (4) JETPACK TROOPER: a small soldier hovering a little above the ground line with his legs TUCKED UP under him (knees bent, boots together), a twin-cylinder jet pack strapped on his back (two upright steel blue-grey cylinders with brass bands and short flared nozzles pointing straight down, ending just below his seat, and a control handle at each side of his waist that he grips), big round flying goggles with cyan-green lenses over a rounded steel helmet with ear flaps and one bone-white stripe, and a canvas satchel of small round bombs slung across his chest. No flames, no exhaust, no smoke. (5) HEAVY GUNNER: a HUGE soldier, one and a half times as tall and twice as wide as the others, barrel-chested with enormous arms, hands and boots, a big steel helmet with one bone-white stripe, a riveted steel FACE PLATE covering his mouth and jaw below the cyan-green goggles, carrying a big hand-held rotary machine gun (a cluster of six barrels, a boxy gunmetal body and a carry handle) at his hip in both hands, pointing straight forward, fed by a brass ammunition belt from a big round ammunition drum on his back. Each one must be recognisable from the others, and from the soldiers on the first reference image, by silhouette alone. Draw it in EXACTLY the rendering style of the reference images: rich hand-drawn ink-and-gouache animation art. Confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache cel colours with crisp shadow shapes and a thin warm coral rim light, a faint dry-brush grain inside the colour shapes. Chunky squat cartoon proportions about three heads tall (the heavy gunner bigger in every way), with lots of lovingly drawn small detail (stitching, straps, buckles, canvas folds, rivets, dents, scuffs, worn paint), in the spirit of richly detailed 1990s arcade run-and-gun character art but drawn as high-resolution ink-and-gouache animation cels, not pixel art. Comic and slapstick, not grim. Use the reference images for the army's look and the finish only; do not copy their poses. No muzzle flashes, no flames, no smoke, no bullets, no text, no labels, no numbers, no tick marks, no logos, no insignia, no emblems, no flags, no radios, no antennas, no headsets, no animals, no background scenery.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png",
+    "@concept/07-forest-v2-keyframe.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "lineup_v2a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sheet/lineup_v2a.png",
+  "input": {
+   "prompt": "Edit this model sheet. Keep figures 2, 3 and 5 (the sniper in the peaked cap, the flamethrower trooper and the huge heavy gunner), the paper, the pencil lines, the scale and the drawing style EXACTLY as they are. Redraw only two things. Figure 1, the bazooka trooper (far left): replace his flared launcher with a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (no flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, resting level on his right shoulder, pointing straight forward; his hip satchel now holds three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins). Figure 4, the flying trooper (second from the right): replace the pack on his back with a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames); everything else about him stays (legs tucked, round helmet with ear flaps and one bone-white stripe, cyan-green flying goggles, control handles in his fists, the satchel of small round bombs). Same steel blue-grey paint, same rich ink-and-gouache finish. No text, no labels, no numbers, no flames, no smoke.",
+   "image_urls": [
+    "@art-src/cast2/sheet/lineup_v1b.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "lineup_v2b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/sheet/lineup_v2b.png",
+  "input": {
+   "prompt": "Edit this model sheet. Keep figures 2, 3 and 5 (the sniper in the peaked cap, the flamethrower trooper and the huge heavy gunner), the paper, the pencil lines, the scale and the drawing style EXACTLY as they are. Redraw only two things. Figure 1, the bazooka trooper (far left): replace his flared launcher with a short, wide, straight recoilless 'stovepipe' gun: a plain fat olive-drab steel pipe of the SAME width along its whole length and open at both ends (no flare, no bell, no cone at either end), with two brass bands, a pistol grip and a small flip-up sight, resting level on his right shoulder, pointing straight forward; his hip satchel now holds three stubby blunt shells: short fat olive-and-brass cylinders with ROUNDED BLUNT noses and flat bases (no points, no fins). Figure 4, the flying trooper (second from the right): replace the pack on his back with a twin-fan flying pack strapped on his back with a leather harness: two small squat TURBINE CANS side by side, short wide steel blue-grey ducted-fan cowlings with a round wire grille on top and fan blades visible inside, open at the bottom, joined by brass pipes (no nozzles, no bells, no cones, no fins, no flames); everything else about him stays (legs tucked, round helmet with ear flaps and one bone-white stripe, cyan-green flying goggles, control handles in his fists, the satchel of small round bombs). Same steel blue-grey paint, same rich ink-and-gouache finish. No text, no labels, no numbers, no flames, no smoke.",
+   "image_urls": [
+    "@art-src/cast2/sheet/lineup_v1b.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

@@ -1,0 +1,117 @@
+{
+ "out": "film/shots/trailer-scout",
+ "frame": [
+  1920,
+  1080
+ ],
+ "scale": 1,
+ "flash": 0.15,
+ "snap": "20261208-194640",
+ "shots": {
+  "l2_mortar": {
+   "replay": "film/runs/p2/l2-w15-s7.json",
+   "at": 380,
+   "frames": 160
+  },
+  "l2_pillbox": {
+   "replay": "film/runs/p2/l2-w15-s7.json",
+   "at": 690,
+   "frames": 180
+  },
+  "l2_ride": {
+   "replay": "film/runs/p2/l2-w16-s7.json",
+   "at": 1040,
+   "frames": 320
+  },
+  "l2_nitro": {
+   "replay": "film/runs/p2/l2-w16-s7.json",
+   "at": 1640,
+   "frames": 600
+  },
+  "l2_bikes": {
+   "replay": "film/runs/p2/l2-w16-s7.json",
+   "at": 2640,
+   "frames": 300
+  },
+  "l2_leap": {
+   "replay": "film/runs/p2/l2-w16-s7.json",
+   "at": 3440,
+   "frames": 260
+  },
+  "l2_arch": {
+   "replay": "film/runs/p2/l2-w15-arch-s7.json",
+   "at": 280,
+   "frames": 280
+  },
+  "l2_dud": {
+   "replay": "film/runs/p2/l2-w20t-s7.json",
+   "at": 4760,
+   "frames": 200
+  },
+  "l2_kill": {
+   "replay": "film/runs/p2/l2-w20t-s7.json",
+   "at": 5420,
+   "frames": 420
+  },
+  "l3_storm": {
+   "replay": "film/runs/p2/l3-w15-s7.json",
+   "at": 40,
+   "frames": 560
+  },
+  "l3_satchel": {
+   "replay": "film/runs/p2/l3-w15-s7.json",
+   "at": 590,
+   "frames": 120
+  },
+  "l3_crane": {
+   "replay": "film/runs/p2/l3-w15-s7.json",
+   "at": 1360,
+   "frames": 460
+  },
+  "l3_takeoff": {
+   "replay": "film/runs/p2/l3-w16-s7.json",
+   "at": 1590,
+   "frames": 260
+  },
+  "l3_roll": {
+   "replay": "film/runs/p2/l3-w16-s1234.json",
+   "at": 2400,
+   "frames": 160
+  },
+  "l3_bomb": {
+   "replay": "film/runs/p2/l3-w16-s7.json",
+   "at": 3330,
+   "frames": 120
+  },
+  "l3_storm_cell": {
+   "replay": "film/runs/p2/l3-w16-s7.json",
+   "at": 2580,
+   "frames": 300
+  },
+  "l3_ship": {
+   "replay": "film/runs/p2/l3-w16-s7.json",
+   "at": 3760,
+   "frames": 420
+  },
+  "l3_wave": {
+   "replay": "film/runs/p2/l3-w15-s7.json",
+   "at": 4950,
+   "frames": 300
+  },
+  "l3_salvo": {
+   "replay": "film/runs/p2/l3-w20t-s7.json",
+   "at": 7080,
+   "frames": 220
+  },
+  "l3_final": {
+   "replay": "film/runs/p2/l3-w20t-s7.json",
+   "at": 7820,
+   "frames": 520
+  },
+  "l3_wave2": {
+   "replay": "film/runs/p2/l3-w15-s7.json",
+   "at": 6000,
+   "frames": 260
+  }
+ }
+}

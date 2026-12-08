@@ -1,0 +1,242 @@
+[
+ {
+  "name": "fx_muzzle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/muzzle.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A carbine muzzle flash pointing to the RIGHT that plays once over 8 frames. The gun muzzle is just off the left edge, at the middle of the frame height, and the flash starts at the left-middle edge. Frame 1: a small hot white-yellow four-pointed star. Frame 2: a sharp spiky flash: white core, yellow and orange petals, one long pointed tongue reaching right. Frame 3: the biggest, a wide diamond of yellow-white fire with orange edges and two short side spikes. Frame 4: smaller, breaking into three flame tongues. Frames 5 to 8: a little curl of pale grey smoke drifts right and up and thins away to nothing. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_muzzle_big",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/muzzle_big_v2.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A heavy gun muzzle blast pointing to the RIGHT that plays once over 8 frames. The muzzle is at the left edge, at the middle of the frame height, and the WHOLE effect stays inside the frame on every frame, never reaching the right edge or the top or bottom edge (keep a wide empty margin there). Frame 1: a hot white-yellow star at the muzzle. Frames 2 and 3: a cone of yellow-white and orange fire bursts out to the right, reaching about halfway across the frame, with jagged side spikes and a white-hot core. Frame 4: the fire shrinks and a small roll of grey-brown smoke pours out. Frames 5 to 8: the smoke drifts forward and upward as a few rounded puffs, thins into curls and vanishes, all within the middle of the frame. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_spark",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/spark.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: Bullet sparks on steel that play once over 8 frames, centred. Frame 1: a tiny white flash. Frames 2 and 3: a tight fan of short straight bright yellow-white spark streaks sprays out up and to the left, with a small orange star of impact at the centre. Frames 4 to 6: the streaks fly further, curve downward and turn orange. Frames 7 and 8: only a few tiny falling orange dots remain, then nothing. A small, one-sided spray, not a round burst. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_hit",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/hit.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A cartoon impact puff that plays once over 8 frames, centred. Frame 1: a small sharp white-yellow star. Frames 2 and 3: a round cloud of tan and dusty grey puffs bursts outward, with two small yellow five-pointed cartoon stars popping out of it. Frames 4 to 6: the puffs billow and spread, the stars spin and shrink. Frames 7 and 8: the dust breaks into a few small curls and fades away. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_explosion",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/explosion.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A cartoon explosion on the ground that plays once over 8 frames, centred a little below the middle of the frame. Frame 1: a sharp white-yellow flash star. Frames 2 and 3: it bursts into a big spiky ball of yellow and orange fire with a white-hot core, with a few chunks of scrap metal flung out. Frames 4 to 6: the fire curls into rolling rounded puffs of dark brown-grey smoke with orange undersides that rise and billow. Frames 7 and 8: the smoke breaks into shrinking curls and is almost gone. One big rounded blast, not a ring of streaks. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_explosion_big",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/explosion_big.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A huge cartoon explosion that plays once over 8 frames, centred a little below the middle of the frame. Frame 1: a big white-yellow flash. Frames 2 and 3: a towering mushroom of yellow, orange and red fire bursts upward with a white-hot core, flinging bent oxide-red armour plates, bolts and chunks of metal outward. Frames 4 to 6: it becomes a rolling column of dark charcoal-brown smoke with fiery orange undersides, the plates tumbling. Frames 7 and 8: the smoke spreads into big drifting puffs and starts to break apart. One big rounded blast, not a ring of streaks. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_dust",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/dust.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A landing dust puff that plays once over 8 frames. It sits on an invisible ground line at the bottom of the frame, centred. Frame 1: a small flat puff of tan sand dust at the centre bottom. Frames 2 to 4: two rolling curls of dust spread outward to the left and to the right along the ground, low and wide. Frames 5 to 7: the curls rise a little, thin out and break into small wisps. Frame 8: almost nothing left. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_smoke",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/smoke_v2.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: One puff of thick smoke rising from a point at the bottom centre of the frame, playing over 8 frames so that it can repeat: frame 1 a small dark charcoal-brown puff with a warm orange underside just above the bottom centre; frames 2 to 4 it swells and rises, drifting slightly to the left; frames 5 and 6 it is near the top half of the frame and starts to thin and break into curls; frames 7 and 8 only a few small faint curls remain high up, almost gone. Frame 8 is nearly empty so the next puff can follow. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_splash",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/splash.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A water splash in a shallow puddle that plays once over 8 frames. It sits on an invisible water line at the bottom of the frame, centred. Frame 1: a small flat ring of white water. Frames 2 and 3: a crown of pale blue-white water shoots up with a few round droplets. Frames 4 and 5: the crown reaches its highest, droplets fly out to both sides. Frames 6 to 8: it falls back into small drops and a low ripple, then nothing. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_flame",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/flame.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A small fire burning on a broken steel edge, in a seamless 8-frame loop: three or four tongues of yellow, orange and red flame lick upward from a flat line at the bottom centre of the frame, swaying and flickering into different shapes on every frame, with one or two small flame flecks breaking off at the top. No wood, no logs, no fuel visible, no smoke. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_stars",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/stars.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: A cartoon dizzy effect in a seamless 8-frame loop: three small bright yellow five-pointed stars with dark orange outlines circle around in a flat horizontal ellipse in the middle of the frame, like the stars over a knocked-out cartoon character's head. Each frame they have moved one eighth of the way round the ellipse; the star at the back is a little smaller. Only the three stars: no ring, no birds, no head. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ },
+ {
+  "name": "fx_canopy",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/fx/canopy.gif",
+  "input": {
+   "prompt": "Using the reference image only for its style and palette, draw: Using the patched oxide-red and cream striped parachute canopy of the paratrooper in the reference lineup as the design, draw the empty parachute alone collapsing to the ground, playing once over 8 frames: frame 1 the round canopy fully open with its lines hanging below; frames 2 and 3 it sags and tilts; frames 4 to 6 it folds over and crumples down as it falls; frames 7 and 8 it lies as a flat rumpled heap of striped cloth at the bottom centre of the frame. No soldier, no person. Hand-drawn cel effects animation in the manner of classic 1990s arcade and feature-film effects animators: opaque painted shapes with crisp edges and a thin coloured ink line on the outer edge, strong clear silhouettes that change shape from frame to frame, drawn on twos. Nothing else in frame: no ground, no characters, no text, no soft glow, no gradients. Transparent background.",
+   "image_urls": [
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "frame_count": 8,
+   "frame_duration_ms": 80,
+   "quality": "medium"
+  }
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "name": "mount_idle_v1",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/mount_idle_v1.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The FIRST reference image shows a soldier of the enemy army manning a heavy machine gun on a pintle post, behind its riveted steel splinter plate, seen from the waist up. Keep EXACTLY that machine gun, its splinter plate, its ammunition belt and its post: the same drawing, the same size, the same place in the frame, the bottom of the post on the same row, the barrel level and pointing right. Replace the soldier with HER, the young woman soldier of the second reference image (her whole sprite exactly as it must be drawn): the same sand-tan helmet with brass goggles, face, dark-brown hair and short ponytail, coral-red scarf, mustard jacket, webbing belt and brown fingerless gloves, the same line weight and colours. She is seen from the waist up behind the gun exactly like him, her belt on the same row as the bottom of the post, nothing of her below the belt. She is a SMALLER, slimmer figure than that soldier: keep exactly her proportions from the second reference image (the helmet and head together are only about a quarter of her full height; from her belt up to the top of her helmet is a little more than half of her full height), so her helmet is smaller than his and its top is lower in the frame than his was, by about an eighth of the picture's height. She stands behind the gun facing RIGHT in strict side view (profile), both hands gripping the two spade handles at the back of the gun (shown in the third reference image, the same gun alone), elbows bent, her shoulder close behind the gun, her eyes along the barrel; the splinter plate covers the front of her body. No carbine and no other weapon: only this machine gun. A looping idle: she keeps watch, scanning the bank ahead: over the 8 frames she slowly swings the gun a few degrees up (frames 1 to 4) and back down to level (frames 5 to 8), turning her head with it, her shoulders breathing, the coral scarf and the ponytail stirring in the wind. Frame 1 has the gun level, exactly as in the first reference image. The post and its bottom do not move: they stay in exactly the same place on every frame. No muzzle flash, no smoke, no bullets. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky proportions exactly as in the second reference image (about four heads tall, helmet included). The framing is exactly that of the first reference image. Only this one character and this gun: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@art-src/haz/ref/gunner_f0.png",
+    "@art-src/hero2/anchor_whole.png",
+    "@art-src/haz/ref/gun_alone.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "mount_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/mount_idle.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The FIRST reference image is frame 1 of this animation exactly as it must be drawn: her at this machine gun on its pintle post, behind its splinter plate, seen from the waist up. Draw EXACTLY that heroine, gun, splinter plate, ammunition belt and post, at the same size and in the same place in the frame, her gloved hands on the gun's handles behind the plate; the bottom of the post stays on the same row and in the same place on every frame. The second reference image is her whole sprite (her proportions and colours), the third the gun alone. A looping idle: she keeps watch, scanning the bank ahead: she breathes, her shoulders rising and falling a little, she turns her head slightly up and back down, her eyes searching, the coral scarf and the ponytail stirring in the wind, her whole upper body swaying very slightly. The machine gun, its splinter plate, its ammunition belt and its post do NOT move at all: they are exactly the same drawing in exactly the same place on every frame, the barrel level; only she moves. No muzzle flash, no smoke, no bullets. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky proportions exactly as in the second reference image (about four heads tall, helmet included). The framing is exactly that of the first reference image. Only this one character and this gun: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@art-src/hero2/mount_ref.png",
+    "@art-src/hero2/anchor_whole.png",
+    "@art-src/haz/ref/gun_alone.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "mount_fire",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/mount_fire.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, draw a hand-drawn cel animation: 8 frames.  The FIRST reference image is frame 1 of this animation exactly as it must be drawn: her at this machine gun on its pintle post, behind its splinter plate, seen from the waist up. Draw EXACTLY that heroine, gun, splinter plate, ammunition belt and post, at the same size and in the same place in the frame, her gloved hands on the gun's handles behind the plate; the bottom of the post stays on the same row and in the same place on every frame. The second reference image is her whole sprite (her proportions and colours), the third the gun alone. A looping burst of fire: frame 1 she aims, still, the gun level; frames 2, 4 and 6 the gun fires and KICKS with a hard recoil: it tips its muzzle up a little, turning on the top of its post, and jolts back a little toward her, while her shoulders, arms and helmet shudder back, her teeth gritted; frames 3, 5 and 7 it returns to level; frame 8 is like frame 1; the ammunition belt jumps, the scarf whips. The post and its bottom do not move: they stay in exactly the same place on every frame, and the gun stays seated on top of the post. No muzzle flash, no smoke, no bullets, no spent cases. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky proportions exactly as in the second reference image (about four heads tall, helmet included). The framing is exactly that of the first reference image. Only this one character and this gun: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@art-src/hero2/mount_ref.png",
+    "@art-src/hero2/anchor_whole.png",
+    "@art-src/haz/ref/gun_alone.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

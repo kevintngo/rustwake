@@ -1,0 +1,255 @@
+[
+ {
+  "name": "truck1",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck1.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one canvas-topped military troop truck on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. a heavy military truck of that invented army, not any real make: no real grille, no badge, no lettering, no numbers, no insignia, no emblems, no stars. Worn olive-drab riveted steel with rust-brown streaks running down from the rivets, dents, scrapes and chipped paint showing bare metal, and one plain, faded CREAM stripe painted along the body (the army's only marking). The CAB is at the RIGHT end: a boxy steel cab with a FLAT, LEVEL roof, a flat upright windscreen of dark glass, one small dark side window and a plain door with a step below it (nobody inside), a short flat-topped bonnet in front of it with plain horizontal steel slats at its very front and a heavy steel front bumper; behind the cab a long cargo bed with low riveted steel side boards, and over the bed a big khaki-olive CANVAS TILT stretched TAUT over hidden hoops: a long box-shaped canvas cover with a FLAT, LEVEL top and straight upright ends, its bottom edge tied down with short ropes along the straight top rail of the side boards; the canvas is worn, with two or three darker sewn-on repair patches low on its side, but pulled tight with no sag; the canvas top is the highest point of the truck, a little higher than the cab roof; a sturdy steel chassis rail runs under everything, with a heavy steel towing hitch at the very back. The truck is about three and a half times as long as it is tall from the bottom of its chassis to its highest roof. THE WHEELS HAVE BEEN TAKEN OFF: under the mudguards the three big round wheel arches (one under the cab, two close together under the rear of the body) are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The truck floats in the air with nothing under it. Every top a person can stand on (the canvas top and the cab roof) is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and the band just below each such edge, about a sixth of the truck's height deep, is CALM: plain, evenly lit worn paint or canvas in a middle tone, with no rivets, no stripe, no dark marks and no bright highlights in it, so a small figure standing on top reads clearly against it.  Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no driver, no animals, no lamps lit, no searchlight, no radios, no antennas, no aerials, no flags, no signs, no writing, no letters, no numbers, no number plate, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no dust, no ground, no road, no shadow under it, no rails. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck2",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one military flatbed truck on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. a heavy military truck of that invented army, not any real make: no real grille, no badge, no lettering, no numbers, no insignia, no emblems, no stars. Worn olive-drab riveted steel with rust-brown streaks running down from the rivets, dents, scrapes and chipped paint showing bare metal, and one plain, faded CREAM stripe painted along the body (the army's only marking). The CAB is at the RIGHT end: a boxy steel cab with a FLAT, LEVEL roof, a flat upright windscreen of dark glass, one small dark side window and a plain door with a step below it (nobody inside), a short flat-topped bonnet in front of it with plain horizontal steel slats at its very front and a heavy steel front bumper; behind the cab a long, flat, completely EMPTY flatbed of thick weathered timber planks on the steel chassis, its top edge one straight level line from the back of the cab to the rear end, and along it a LOW STAKE SIDE: a row of short, separate upright timber stakes, about knee high to a soldier, standing in iron pockets along the bed edge with clear gaps between them and nothing joining their tops. Nothing at all on the bed: no cargo, no crates, no drums, no tarp; a sturdy steel chassis rail runs under everything, with a heavy steel towing hitch at the very back. The truck is about four times as long as it is tall from the bottom of its chassis to its highest roof. THE WHEELS HAVE BEEN TAKEN OFF: under the mudguards the three big round wheel arches (one under the cab, two close together under the rear of the body) are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The truck floats in the air with nothing under it. Every top a person can stand on (the flatbed's plank top and the cab roof) is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and the band just below each such edge, about a sixth of the truck's height deep, is CALM: plain, evenly lit worn paint or canvas in a middle tone, with no rivets, no stripe, no dark marks and no bright highlights in it, so a small figure standing on top reads clearly against it.  Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no driver, no animals, no lamps lit, no searchlight, no radios, no antennas, no aerials, no flags, no signs, no writing, no letters, no numbers, no number plate, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no dust, no ground, no road, no shadow under it, no rails. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck3",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck3.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one military tanker truck on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. a heavy military truck of that invented army, not any real make: no real grille, no badge, no lettering, no numbers, no insignia, no emblems, no stars. Worn olive-drab riveted steel with rust-brown streaks running down from the rivets, dents, scrapes and chipped paint showing bare metal, and one plain, faded CREAM stripe painted along the body (the army's only marking). The CAB is at the RIGHT end: a boxy steel cab with a FLAT, LEVEL roof, a flat upright windscreen of dark glass, one small dark side window and a plain door with a step below it (nobody inside), a short flat-topped bonnet in front of it with plain horizontal steel slats at its very front and a heavy steel front bumper; behind the cab a long, fat, round steel TANK lying along the chassis: a horizontal cylinder with rounded domed ends, riveted bands around it, the cream stripe running along its middle; on top of the tank, along its whole length, a FLAT, LEVEL steel WALKWAY of chequer plate, and along the walkway a simple low RAILING of thin steel posts spaced well apart with ONE thin top rail, about waist high to a soldier; two round HATCHES sit on the walkway, one in the front third and one in the rear third of the tank: low, flat, domed steel lids with clamps, each about a quarter as wide as the tank is tall; a sturdy steel chassis rail runs under everything, with a heavy steel towing hitch at the very back. The truck is about three and a half times as long as it is tall from the bottom of its chassis to its highest roof. The walkway's top edge is the straight level line along the top of the tank, below the railing. THE WHEELS HAVE BEEN TAKEN OFF: under the mudguards the three big round wheel arches (one under the cab, two close together under the rear of the body) are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The truck floats in the air with nothing under it. Every top a person can stand on (the walkway on top of the tank and the cab roof) is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and the band just below each such edge, about a sixth of the truck's height deep, is CALM: plain, evenly lit worn paint or canvas in a middle tone, with no rivets, no stripe, no dark marks and no bright highlights in it, so a small figure standing on top reads clearly against it.  Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no driver, no animals, no lamps lit, no searchlight, no radios, no antennas, no aerials, no flags, no signs, no writing, no letters, no numbers, no number plate, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no dust, no ground, no road, no shadow under it, no rails. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck4",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck4.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one armoured military lead truck on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. a heavy military truck of that invented army, not any real make: no real grille, no badge, no lettering, no numbers, no insignia, no emblems, no stars. Worn olive-drab riveted steel with rust-brown streaks running down from the rivets, dents, scrapes and chipped paint showing bare metal, and one plain, faded CREAM stripe painted along the body (the army's only marking). The CAB is at the RIGHT end: a boxy cab clad in thick riveted ARMOUR PLATES with a FLAT, LEVEL armoured roof and a hinged armoured shutter over the windscreen leaving only a narrow dark vision slit, a short flat-topped bonnet in front of it with plain horizontal steel slats at its very front and a heavy steel front bumper; behind the cab a big, FLAT ARMOURED BOX body of heavy riveted steel plates with a FLAT, LEVEL roof a little higher than the cab roof, a heavy armoured door with big hinges at its rear end, a row of three small closed firing ports along its side and heavy armoured skirts over the wheel arches; a massive riveted ram bumper at the front. It is the heaviest and most solid of the convoy's trucks; a sturdy steel chassis rail runs under everything, with a heavy steel towing hitch at the very back. The truck is about three and a half times as long as it is tall from the bottom of its chassis to its highest roof. THE WHEELS HAVE BEEN TAKEN OFF: under the mudguards the three extra big round wheel arches (one under the cab, two close together under the rear of the body) are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The truck floats in the air with nothing under it. Every top a person can stand on (the armoured box roof and the cab roof) is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and the band just below each such edge, about a sixth of the truck's height deep, is CALM: plain, evenly lit worn paint or canvas in a middle tone, with no rivets, no stripe, no dark marks and no bright highlights in it, so a small figure standing on top reads clearly against it.  Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no driver, no animals, no lamps lit, no searchlight, no radios, no antennas, no aerials, no flags, no signs, no writing, no letters, no numbers, no number plate, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no dust, no ground, no road, no shadow under it, no rails. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck_supply",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck_supply.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one small open military supply truck on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. a heavy military truck of that invented army, not any real make: no real grille, no badge, no lettering, no numbers, no insignia, no emblems, no stars. Worn olive-drab riveted steel with rust-brown streaks running down from the rivets, dents, scrapes and chipped paint showing bare metal, and one plain, faded CREAM stripe painted along the body (the army's only marking). The CAB is at the RIGHT end: a boxy steel cab with a FLAT, LEVEL roof, a flat upright windscreen of dark glass, one small dark side window and a plain door with a step below it (nobody inside), a short flat-topped bonnet in front of it with plain horizontal steel slats at its very front and a heavy steel front bumper; behind the cab a short OPEN cargo bed whose floor edge is one straight level line, with only a very low steel lip along it (ankle high), and on the bed, just behind the cab, one short, stubby, EMPTY steel pintle post standing upright on the bed floor (no gun on it), like the empty gun post on the back of the field car in the THIRD image; the rear half of the bed is clear and empty. It is a smaller, shorter truck than the army's big cargo trucks; a sturdy steel chassis rail runs under everything, with a heavy steel towing hitch at the very back. The truck is about three times as long as it is tall from the bottom of its chassis to its highest roof. THE WHEELS HAVE BEEN TAKEN OFF: under the mudguards the two big round wheel arches (one under the cab and one under the bed) are completely EMPTY half-round openings with a dark shadowed wheel well inside, and there is NOTHING in them: no tyres, no wheels, no hubs, no axles, no springs hanging down. The truck floats in the air with nothing under it. Every top a person can stand on (the bed floor and the cab roof) is ONE perfectly straight, level, horizontal top edge with no sag, no tilt and no bumps, and the band just below each such edge, about a sixth of the truck's height deep, is CALM: plain, evenly lit worn paint or canvas in a middle tone, with no rivets, no stripe, no dark marks and no bright highlights in it, so a small figure standing on top reads clearly against it.  Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no driver, no animals, no lamps lit, no searchlight, no radios, no antennas, no aerials, no flags, no signs, no writing, no letters, no numbers, no number plate, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no dust, no ground, no road, no shadow under it, no rails. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "truck_wheel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/truck_wheel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. The THIRD image shows two finished vehicles of the same enemy army (a field car drawn without its wheels, and a river gunboat): the truck belongs to that army, so match their paint, rust, rivets, canvas and finish exactly. Draw one heavy military truck wheel on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One heavy military truck wheel, seen exactly from the side so it is a perfect circle: a fat dark brown-black rubber tyre with a bold, chunky tread of big square blocks all round its edge and a worn sidewall, on a steel disc wheel painted olive drab with a ring of eight big wheel nuts round a big domed hub. Clear ASYMMETRIC marks so its turning reads: one big rust stain running from the hub toward the rim on one side only, one bright patch of chipped paint showing bare steel at another spot of the disc, and one deep gash in the tyre's sidewall. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png",
+    "@art-src/l2/haz/ref/army.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "barricade",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/barricade.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one timber road barricade on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A timber road barricade of the enemy army, built across a canyon road, about twice as wide as it is tall: two heavy X-shaped trestles of rough squared timber beams, one at each end, joined by three thick horizontal timber beams bolted across them at different heights, the top beam's top edge one straight level line; iron bolts, strap irons and rope lashings at the joints; a few heavy sandstone blocks piled at the feet of the trestles; the wood weathered grey-brown with splits and knots; the top beam painted with faded alternating cream and olive bands. The bottom of the drawing (the feet and the stones) is one straight level line. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "planks",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/planks.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw three loose broken timber pieces on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Three loose pieces of broken barricade timber, side by side in a row with wide empty gaps between them, each lying horizontal: at the LEFT a long squared beam with one end splintered; in the MIDDLE a shorter broken plank with a jagged splintered break and an iron strap bolted across it; at the RIGHT a short chunk of beam with a rusty bolt sticking out. Weathered grey-brown wood with splits and knots; the long beam has a faded cream and olive band painted on it. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "ramp",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/ramp.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one rideable stone ramp on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A rideable stone RAMP built across a canyon road for cars to drive up: a long, low wedge of big cut sandstone blocks and packed rubble, about three and a third times as long as it is tall at its high end. Its TOP is ONE perfectly straight sloping line rising evenly from the road at its thin LEFT tip to its highest point at the RIGHT end, where it ends in a steep upright face of stacked cut blocks; the sloping surface is packed earth and flat worn stone slabs, smooth enough to drive on; its bottom edge is one straight level line. Made of banded SANDSTONE exactly like the canyon of the FIRST image: warm terracotta, cream and dusty mauve bands, the sunlit faces warm, the shadow faces cool blue-violet, crisp cracks. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "rocks",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/rocks.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw two road rocks and one boulder on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Three separate pieces of banded SANDSTONE exactly like the canyon of the FIRST image: warm terracotta, cream and dusty mauve bands, the sunlit faces warm, the shadow faces cool blue-violet, crisp cracks, side by side in a row with wide empty gaps between them: at the LEFT a low road rock, a chunky rounded slab about one and three quarter times as wide as it is tall with a flat bottom; in the MIDDLE a second, different road rock of the same size, more angular and blocky, two stacked plates, with a flat bottom; at the RIGHT one big round BOULDER, nearly a perfect ball in outline, as wide as it is tall and about two and a half times as tall as the rocks, with clear deep cracks and a few darker patches so its rolling reads. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "rubble",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/rubble.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw three falling chunks of rock on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Three separate falling chunks of banded SANDSTONE exactly like the canyon of the FIRST image: warm terracotta, cream and dusty mauve bands, the sunlit faces warm, the shadow faces cool blue-violet, crisp cracks broken off a canyon cliff, side by side in a row with wide empty gaps between them: at the LEFT a big angular chunk, in the MIDDLE a medium wedge-shaped chunk about two thirds of its size, at the RIGHT a small blocky chunk about half its size; each a solid lump with sharp fresh broken faces (paler cream where freshly broken) and weathered terracotta and mauve outer faces. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "conveyor",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/conveyor.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one quarry belt conveyor on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A quarry stone CONVEYOR seen exactly from the side: one long, straight, perfectly LEVEL belt conveyor reaching from near the left edge of the picture to near the right edge: a thick dark rubber BELT with raised cross cleats at an even short spacing, running round one big round steel END ROLLER at each end (each roller with a hub and spokes), on a long riveted steel side frame with small idler rollers showing under the top run; the frame stands on FIVE identical sturdy timber LEGS with steel feet, at exactly even spacing, each braced with one diagonal cross brace, reaching straight down to the bottom of the picture. The belt's top edge is ONE straight level line, about one fifth of the conveyor's length above the feet of the legs. Rust, worn olive paint on the steel, grey weathered timber; no stones on the belt. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "crane",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l2/haz/crane_v2.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game: its rich, crisp finish is the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their rendering exactly. Draw one quarry crane hook carrying a cut stone block on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with visible brush texture, crisp dark shadow shapes, deep saturated colour (never pale, never washed out, no milky haze), lovingly painted wear and texture, strong form light from the upper LEFT and dark confident shadows on the lower right, so it reads as a bold clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A quarry crane's lifting rig hanging perfectly still in the air: at the top a heavy iron CHAIN hangs straight down from the top edge of the picture to a big rusty iron crane HOOK (a thick curved hook hanging from a small iron pulley block); on the hook hangs a two-leg chain SLING whose two chains run straight down and outward to two iron lifting eyes set in the top of a big CUT STONE BLOCK of cream and terracotta sandstone, one eye near each end of its top: a neat, sawn, heavy block that is NEARLY SQUARE in this side view, only one third wider than it is tall (width 4 to height 3: a big chunky cube of stone, NOT a flat slab), its TOP one perfectly flat, level line between and beyond the two lifting eyes, chisel marks and drill grooves on its face. Everything is symmetric about the vertical chain; the block is big and fills the whole lower half of the picture from side to side. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle, facing RIGHT (its front is at the right). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no radios, no antennas, no flags or pennants, no signs, no writing, no letters, no numbers, no insignia, no emblems, no stars, no symbols, no skulls, no fire, no smoke, no water, no splashes, no dust clouds, no ground, no road, no grass, no muzzle flash. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/12-canyon-convoy-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "name": "hero_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_idle.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a looping idle on the spot, standing with her feet planted apart. She holds the carbine with both hands, the stock tucked against her right shoulder, the barrel pointing straight forward to the right and perfectly level at chest height, the whole carbine clearly visible in front of her body. She breathes: over the 8 frames her chest and shoulders rise gently (frames 1 to 4) and fall (frames 5 to 8), the helmet bobs very slightly, and the long tattered coral scarf tails flutter behind her in a light sea breeze, rippling a little differently on every frame. Her feet do not move. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_run",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_run.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a bouncy cartoon run cycle on the spot (treadmill run, she stays centred in the frame and runs toward the right). She holds the carbine with both hands, the stock tucked against her right shoulder, the barrel pointing straight forward to the right and perfectly level at chest height, the whole carbine clearly visible in front of her body; the carbine stays steady and aimed forward while her legs run. The long coral scarf streams out horizontally behind her. A full cycle of 8 different poses: frames 1 to 4 the right leg leads (contact, down, passing, up), frames 5 to 8 the left leg leads (contact, down, passing, up), with a clear gap between the legs and a bouncy up-and-down of the body. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_idle_up",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_idle_up.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a looping idle on the spot, standing with her feet planted apart, aiming upward. She holds the carbine with both hands, the stock tucked against her shoulder, the barrel raised steeply about 55 degrees above level, pointing up and forward to the upper right, the whole carbine clearly visible in front of her body. She breathes: her chest and shoulders rise gently (frames 1 to 4) and fall (frames 5 to 8), and the coral scarf tails flutter behind her. Her feet do not move. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_run_up",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_run_up.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a bouncy cartoon run cycle on the spot (treadmill run, she stays centred and runs toward the right) while aiming upward. She holds the carbine with both hands, the stock tucked against her shoulder, the barrel raised steeply about 55 degrees above level, pointing up and forward to the upper right, the whole carbine clearly visible in front of her body; the carbine stays steady at that angle while her legs run. The coral scarf streams out behind her. A full cycle of 8 different poses: frames 1 to 4 the right leg leads (contact, down, passing, up), frames 5 to 8 the left leg leads (contact, down, passing, up), with a clear gap between the legs and a bouncy up-and-down of the body. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_crouch",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_crouch.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a HELD very low duck under incoming fire, looping on the spot. In ALL 8 frames she is down on both knees, sitting back on her heels, her back hunched and bent forward and her head pulled down low between her shoulders, so the top of her helmet is only a little higher than half of her standing height and the whole figure is wider than it is tall. The carbine is held level with both hands close under her chin, aimed straight forward to the right. She never stands up and never rises between frames; the only changes are a gentle breathing motion of her shoulders, a tiny bob of the helmet and the coral scarf tails fluttering behind her. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_jump",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_jump.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a jump drawn IN PLACE (the game moves her, so her helmet stays at about the same height in every frame and only her body and legs change shape), carbine held level and forward in both hands throughout. Frame 1 take-off: knees bent, pushing off on her toes. Frames 2 and 3 rising: body stretched upward, legs trailing straight below, scarf whipping down behind. Frames 4 and 5 apex: knees tucked up high to her chest, a compact floating pose. Frames 6 and 7 falling: legs extending down and reaching for the ground, scarf and ponytail flying upward. Frame 8 landing: knees bent absorbing the impact, slightly squashed. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_roll",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_roll.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet: a fast forward dodge roll drawn ON THE SPOT (the game moves her), playing once. Frame 1 she ducks low and dives forward to the right. Frames 2 to 6 she is curled into a tight ball tumbling head over heels forward, the ball turning a quarter turn clockwise each frame (helmet at the right, at the bottom, at the left, at the top), the carbine hugged to her chest and the coral scarf wrapping around her. Frame 7 she comes out of the roll onto one knee. Frame 8 she is back up in a low crouch, carbine level, ready to run. The bottom of the figure stays on the same ground line in every frame. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_throw",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_throw.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet, feet planted in the same spot throughout. An overhand grenade lob that plays once. Frame 1 ready stance: the carbine held in her left hand pointing down and forward, a small round olive hand grenade in her raised right hand. Frames 2 and 3 the wind-up: she leans back, the throwing arm cocked far back behind her helmet. Frame 4 the release: the throwing arm whips forward over her head with a bold hand-drawn smear arc, hand open and EMPTY, the grenade already gone. Frames 5 to 8 the follow-through and recovery: she leans forward, then settles back to a ready stance with both hands on the carbine. No grenade is drawn after frame 3. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_hurt.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet, feet roughly in the same spot. A comic hit flinch that plays once: frame 1 ready stance with the carbine level; frame 2 she is jolted backward, eyes squeezed shut, mouth in a yelp, helmet knocked askew, arms jerked up; frames 3 and 4 she staggers back on her heels; frames 5 to 8 she shakes it off and recovers to the ready stance of frame 1. Gentle and funny, no wound. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_death.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet. A slapstick knock-out that plays once and stays inside the frame: frame 1 she is jolted by a hit, eyes squeezed shut; frame 2 she is knocked backward off her feet, arms and legs flung up, the carbine flying loose; frames 3 and 4 she falls backward through the air; frame 5 she lands flat on her back with a little bounce; frames 6 to 8 she lies flat on her back with her helmet tipped over her eyes, dazed, with little cartoon stars and swirls circling above her head; the last frame holds that pose. Gentle and funny: no blood, no wound. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "hero_victory",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/chars/hero_victory.gif",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a hand-drawn cel animation: 8 frames. Strict SIDE view (profile) facing RIGHT, exactly like figure 1 on the sheet, turned slightly toward the viewer. A looping victory cheer on the spot: she bounces on her toes and thrusts the carbine high above her head in one hand while the other fist pumps, with a huge happy grin, the coral scarf fluttering. Two bounces in 8 frames: frames 1 to 4 down, up, top, down; frames 5 to 8 the same again. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (pouches, straps, patches, stripes) in the same places on every frame. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. The whole figure fits inside the frame with a little margin, feet near the bottom. Only this one character: no ground, no cast shadow, no other characters, no muzzle flash, no bullets, no smoke, no text. Transparent background. It must read instantly when shrunk to a tiny game sprite: a bold, continuous dark outline around the whole silhouette, an open, clear pose with the arms, legs and weapon kept apart from the body, and big clean areas of the identifying colours. No insignia, no emblems, no flags, no radios, no antennas, no headsets.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

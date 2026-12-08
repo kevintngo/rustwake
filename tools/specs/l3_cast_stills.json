@@ -1,0 +1,56 @@
+[
+ {
+  "name": "l3_proj_still",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/proj_still.png",
+  "input": {
+   "prompt": "Three separate game props in a row, all at the same scale, from the FIRST reference image (the model sheet). LEFT: the sapper's SATCHEL CHARGE lying flat on its bottom on the ground, its lamp OFF: a squat, boxy satchel of pale bone-white canvas, a little wider than it is tall (5 wide to 4 tall), with leather straps, two brass buckles and a carrying strap, and one small round electric lamp in a little brass cage standing on its top flap, its glass dark and unlit. MIDDLE: exactly the same satchel in exactly the same pose and size, but its lamp is ON: the little glass glowing bright warm amber-red with a small soft glow round it. RIGHT: the diver's HARPOON, lying perfectly horizontal and pointing RIGHT, as long as both satchels side by side are wide and more: a long, plain, polished steel rod with a short, stubby, plain iron cone head on its right end (no barbs, no fins, no flights, no feathers) and a small brass collar and a plain brass end cap on its left end. Drawn as hand-inked animation cels in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm floodlight from the upper right and cool blue shadow, bright wet rain highlights, lovingly drawn wear. Strict side view, as in a side-scrolling game. Only these objects, each on its own with wide gaps between them: no ground, no water, no cast shadow, no motion lines, no sparks, no smoke, no text, no numbers, no letters. Transparent background. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v1b_fix.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l3_tumble_still",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/tumble_still.png",
+  "input": {
+   "prompt": "Three separate characters in a row from the FIRST reference image (the model sheet), each CURLED UP INTO A TIGHT ROUND BALL as if tumbling head over heels through the air, knees pulled up to the chest, arms wrapped round the shins, chin tucked, all three drawn at the same scale as on the sheet. LEFT: the SAPPER (pale buff oilskin cape wrapped round him, steel bucket helmet with its bone-white stripe, brass goggles with glowing cyan-green lenses; WITHOUT his satchel). MIDDLE: the DIVER (dark glossy rubber suit, hood with its bone-white stripe, brass-rimmed mask with cyan-green glass, the two brass cylinders on his back; WITHOUT his harpoon gun). RIGHT: the big WELDER (steel helmet and welding mask with the glowing cyan-green slit, leather apron, gauntlets, the cream-white gas bottle with its brass cap still strapped along his back, sticking out a little past the ball; WITHOUT his torch). Each is compact and round, the helmet at the top. Drawn as hand-inked animation cels in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm floodlight from the upper right and cool blue shadow, bright wet rain highlights, lovingly drawn wear. Strict side view, as in a side-scrolling game. Only these objects, each on its own with wide gaps between them: no ground, no water, no cast shadow, no motion lines, no sparks, no smoke, no text, no numbers, no letters. Transparent background. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering. All painted steel (helmets, the welding mask) is a muted, slightly worn steel blue-grey (about #5d6a7c) with deeper indigo shadows and one bone-white stripe, exactly as in the reference images; there is NO red or orange paint anywhere.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v1b_fix.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "l3_box_still",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/box_still.png",
+  "input": {
+   "prompt": "Three separate things in a row, all at the same scale, from the FIRST reference image (the model sheet). LEFT: the sapper's small WOODEN CHARGE BOX standing on its bottom on the ground, its lamp OFF: a squat box of pale scrubbed pine planks, a little wider than it is tall (5 wide to 4 tall), dark iron corner brackets, a loop of thick rope on its lid as the handle, and one small round electric lamp in a little brass cage standing on the lid, its glass dark and unlit. MIDDLE: exactly the same box in exactly the same pose and size, but its lamp is ON: the little glass glowing bright warm amber-red with a small soft glow round it. RIGHT: the SAPPER (the second figure on the sheet: his steel bucket helmet with its bone-white stripe, brass goggles with glowing cyan-green lenses, his short pale buff oilskin cape and the coil of pale fuse cord on his shoulder; WITHOUT his box) CURLED UP INTO A TIGHT ROUND BALL as if tumbling head over heels through the air, knees pulled up to the chest, arms wrapped round the shins, chin tucked, the helmet at the top, drawn at the same scale as on the sheet. Drawn as hand-inked animation cels in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm floodlight from the upper right and cool blue shadow, bright wet rain highlights, lovingly drawn wear. Strict side view, as in a side-scrolling game. Only these objects, each on its own with wide gaps between them: no ground, no water, no cast shadow, no motion lines, no sparks, no smoke, no text, no numbers, no letters. Transparent background. No insignia, no emblems, no lightning-bolt symbols, no flags, no radios, no antennas, no headsets, no lanterns, no numbers, no lettering. A made-up army of no real nation: no gas mask, no badges, no armbands, no collar tabs, no medals, no long coat, nothing strapped to his body.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v2_fix.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

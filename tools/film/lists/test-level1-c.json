@@ -1,0 +1,20 @@
+{
+ "out": "film/shots/test-level1-c",
+ "frame": [1920, 1080],
+ "scale": 2,
+ "flash": 0.15,
+ "snap": "20261208-191439",
+ "runs": {
+  "film/runs/l1-w15-s7-high.json": { "bot": "tools/sim/bot.ts", "view": [15, 6.75, 0], "seeds": [7], "args": ["--variant", "high"], "partial": true },
+  "film/runs/l1-w16-s7-low.json": { "bot": "tools/sim/bot.ts", "view": [16, 7.2, 0], "seeds": [7], "args": ["--variant", "low"] },
+  "film/runs/l1-w20t-s2024-high.json": { "bot": "tools/sim/bot.ts", "view": [20, 8.4, 0], "ppu": 120, "seeds": [2024], "args": ["--variant", "high"] },
+  "film/runs/l1-w20t-s4242-low.json": { "bot": "tools/sim/bot.ts", "view": [20, 8.4, 0], "ppu": 120, "seeds": [4242], "args": ["--variant", "low"] }
+ },
+ "shots": {
+  "rocket_boot": { "replay": "film/runs/l1-w15-s7-high.json", "at": { "event": "punt", "s": "rocket", "offset": -70 }, "frames": 240 },
+  "para_hops": { "replay": "film/runs/l1-w15-s7-high.json", "at": { "event": "explode", "s": "enemy_grenade", "after": 1400, "offset": -6 }, "frames": 170 },
+  "boat_wreck": { "replay": "film/runs/l1-w16-s7-low.json", "at": { "event": "veh_wreck", "s": "boat", "offset": -120 }, "frames": 280 },
+  "boss_combo": { "replay": "film/runs/l1-w20t-s2024-high.json", "at": { "event": "punt", "s": "bazooka", "after": 9000, "offset": -30 }, "frames": 210 },
+  "finale": { "replay": "film/runs/l1-w20t-s4242-low.json", "at": { "event": "boss_death", "offset": -200 }, "frames": 440, "smooth": 2.0 }
+ }
+}

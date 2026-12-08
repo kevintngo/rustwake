@@ -1,0 +1,561 @@
+[
+ {
+  "name": "heap_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/heap_a.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one scrap heap on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One SCRAP HEAP seen from the side: a big pile of mixed scrap metal: bent girders and I-beams, rusty pipes and elbows, crushed sheet-metal panels, big gear wheels, coil springs, chains, buckets, barrel hoops, cogs and plates, all heaped together; nothing in the pile is a recognisable vehicle, car, tank, aircraft, helmet or weapon, and nothing carries any marking. The heap stands on one straight, LEVEL bottom line. Its TOP is one clear, continuous, walkable surface (flattened plates and girders lying along it, so a person can walk up and over it) that is the lightest part (a pale cool lit edge): it rises from the left end in a smooth, gentle slope (about thirty degrees) to a broad FLAT top in the middle (a quarter of its length) and falls in a matching gentle slope to the right end. The heap is four times as long as it is tall. Cold blue-grey steel and gunmetal with dull rust, a few pale plates catching the daylight. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "heap_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/heap_b.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one scrap heap on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One SCRAP HEAP seen from the side: a big pile of mixed scrap metal: bent girders and I-beams, rusty pipes and elbows, crushed sheet-metal panels, big gear wheels, coil springs, chains, buckets, barrel hoops, cogs and plates, all heaped together; nothing in the pile is a recognisable vehicle, car, tank, aircraft, helmet or weapon, and nothing carries any marking. The heap stands on one straight, LEVEL bottom line. Its TOP is one clear, continuous, walkable surface (flattened plates and girders lying along it, so a person can walk up and over it) that is the lightest part (a pale cool lit edge): it is a long RAMP: from the left end it rises in one smooth, gentle, straight slope (about twenty-five degrees) to its highest point near the RIGHT end, where it drops in a short steep face of jammed girders and plates. The heap is three times as long as it is tall. Cold blue-grey steel and gunmetal with dull rust, a few pale plates catching the daylight. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "heap_c",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/heap_c.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one big scrap heap on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One SCRAP HEAP seen from the side: a big pile of mixed scrap metal: bent girders and I-beams, rusty pipes and elbows, crushed sheet-metal panels, big gear wheels, coil springs, chains, buckets, barrel hoops, cogs and plates, all heaped together; nothing in the pile is a recognisable vehicle, car, tank, aircraft, helmet or weapon, and nothing carries any marking. The heap stands on one straight, LEVEL bottom line. Its TOP is one clear, continuous, walkable surface (flattened plates and girders lying along it, so a person can walk up and over it) that is the lightest part (a pale cool lit edge): it climbs in TWO steps: from the left end a gentle slope up to a low flat shelf (half its height, a quarter of its length), then a second gentle slope up to a flat summit (a fifth of its length) a little right of the middle, then a long gentle slope down to the right end. The heap is two and a half times as long as it is tall. Cold blue-grey steel and gunmetal with dull rust, a few pale plates catching the daylight. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "steel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/steel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw three loose steel pieces on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Three separate objects side by side in a row with wide empty gaps between them, all COLD bare steel (dull blue-grey, gunmetal, a little rust; no warm light, nothing hot): (1) at the LEFT a loose scrap STEEL PLATE: a long, thin, flat riveted plate lying flat, about ten times as long as it is thick, slightly battered, a row of rivets and a bent corner; its TOP one straight level line, the lightest part; (2) in the middle a rolled steel SLAB: a plain flat bar of steel, about seven times as long as it is thick, crisp square ends, mill-scale marks; (3) at the RIGHT a cast steel INGOT: a plain chunky block with slightly tapered sides and a flat top, a little more than twice as long as it is tall. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "magnet",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/magnet.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a crane magnet and a big throw lever on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Three separate objects side by side in a row with wide empty gaps between them: (1) at the LEFT a crane's LIFTING MAGNET: a big flat round steel disc seen exactly edge-on as a wide, shallow, rounded drum (about four times as wide as it is tall), a slightly domed riveted top with a thick cable gland, cooling ribs round its rim, its flat bottom face one straight line, and on top a heavy steel shackle with three short chain links rising to one big iron ring at the top centre; cold blue-grey steel with rust; (2) a big floor LEVER STAND without its handle: a squat riveted steel pedestal box on a base plate, with a heavy round pivot boss near its top, a curved notched quadrant plate over the boss (a half circle), about as tall as it is wide; (3) at the RIGHT the LEVER HANDLE alone, lying straight UP and DOWN (vertical): a long thick steel bar with a round hole at its bottom end (where it sits on the pivot) and a big round ball KNOB painted dull red at its top end. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "compactor",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/compactor.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a scrap compactor laid on its side on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate objects side by side in a row with a wide empty gap between them. (1) At the LEFT the fixed FRAME of a big scrap COMPACTOR, a hydraulic press laid on its side, seen from the side: a heavy riveted steel C-shaped frame OPEN to the RIGHT: a tall thick back wall at the left holding a big horizontal hydraulic cylinder, a heavy top beam and a heavy bottom bed beam reaching out to the right, leaving a big EMPTY square opening between them (a little wider than it is tall) that is open on the right; plain yellow-and-black diagonal hazard stripes along the front edges of the top beam and the bed; cold blue-grey steel, rust. (2) At the RIGHT the press's moving JAW alone: a thick, tall, flat steel ram plate standing upright, as tall as the frame's opening, its RIGHT face one flat vertical crushing face with heavy teeth ridges, a stout piston rod sticking out of its LEFT side. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cage",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/cage.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a hanging scrap cage on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A hanging CAGE made from scrap: an upright box a little taller than it is wide, built of welded square steel bars and riveted flat strips, a flat steel floor plate and a flat steel roof, a heavy barred DOOR filling its RIGHT half with a big hinge on its right edge and a plain hasp, SHUT; on the roof a lifting shackle with one big iron RING at the top centre (it hangs from a crane). Empty inside. Cold blue-grey steel and rust. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "kennel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/kennel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a low roller door on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A low steel ROLLER DOOR set in a squat riveted steel doorway, seen from the front: a heavy steel frame with two short side posts and a big round roll HOUSING across the top, the door below it a corrugated roller SHUTTER of horizontal steel slats, SHUT down to the bottom line, a plain grab handle on its bottom slat; plain yellow-and-black diagonal hazard stripes on the two side posts. The doorway is about one and a half times as wide as it is tall. Cold blue-grey steel, rust. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "floor",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/floor.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one strip of steel factory floor on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. It is one long, perfectly straight, LEVEL strip, about twelve times as long as it is thick, reaching from near the left edge of the picture to near the right edge, its TOP one straight, level line that is the LIGHTEST part of it (a pale cool lit edge where a person walks), its bottom one straight level line; it is the thick edge of a riveted STEEL FLOOR seen from the side: FIVE identical heavy floor plates laid end to end with a straight seam between each, each plate about two and a half times as long as the strip is thick, a chequered tread along the lit top edge, two rows of big round rivet heads on each plate's face, a deep riveted girder under it; cold blue-grey worn steel with dull rust along the seams; each END of the strip squared off with a bolted angle-iron edge. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "belt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/belt.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one conveyor belt run on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. It is one long, perfectly straight, LEVEL strip, about sixteen times as long as it is thick, reaching from near the left edge of the picture to near the right edge, its TOP one straight, level line that is the LIGHTEST part of it (a pale cool lit edge where a person walks), its bottom one straight level line; it is a factory CONVEYOR seen from the side: a thick dark rubber BELT running along the top over a long row of identical round steel ROLLERS at exactly even spacing (about eight of them, their round ends showing), held in a riveted steel side frame with short stout legs at even spacing; small raised cleats across the belt at even spacing; each END of the run a big round end drum. Cold blue-grey steel, black rubber, rust. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "press",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/press.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a big hydraulic press in two parts on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate objects side by side with a wide empty gap between them. (1) At the LEFT the FRAME of a big factory forging PRESS, seen from the side, about one and three-quarters times as tall as it is wide: two thick upright riveted steel COLUMNS standing on a heavy base plate, joined at the TOP by a massive riveted crown block that holds a big hydraulic cylinder pointing down, with a thick round piston ROD coming down out of the crown a short way; the whole space between the columns under the crown is EMPTY and open (the throat), right down to the base plate; pipes run up one column. (2) At the RIGHT the press HEAD alone: the heavy moving ram, a wide thick rectangular steel block as wide as the space between the columns, about a third as tall as it is wide, its front face banded with plain yellow-and-black diagonal hazard stripes, its BOTTOM face one flat level line, its TOP one flat level line with a round socket in the middle where the piston rod meets it. Cold blue-grey steel, gunmetal and rust, like the presses in the keyframe. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "bits",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/bits.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw five small factory fittings on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Five separate objects side by side in a row with wide empty gaps between them: (1) at the LEFT a VALVE BODY: a short thick pipe stub rising from a round floor flange, a round valve bonnet on top with a short spindle sticking out toward the viewer (no wheel on it); (2) a big valve HANDWHEEL alone seen exactly face-on: a round iron wheel rim with FOUR straight spokes to a round hub, painted dull red, worn; (3) an overhead SPRAY NOZZLE: a pipe coming straight DOWN from the top of the picture to a wide, flat, round shower-head spray rose with a ring of small holes on its flat underside; (4) a floor steam VENT: a low, flat, wide steel grating box seen from the side, a heavy grille of thick slats on top, about four times as wide as it is tall; (5) at the RIGHT a heavy RIVET round: a fat short steel rivet slug with a domed head, about one and a half times as long as it is wide, lying pointing to the RIGHT. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "catwalk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/catwalk.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one strip of hanging catwalk on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. One long, straight, LEVEL hanging factory CATWALK seen from the side, reaching from near the left edge of the picture to near the right edge: a walkway of steel grating on a riveted edge channel (its TOP one straight level line, the walking surface, lit), a yellow-painted steel HANDRAIL along it at about two thirds of a person's height with a mid rail and evenly spaced posts, and evenly spaced thin steel HANGER RODS rising straight up from the walkway's edge right OUT OF THE TOP of the picture (it hangs from the roof); each END of the walkway squared off with an end post. The walkway's edge channel is about one tenth as tall as the rail is high. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "stair_lift",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/stair_lift.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a steel stair and a goods lift platform on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate objects side by side with a wide empty gap between them. (1) At the LEFT a straight steel STAIR seen from the side, rising from the bottom LEFT to the top RIGHT at forty-five degrees, as tall as it is long: riveted steel stringers, open grating treads, a yellow-painted handrail along its upper side, a small flat landing at the top. (2) At the RIGHT a goods LIFT platform seen from the side: a thick flat riveted steel platform deck (its TOP one straight level line), about eight times as long as it is thick, with a low folding safety GATE of criss-cross steel lattice at each end (about a third of a person's height), plain yellow-and-black hazard stripes along its front edge, no cables, no shaft, no roof. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "press_head",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/press_head.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw the moving head of a big forging press on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. The heavy moving RAM HEAD of a big factory forging press, alone, seen from the side: one massive riveted steel block about one and a half times as wide as it is tall, built of thick plates with heavy rivets; its TOP one flat, level line (people stand on it), with a short round collar socket in the middle of the top where the piston rod enters (only a short collar, no rod); a broad band of plain yellow-and-black diagonal hazard stripes across its lower front; its BOTTOM face one flat level line (a hardened die plate); a short guide lug at each end. Cold blue-grey steel and gunmetal with rust, like the press heads in the keyframe. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "ladle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/ladle.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one foundry ladle on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A big foundry casting LADLE seen from the side: an OPEN-TOPPED steel BUCKET, a little wider than it is tall, its sides tapering slightly toward a rounded flat bottom, built of heavy riveted plates with thick reinforcing bands; a short open POURING LIP on the RIGHT end of its rim (a shallow open channel, not a spout); a thick round TRUNNION pin sticking out from the middle of its side, near the top, where a crane's hanger holds it; the rim seen a little from above so the top of the MOLTEN STEEL inside shows as a glowing white-yellow and orange surface. The bucket itself is dark rusty steel, its rim lit orange by the metal. It is NOT a bell, NOT a kettle: no spout, no handle, no lid, no bail. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "puddles",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/puddles.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a hot metal pool and the same pool cooled on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate objects side by side with a wide empty gap between them, each a flat POOL of spilled metal lying on an invisible level floor, seen from the side at a very low angle so each is a long, thin, flat sheet (about eight times as long as it is thick) with soft lumpy rounded ends, its bottom one straight level line: (1) at the LEFT the pool still MOLTEN: glowing white-yellow in its middle, orange toward its edges, a thin dark crust curling at its rim; (2) at the RIGHT the SAME pool, the same shape, now cooled solid: dull blue-grey metal with a rough crust, no glow at all. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "channel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/channel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw one molten metal channel in a floor on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. It is one long, perfectly straight, LEVEL strip, about twelve times as long as it is thick, reaching from near the left edge of the picture to near the right edge, its TOP one straight, level line that is the LIGHTEST part of it (a pale cool lit edge where a person walks), its bottom one straight level line; it is a shallow open CHANNEL set in a steel-and-firebrick floor, seen from the side: a thick riveted steel edge and a course of dark firebricks, and along its top a long shallow trough of MOLTEN STEEL, its surface level with the top line, glowing white-yellow along its middle and orange toward the edges, with a faint orange glow on the bricks just under it; each END of the strip squared off with a steel end plate. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "rack",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/rack.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a floor rack with three steel slabs on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A sturdy steel floor RACK seen from the side, a little wider than it is tall: two riveted upright posts on a base frame with three pairs of short arms sticking out level, and on the arms THREE identical flat rolled steel SLABS lying one above the other with a gap between each (each slab a plain flat bar about seven times as long as it is thick, reaching a little past the rack on both sides). Cold blue-grey steel, no glow. Strict orthographic side view, a flat elevation with no perspective and no three-quarter angle. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "wall",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/wall.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a brick wall and four loose bricks on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. Two separate things side by side with a wide empty gap between them. (1) At the LEFT a free-standing section of factory BRICK WALL seen from the side: a tall narrow pier of dark red-brown bricks in neat courses, about two and two-thirds times as tall as it is wide, a riveted steel cap plate on top and a steel sill at its foot, soot and a little green damp; (2) at the RIGHT FOUR loose broken BRICK chunks in a row with gaps between them, each a different broken shape (a whole brick, a half brick, a corner, a chip). Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "doors",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/doors.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game's foundry level: its rich, crisp finish, its riveted rusty steel, its presses, catwalks and floor plates are the target. The SECOND image shows finished props of the same game (a crate, an oil drum, sandbags and a stone block): match their hand-inked rendering exactly. Draw a pair of tall hall doors on its own as a game sprite, in exactly that rich hand-inked ink-and-gouache finish: confident brush-pen ink outlines in deep indigo-brown, opaque gouache with visible brush texture, crisp shadow shapes, deep rich colour (never pale, never murky, never muddy). It stands in a great factory hall in the morning: lit by cool blue-teal DAYLIGHT falling from the upper LEFT through a glass roof, which lays a pale cool lit edge along its top edges, with deep blue-teal shadow faces (never black); steel is cold blue-grey and gunmetal, worn, with dull brown-orange RUST in streaks and patches; rust is matte and never glows. It reads as a bold, clear silhouette even when it is tiny. Do not copy any characters, background or other objects from the references. A pair of tall FACTORY HALL DOORS shut, as one piece, seen exactly from the front: two tall heavy riveted steel door leaves meeting in the middle, together two and a half times as tall as they are wide, each leaf with heavy horizontal steel bands and diagonal braces, big hinges on the outer edges, a heavy steel drop BAR across both leaves at the middle height held in two brackets, a steel sill at the bottom and a steel lintel across the top. Cold blue-grey steel, rust streaks. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons. Only this, centred with a little margin: no floor, no ground line, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png",
+    "@art-src/haz/ref/ref_props.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2560
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "press_slam",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/press_slam.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe) for its style and palette, draw the effect of a giant press head SLAMMING onto a steel floor, seen from the side, playing once over 8 frames. The bottom edge of every frame is the floor (one straight level line; the floor is not drawn) and the slam lands in the middle of it: frame 1 a flat bright flash line and a puff of grey dust squirting out low to the left and right along the floor; frames 2 and 3 two rolling rings of pale grey dust race out left and right along the floor, and a SPRAY of orange sparks is flung out sideways and FALLS in arcs to the floor; frames 4 to 6 the dust rolls further out and rises a little, the sparks fall and die; frames 7 and 8 the dust thins and fades. The dust stays low (under a fifth of the picture's height); sparks always fall, never burst in the air. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 70
+  }
+ },
+ {
+  "name": "quench",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/quench.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe) for its style and palette, draw a QUENCH spray playing over 8 frames: clear WATER pours down from the top middle of the picture in a wide sheeting curtain (a fan of falling water, about two fifths of the picture's width) and where it lands at the bottom it bursts into a big billowing cloud of white STEAM that swells up and out: frame 1 the water just starting to fall from the top; frames 2 and 3 the sheet reaches the bottom and the first steam bursts out there; frames 4 to 6 a full sheet of water and a big white steam cloud rolling up around its foot, droplets splashing; frames 7 and 8 the water still falling and the steam billowing. Cool clear water with pale blue-white lights; the steam soft white with cool grey shadows. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 80
+  }
+ },
+ {
+  "name": "steam",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/steam.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe, with its white steam) for its style and palette, draw a strong column of white STEAM blasting straight UP from the bottom middle of the picture, a LOOPING cycle of 8 frames: a straight upright column about a quarter of the picture's width, rising the whole height of the picture, its billows rolling upward a little further in each frame so the cycle repeats seamlessly, a narrow bright jet at the bottom where it leaves a vent, widening a little as it rises, with soft cool grey shadows on its right side. Soft white steam only. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 512,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 70
+  }
+ },
+ {
+  "name": "steam_ends",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/steam_ends.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe, with its white steam) for its style and palette, draw a column of white STEAM from a vent at the bottom middle of the picture over 8 frames: frames 1 to 4 it STARTS: a hiss of a small puff at the bottom, then a jet shooting up, then a column halfway up, then a full upright column the whole height of the picture (about a quarter of the picture's width); frames 5 to 8 it STOPS: the jet at the bottom cuts off, the column detaches from the bottom and rises, thins and fades away at the top. Soft white steam only. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 512,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 80
+  }
+ },
+ {
+  "name": "pour",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/pour.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe, with its pour of molten steel) for its style and palette, draw a STREAM of molten steel falling straight DOWN from the top middle of the picture to the bottom, over 8 looping frames: a smooth, thick, vertical glowing stream (about a sixth of the picture's width), white-yellow at its core and orange at its edges, rippling as it falls, landing at the bottom in a splash of molten metal that spreads a little sideways along the bottom line, with a SPRAY of orange sparks flung out sideways and FALLING in arcs. Sparks always fall, never burst in the air. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 512,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 70
+  }
+ },
+ {
+  "name": "steam_burst",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/steam_burst.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe, with its white steam) for its style and palette, draw a sudden BURST of white steam blasting out sideways and down along the floor, played once over 8 frames, as from two big pistons kicking off the floor: the bottom of every frame is the floor (a straight level line, not drawn); frame 1 two hard jets of steam shoot out low to the left and right; frames 2 to 4 they billow into two big rolling white clouds along the floor and up a little; frames 5 to 8 the clouds drift, thin and fade. Soft white steam with cool grey shadows only. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 70
+  }
+ },
+ {
+  "name": "pound",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/pound.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe) for its style and palette, draw the SHOCK of a huge machine stamping down on a steel floor, seen from the side, played once over 8 frames: the bottom of every frame is the floor (a straight level line, not drawn) and the stamp lands in the middle: frame 1 a pale flash flattened along the floor; frames 2 to 5 a low wave of pale grey-brown dust, grit and small bits of debris races out left and right along the floor as a ring seen side-on, reaching the picture's edges, with chips of rust and small stones kicked up and falling back; frames 6 to 8 the dust settles and fades. It stays low (under a third of the picture's height). Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 70
+  }
+ },
+ {
+  "name": "rivet_hit",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/rivet_hit.gif",
+  "input": {
+   "prompt": "Using the FIRST reference image (the foundry keyframe) for its style and palette, draw a hot RIVET round hitting something and breaking up, played once over 8 frames, seen from the side, the impact at the middle of the picture's RIGHT half: frame 1 a small orange-white flash; frames 2 to 4 a SPRAY of orange sparks thrown back to the LEFT that arc down and FALL, a puff of dark grey smoke; frames 5 to 8 the sparks fall out of the picture and the puff thins away. Sparks always fall, never burst in a star. Painted in the hand-inked ink-and-gouache style of the reference image, rich and crisp, never washed out; only this effect, centred, on a transparent background. Absolutely none of these anywhere: no people, no animals, no buildings, no machines, no floor drawn, no text, no numbers, no symbols, no stars, no star-shaped bursts, no fireworks, no lightning.",
+   "image_urls": [
+    "@concept/14-foundry-keyframe.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "background": "transparent",
+   "output_format": "gif",
+   "quality": "medium",
+   "frame_count": 8,
+   "frame_duration_ms": 60
+  }
+ }
+]

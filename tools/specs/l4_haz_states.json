@@ -1,0 +1,182 @@
+[
+ {
+  "name": "steel_hot",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/steel_hot.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same row of three steel pieces, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the middle SLAB and the right INGOT are now RED-HOT, fresh from the furnace: each glows white-yellow in its core and middle, orange toward its edges and ends, with a soft orange glow halo round it, dark scale flakes on its surface; the left plate stays exactly as it is, cold. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/steel.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "cage_open",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/cage_open.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same hanging scrap cage, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: its barred DOOR (the right half of the front) now hangs wide OPEN: swung out on its hinge so it sticks out to the RIGHT beyond the cage, showing the empty cage inside; the hasp hangs loose. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/cage.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "kennel_open",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/kennel_open.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same low roller door, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the roller SHUTTER is now rolled UP into the housing at the top, leaving the doorway fully OPEN: a dark empty opening under the housing with a little cool light on its floor edge; the frame, posts and stripes stay. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/kennel.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "floor_cracked",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/floor_cracked.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same strip of steel floor, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the MIDDLE floor plate (the third) is now marked and CRACKED: a plain yellow-and-black diagonal hazard-stripe border painted round its face, deep jagged cracks running across it from the top edge, its rivets sprung; the plates to its left and right stay exactly as they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/floor.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "floor_hole",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/floor_hole.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same strip of steel floor, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the MIDDLE floor plate (the third) is now GONE: smashed through, leaving a ragged gap all the way through the strip, the torn edges of the plates either side bent DOWN into it; the plates to its left and right stay exactly as they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/floor.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "wall_cracked",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/wall_cracked.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same brick wall section and four loose bricks, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the brick WALL is now badly CRACKED and caving: big zigzag cracks run through its courses, several bricks knocked half out and a few missing, its cap plate bent; the four loose bricks at the right stay exactly as they are. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/wall.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "doors_b1",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/doors_b1.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same pair of hall doors, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the doors have been PUNCHED once from the far side: both leaves are bent and dented TOWARD the viewer around the middle, the drop bar bent, a few rivets popped; they are still shut and the outline stays nearly the same. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/doors.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2560
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "doors_b2",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/doors_b2.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same pair of hall doors, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the doors have been PUNCHED hard twice from the far side: both leaves are badly buckled and bulging TOWARD the viewer around the middle, the drop bar bent into a V and half torn from one bracket, the seam between the leaves split open a little, many rivets popped; they are still standing. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/doors.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2560
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "doors_open",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/doors_open.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same pair of hall doors, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the doors have BURST OPEN: the drop bar is snapped and gone, the two leaves are torn and bent OUTWARD and apart, each folded back against its hinge side, leaving a wide dark open doorway between them under the lintel; the sill and lintel stay. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/doors.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2560
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "rack_empty",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l4/haz/rack_empty.png",
+  "input": {
+   "prompt": "Keep this drawing exactly as it is: the same steel floor rack, the same size, position, outline, colours, light and brushwork, on the same transparent background. Change only this: the three long horizontal steel SLABS lying across it are GONE: the rack stands EMPTY, its two upright posts, its base frame and its three pairs of short bracket arms all showing in full where the slabs lay, the empty space between the posts open. Do not move, resize or redraw anything else, add nothing around it, and keep it in strict side view. No text, no numbers, no symbols. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns, no lamps, no candles, no fire, no flames, no smoke, no sparks, no glow, no molten metal, no radios, no antennas, no aerials, no loudspeakers, no dials, no gauges, no flags or pennants, no signs, no stencils, no writing, no letters, no numbers, no codes, no logos, no insignia, no emblems, no stars, no symbols, no hazard symbols, no skulls, no lightning-bolt symbols, no rails, no wheels on rails, no wagons.",
+   "image_urls": [
+    "@art-src/l4/haz/in/rack.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1536
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

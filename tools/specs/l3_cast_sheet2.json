@@ -1,0 +1,19 @@
+[
+ {
+  "name": "l3_lineup_v2",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/cast/sheet/lineup_v2.png",
+  "input": {
+   "prompt": "Edit this cast model sheet. Keep EVERYTHING exactly as it is (the paper, the thin pencil ground line, the scale-ruler soldier on the far left, the frogman and the big welder on the right, their sizes, places and finish) and redraw ONLY the second figure from the left (the soldier in the pale cape) as a NEW DESIGN, standing on the same ground line in the same place, as tall as he is now: the SAPPER, a demolition engineer of the army, an ordinary-size soldier: a plain round riveted steel bowl helmet with a short even brim (no neck flare, no brow step) painted steel blue-grey with one bone-white stripe, round brass goggles with glowing cyan-green lenses over a dark masked face, a SHORT PALE BUFF OILSKIN CAPE over his shoulders that ends at his hips (a light, warm sand-buff waxed cloth, glossy with rain), charcoal-brown fatigues, brown gloves and short laced brown boots, and a neat COIL OF PALE BONE-WHITE FUSE CORD hung over one shoulder; he carries a small, squat WOODEN CHARGE BOX by its rope handle in one gloved hand, at arm's length out in front of him, held well away from his body: a little box of pale scrubbed pine planks with dark iron corner brackets, a loop of thick rope on its lid as the handle, and one small round electric lamp in a little brass cage on the lid. Nothing is strapped to his body. STRICT SIDE VIEW facing RIGHT: he leans back a little, his right arm stretched forward holding the box by its rope handle so that it dangles clear of his body below his hand, his other arm out for balance; the lamp is unlit. The same rich hand-drawn ink-and-gouache finish as the rest of the sheet, with bright wet rain highlights. No text, no labels, no numbers, no insignia, no badges, no armbands, no emblems, no lightning-bolt symbols, no flags, no radios, no lanterns, no smoke, no sparks.",
+   "image_urls": [
+    "@art-src/l3/cast/sheet/lineup_v1b_fix.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1280
+   },
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

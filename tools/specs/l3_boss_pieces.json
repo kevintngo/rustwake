@@ -1,0 +1,186 @@
+[
+ {
+  "name": "anvil_body",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/anvil_body.png",
+  "input": {
+   "prompt": "Using the FIRST reference image (the model sheet), draw the turret from its upper left ALONE as one clean game sprite: a squat, heavy, armoured WARSHIP TURRET in strict side view with its front to the LEFT: a low, wide, boxy gunhouse with a steeply sloped armoured front face (on the left), a flat roof and a squared rear, built of thick riveted armour plates with heavy rows of rivets and bolted seams, sitting on a round drum-shaped BARBETTE (a short, wide steel cylinder seen from the side, a little narrower than the gunhouse); one armoured RANGEFINDER EAR on the gunhouse's side (a round armoured hood with a dark lens slot, as on the sheet); a steel LADDER of rungs up the rear corner; a small round ARMOURED CUPOLA on the roof. Paint: battleship-grey steel (about #646a72) gone to rust, with rust-brown streaks bleeding down from every rivet row and seam, rusty patches and chipped edges, two bold bone-white stripes wrapped round the rear of the gunhouse (exactly like the tank's). Exactly the same design, plates, stripes, rivets, ladder, rangefinder ear and finish as on the sheet, filling the picture's width with a small margin. Changes from the sheet: (1) NO gun barrels and NO mantlet: the sloped front face has a plain round dark recessed SOCKET, low on the face, where the guns will be fitted; (2) NO searchlight: the roof in front of the cupola is bare; (3) the CUPOLA is SMALL: a short round riveted drum only about a sixth of the gunhouse's length across and about a third as tall as the gunhouse's side, standing on the roof a little behind the middle, seen exactly from the side so its open top does not show: its rim is a straight level edge, with NO hatch lid and nobody in it; (4) no captain and no people; (5) no rain, no smoke, no light beam; (6) the barbette's bottom edge is perfectly straight and level, near the bottom of the picture. Lit at NIGHT in the RAIN: the steel is wet and rain-slick, every top edge and rivet row catches a bright warm floodlight glint, glossy wet highlights and runs of rain on the plates, cool blue-teal storm light on the sides, deep blue-grey shadows underneath. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Only this one turret: no deck, no cast shadow. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@concept/18-anvil-sheet.png",
+    "@concept/04-boss-sheet.png",
+    "@concept/13-storm-harbour-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "anvil_parts",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/anvil_parts.png",
+  "input": {
+   "prompt": "Using the FIRST reference image (the model sheet), draw FIVE separate game sprites of parts of the turret and its gear, spread out in two rows with wide empty gaps between them, every part whole and complete, all in strict side view. Lit at NIGHT in the RAIN: the steel is wet and rain-slick, every top edge and rivet row catches a bright warm floodlight glint, glossy wet highlights and runs of rain on the plates, cool blue-teal storm light on the sides, deep blue-grey shadows underneath. Top row, filling most of its width: (1) the TWIN GUNS as one piece, lying perfectly horizontal and pointing LEFT: a big round armoured MANTLET on the right (a thick riveted round boss, a circle seen from the side) with two long, straight, heavy gun barrels coming out of its left side, one above the other with a small gap between them, exactly parallel and level, plain smooth dark gunmetal barrels of even thickness with perfectly straight clean top edges and a plain muzzle ring at each end, each barrel about four times as long as the mantlet is wide. Bottom row, left to right: (2) the cupola's round HATCH LID alone, closed and lying flat, seen exactly edge-on from the side: a thick, slightly domed round armoured lid with rivets round its edge and a chunky hinge knuckle at its right end; (3) the caged electric SEARCHLIGHT on its short fork mount and small round pedestal, side view, the lamp facing LEFT, its glass glowing warm behind a wire guard, a short handle sticking out of its rear; (4) ONE SHELL lying horizontal with its blunt nose to the left, a fat, blunt, FINLESS naval SHELL: a short thick steel cylinder with a rounded, blunt dome-shaped nose (not pointed), a flat base, a copper driving band round it near the base, dull gunmetal grey with one bone-white band round its middle and a few rust spots; no fins, no tail, no flame; (5) a short thin curl of soft grey smoke, as rising from a fuse. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background, nothing else in the picture. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@concept/18-anvil-sheet.png",
+    "@concept/04-boss-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "capt_idle",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/capt_idle.gif",
+  "input": {
+   "prompt": "Using the ship's captain from the FIRST reference image (an approved drawing of him, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the waist up, turned three-quarters to the LEFT exactly as in the first reference image, standing in an armoured cupola that is NOT drawn: the picture ends at a straight horizontal line across his waist, just below the second toggle of his oilskin, in the same place on every frame (the cupola's rim will hide everything below it): nothing below that line. He is broad and bulky: his head, watch cap and broad shoulders tower high over that line. He has ONE pair of binoculars only, on its leather strap round his neck (in his hand when he raises them, hanging on his chest otherwise). Looping: he bellows orders, mouth wide open in his beard, glaring down to the lower left: on frames 1 to 4 he holds his binoculars up to his eyes in one fist and scans, on frames 5 to 8 he lowers them to his chest and bellows, shaking his other fist; his beard and oilskin shake with each bellow. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the cap's cuff, the jumper's cable knit, the toggles, the binoculars) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours (the rust-orange watch cap, the grey-and-ginger beard, the cream roll-neck, the olive oilskin, the brass binoculars). Only this one character: no cupola, no hatch lid, no turret, no searchlight, no ground, no cast shadow, no other people, no falling raindrops, no splashes, no smoke. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anchors/captain.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "capt_light",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/capt_light.gif",
+  "input": {
+   "prompt": "Using the ship's captain from the FIRST reference image (an approved drawing of him, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the waist up, turned three-quarters to the LEFT exactly as in the first reference image, standing in an armoured cupola that is NOT drawn: the picture ends at a straight horizontal line across his waist, just below the second toggle of his oilskin, in the same place on every frame (the cupola's rim will hide everything below it): nothing below that line. He is broad and bulky: his head, watch cap and broad shoulders tower high over that line. He has ONE pair of binoculars only, on its leather strap round his neck (in his hand when he raises them, hanging on his chest otherwise). Looping: he hauls a heavy searchlight round. Both big fists grip a short, plain, horizontal steel handlebar held out in front of his chest to the LEFT (only that bar is drawn: the searchlight it belongs to is just off the left edge of the picture), and he heaves on it, leaning his whole weight back and then forward, teeth gritted, eyes narrowed, searching the sea; his binoculars swing on their strap. The bar stays at the same height on every frame. A smooth loop. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the cap's cuff, the jumper's cable knit, the toggles, the binoculars) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours (the rust-orange watch cap, the grey-and-ginger beard, the cream roll-neck, the olive oilskin, the brass binoculars). Only this one character: no cupola, no hatch lid, no turret, no searchlight, no ground, no cast shadow, no other people, no falling raindrops, no splashes, no smoke. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anchors/captain.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "capt_hurt",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/capt_hurt.gif",
+  "input": {
+   "prompt": "Using the ship's captain from the FIRST reference image (an approved drawing of him, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the waist up, turned three-quarters to the LEFT exactly as in the first reference image, standing in an armoured cupola that is NOT drawn: the picture ends at a straight horizontal line across his waist, just below the second toggle of his oilskin, in the same place on every frame (the cupola's rim will hide everything below it): nothing below that line. He is broad and bulky: his head, watch cap and broad shoulders tower high over that line. He has ONE pair of binoculars only, on its leather strap round his neck (in his hand when he raises them, hanging on his chest otherwise). Hit, playing once: frame 1 standing as normal, binoculars on their strap; frames 2 and 3 he jerks back flinching, eyes squeezed shut, his watch cap knocked askew; frames 4 to 6 he recovers, shakes his fist and roars; frames 7 and 8 he is back in his normal stance. Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the cap's cuff, the jumper's cable knit, the toggles, the binoculars) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours (the rust-orange watch cap, the grey-and-ginger beard, the cream roll-neck, the olive oilskin, the brass binoculars). Only this one character: no cupola, no hatch lid, no turret, no searchlight, no ground, no cast shadow, no other people, no falling raindrops, no splashes, no smoke. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anchors/captain.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "capt_dazed",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/capt_dazed.gif",
+  "input": {
+   "prompt": "Using the ship's captain from the FIRST reference image (an approved drawing of him, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the waist up, turned three-quarters to the LEFT exactly as in the first reference image, standing in an armoured cupola that is NOT drawn: the picture ends at a straight horizontal line across his waist, just below the second toggle of his oilskin, in the same place on every frame (the cupola's rim will hide everything below it): nothing below that line. He is broad and bulky: his head, watch cap and broad shoulders tower high over that line. He has ONE pair of binoculars only, on its leather strap round his neck (in his hand when he raises them, hanging on his chest otherwise). Dazed, looping: he is slumped forward, his forearms lying flat along the straight waist line as if resting on the rim of his cupola, his chin sagging onto his forearms, his head lolling, watch cap askew over one eye, tongue out, eyes rolling; he sways slowly from side to side. A smooth loop. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the cap's cuff, the jumper's cable knit, the toggles, the binoculars) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours (the rust-orange watch cap, the grey-and-ginger beard, the cream roll-neck, the olive oilskin, the brass binoculars). Only this one character: no cupola, no hatch lid, no turret, no searchlight, no ground, no cast shadow, no other people, no falling raindrops, no splashes, no smoke. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anchors/captain.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "capt_bonk",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/capt_bonk.gif",
+  "input": {
+   "prompt": "Using the ship's captain from the FIRST reference image (an approved drawing of him, cut from the model sheet that is the SECOND reference image), draw a hand-drawn cel animation: 8 frames. He is seen from the waist up, turned three-quarters to the LEFT exactly as in the first reference image, standing in an armoured cupola that is NOT drawn: the picture ends at a straight horizontal line across his waist, just below the second toggle of his oilskin, in the same place on every frame (the cupola's rim will hide everything below it): nothing below that line. He is broad and bulky: his head, watch cap and broad shoulders tower high over that line. He has ONE pair of binoculars only, on its leather strap round his neck (in his hand when he raises them, hanging on his chest otherwise). A slapstick cartoon BONK, playing once: frame 1 slumped forward with his forearms on the waist line, as when dazed; frames 2 and 3 his knitted watch cap is squashed flat down over his eyes with a comic squash, his neck pulled down into his roll-neck, his eyes wide with surprise; frames 4 to 6 he sags lower, woozy; frames 7 and 8 he wobbles back up, dizzy, the cap pushed up crooked. Gentle and funny. No other person in the picture. Draw NO stars, no swirls, no birds and nothing above his head (the game adds those). Exactly the same character on every frame: same design, proportions, colours, gear and size, at the same scale across all frames, with the small details (the cap's cuff, the jumper's cable knit, the toggles, the binoculars) in the same places on every frame. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. It must read instantly when shrunk to a small game sprite: a bold, continuous dark outline around the whole silhouette and big clean areas of the identifying colours (the rust-orange watch cap, the grey-and-ginger beard, the cream roll-neck, the olive oilskin, the brass binoculars). Only this one character: no cupola, no hatch lid, no turret, no searchlight, no ground, no cast shadow, no other people, no falling raindrops, no splashes, no smoke. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anchors/captain.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 832,
+    "height": 832
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ },
+ {
+  "name": "anvil_body_worn",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/anvil_body_worn.png",
+  "input": {
+   "prompt": "The FIRST reference image is a finished game sprite of a warship turret at night. Redraw EXACTLY the same sprite, with an identical outline, size, position, proportions, plates and colours, as its BATTLE-DAMAGED version: sooty black scorch marks blooming over the front face and round the socket, three dented shell hits with bright bare-metal rims, the round RANGEFINDER EAR on its side TORN OFF leaving a jagged, scorched stump and a dark hole, buckled and peeled plate edges, scratched paint, more rust, soot streaking up the plates. The outline of the whole sprite does not change at all: nothing is added outside it and nothing is cut out of it. The cupola stays empty, with no lid. No smoke, no fire, no sparks. Lit at NIGHT in the RAIN: the steel is wet and rain-slick, every top edge and rivet row catches a bright warm floodlight glint, glossy wet highlights and runs of rain on the plates, cool blue-teal storm light on the sides, deep blue-grey shadows underneath. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/anvil_body.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "output_format": "png",
+   "quality": "high",
+   "background": "transparent"
+  }
+ },
+ {
+  "name": "anvil_death",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/l3/boss/anvil_death.gif",
+  "input": {
+   "prompt": "Using the turret from the FIRST reference image (the finished game sprite, assembled with its twin guns level, its searchlight and its closed hatch) and the model sheet (SECOND reference image), draw a hand-drawn cel animation: 8 frames, playing once: the turret is blown off its ring and topples over the side into the sea. The same turret at the same size on every frame, in side view facing left. Its round BARBETTE stays where it is on every frame; the gunhouse with its guns, cupola and searchlight comes off it. Frame 1: exactly the reference picture, with fire and black smoke bursting out of the seam between gunhouse and barbette; frames 2 and 3: the gunhouse jumps up off the barbette, tilting back (its front and guns rising), the guns drooping loose; frames 4 and 5: it topples over backwards to the right, the searchlight and the hatch lid flying off, black smoke pouring out; frames 6 and 7: upside down, it drops down past the right side of the barbette and out of the bottom of the picture; frame 8: only the empty barbette ring is left, smoking, with a column of black smoke above it and a few falling scraps. No explosion bursts, no sparks that read as fireworks, no people. Lit at NIGHT in the RAIN: the steel is wet and rain-slick, every top edge and rivet row catches a bright warm floodlight glint, glossy wet highlights and runs of rain on the plates, cool blue-teal storm light on the sides, deep blue-grey shadows underneath. Rendered exactly like the tank boss model sheet reference: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a warm rim light, chunky cartoon proportions, riveted, dented, patched and rust-streaked like that tank. Transparent background. No text, no letters, no numbers, no labels, no arrows, no insignia, no emblems, no roundels, no flags, no crosses, no stars, no eagles, no skulls, no kill marks, no markings of any kind except the bone-white stripes, no peaked caps, no officer's uniform, no epaulettes, no medals, no aerials, no antennas, no masts, no radar dishes, no radios, no telephones, no lanterns, no rockets, no missiles, no flares, no fins on the shells, no lightning-bolt symbols, no birds and no animals of any kind.",
+   "image_urls": [
+    "@art-src/l3/boss/layout/body_full.png",
+    "@concept/18-anvil-sheet.png"
+   ],
+   "image_size": {
+    "width": 960,
+    "height": 960
+   },
+   "output_format": "gif",
+   "quality": "medium",
+   "background": "transparent",
+   "frame_count": 8,
+   "frame_duration_ms": 90
+  }
+ }
+]

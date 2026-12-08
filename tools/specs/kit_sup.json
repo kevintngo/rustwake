@@ -1,0 +1,116 @@
+[
+ {
+  "name": "sup_post",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/sup_post.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a detail of it showing lashed timber, which is the wood to follow. Draw one rough timber support post on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. A single rough-hewn squared timber post standing perfectly upright and straight, filling the picture from near the top edge to near the bottom edge, about one tenth as wide as it is tall: weathered honey-brown wood with long vertical grain, a few cracks and knots. At its TOP the post ends in a flat, square-cut top with an iron strap and two big bolts, ready to carry a beam laid across it. At its FOOT it stands on a squat flat stone pad set in a little mound of packed earth with a few grass tufts; the bottom of the pad and earth is a straight, level line. Between its top end and its bottom end it is plain and regular, exactly the same all along its length, with no lashings, labels or features in the middle, so a slice of the middle can be repeated to make it taller. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. The whole post, its top and its stone pad are inside the picture with a small empty margin above and below. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@art-src/props/ref/ref_scaffold_low.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sup_strut_steel",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/sup_strut_steel.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a deck from this game showing riveted rusty steel with teal-grey paint, which is the material to follow. Draw one riveted steel girder leg on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. A single riveted steel girder leg standing perfectly upright, filling the picture from near the top edge to near the bottom edge, about one twelfth as wide as it is tall: an H-section girder seen from the side, with a row of round rivets down each flange, chipped teal-grey paint over orange-brown rust and rust streaks running down. At its TOP a square riveted steel cap plate with two small gusset corners, flat on top, ready to carry a deck. At its FOOT a wide riveted base plate bolted onto a squat block of weathered concrete whose bottom is a straight, level line. Between its top end and its bottom end it is plain and regular, exactly the same all along its length, with no lashings, labels or features in the middle, so a slice of the middle can be repeated to make it taller. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. The whole leg, its cap and its footing are inside the picture with a small empty margin above and below. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@art-src/props/kit/plat_deck.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sup_rope_chain",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/sup_rope_chain.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a detail of it showing rope lashings on timber, which is the rope to follow. Draw a hanging rope and a hanging chain on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. Two separate objects side by side, each hanging perfectly straight down in its own half of the picture, with wide empty space between them. On the LEFT: one thick twisted hemp rope, about one twentieth as wide as the picture is tall, honey-tan with dark twist lines, hanging from the top edge of the picture down to a big, chunky lashing knot near the bottom: three tight turns of rope and a knot, closing into an empty loop at the very bottom (as if tied round a beam end that is not drawn), with a short frayed tail. On the RIGHT: one heavy chain of identical oval wrought-iron links, about one sixteenth as wide as the picture is tall, each link turned at a right angle to the next, dark iron with orange rust and a warm highlight on each link, hanging from the top edge of the picture down to a heavy iron shackle ring at its bottom end. Above their bottom ends the rope and the chain are plain and regular, exactly the same all along their length, so a slice of each can be repeated to make them longer. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. Both reach the top edge of the picture; their bottom ends are inside it with a small empty margin below. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/props/ref/ref_walkway.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sup_rope",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/sup_rope.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a detail of it showing rope lashings on timber, which is the rope to follow. Draw one hanging rope on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. One thick twisted hemp rope hanging perfectly straight down in the middle of the picture, about one twentieth as wide as the picture is tall, honey-tan with dark twist lines, from the top edge of the picture down to its bottom end. Its bottom end is bound in a tight, flat LASHING: six close wraps of the same rope wound round it side by side, as if tied round the end of a beam just behind it, finished with a short frayed tail sticking out to one side. There is NO loop, NO noose and NO ring anywhere. Above the lashing the rope is plain and regular, exactly the same all along its length, so a slice of it can be repeated to make it longer. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. The rope reaches the top edge of the picture; its lashed bottom end is inside it with a small empty margin below. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/props/ref/ref_walkway.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 2048
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sup_brackets",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/sup_brackets.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a detail of it showing old fort stonework and lashed timber, which are the materials to follow. Draw two wall brackets and a brace plank on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. Three separate objects in a row, each in its own third of the picture with wide empty space between them. (1) A WOODEN BRACKET, a triangular timber strut as if fixed to a wall just off its LEFT side: a squared vertical timber flat against that wall, a squared horizontal beam along its top running to the right, and a diagonal brace from the bottom of the vertical timber up to the right end of the beam, joined with big iron bolts and a rope lashing; its top edge is perfectly flat and level; it is as wide as it is tall. (2) A STONE CORBEL of pale weathered fort stone jutting out to the right from a wall just off its LEFT side: a flat, level top; its underside carved in two or three stepped, rounded mouldings that narrow down toward the wall; a little moss; its left side a straight vertical cut where it enters the wall; a little wider than it is tall. (3) A BRACE PLANK: one plain rough timber plank lying perfectly horizontal, about ten times as long as it is thick, with a big iron bolt near each end and a little wear along its edges. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. Each object is complete and inside its third of the picture with a small empty margin. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/08-ruins-v2-keyframe.png",
+    "@art-src/props/ref/ref_scaffold_top.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "prop_dock",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/kit/prop_dock.png",
+  "input": {
+   "prompt": "The FIRST reference image is the approved keyframe of this side-scrolling game. The SECOND image is a detail of it showing a rope-and-plank walkway, which is the timber and rope to follow. Draw one timber jetty end of a river dock on its own as a game sprite, in exactly the keyframe's rich, crisp hand-inked ink-and-gouache finish: confident brush-pen ink outlines, opaque gouache with crisp shadow shapes, deep saturated colour, lovingly painted wear, moss and texture. Do not copy any characters, background or other objects from the references. A short timber jetty end of a river dock: a flat deck of thick, weathered planks lying perfectly level on a heavy squared beam, standing on three round timber pilings that go straight down and are cut off cleanly by the bottom edge of the picture; the lower half of the pilings is wet, darker and trailing green weed. Near the RIGHT end two stout round mooring posts rise a little above the deck, the right one with a big coil of rope looped over it and a rope end hanging. The LEFT end of the deck is cut square where it joins the rest of the pier. About two and a half times as wide as it is tall. Strict side view. Light from the upper LEFT: the left side of every part is lit warm and pale, the right side falls into cool teal shadow. It is a platform the player stands on, so where to stand must be unmistakable: the walking surface is ONE perfectly straight, level, horizontal top edge running from the left end to the right end, with no sag, no tilt and no bumps. It is seen from the side and very slightly from above, so a thin strip of the top surface shows as the LIGHTEST part of the piece: a pale, warm, sunlit top band lit from the upper left, with the front face below it a clear step darker and the underside in cool shadow. The deck reaches from the left edge of the picture almost to the right edge, with a small empty margin at the right. Absolutely none of these anywhere: no people, no animals, no birds, no insects, no lanterns or lamps, no flags or pennants, no signs, no writing, no numbers, no symbols, no fire, no smoke, no weapons, no crates or barrels on it. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm golden light from the upper LEFT and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/07-forest-v2-keyframe.png",
+    "@art-src/props/ref/ref_walkway.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

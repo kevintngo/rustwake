@@ -1,0 +1,17 @@
+{
+ "out": "film/shots/trailer-scout",
+ "frame": [1920, 1080],
+ "scale": 1,
+ "flash": 0.15,
+ "snap": "20261208-194640",
+ "shots": {
+  "l3_wave3": { "replay": "film/runs/p2/l3-w15-s7.json", "at": 5440, "frames": 260 },
+  "l3_wave4": { "replay": "film/runs/p2/l3-w16-s7.json", "at": 5280, "frames": 220 },
+  "l1_camp": { "replay": "film/runs/p2/l1-w15-low-s99.json", "at": 6480, "frames": 200 },
+  "l1_combo": { "replay": "film/runs/p2/l1-w20t-high-s2024.json", "at": 10650, "frames": 230, "zoom": 0.9 },
+  "l3_final": { "replay": "film/runs/p2/l3-w20t-s7.json", "at": 7860, "frames": 470, "zoom": 0.9 },
+  "l3_salvo": { "replay": "film/runs/p2/l3-w20t-s7.json", "at": 7080, "frames": 220, "zoom": 0.9 },
+  "l3_roll": { "replay": "film/runs/p2/l3-w16-s1234.json", "at": 2420, "frames": 120 },
+  "l3_takeoff": { "replay": "film/runs/p2/l3-w16-s7.json", "at": 1680, "frames": 170 }
+ }
+}

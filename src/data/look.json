@@ -1,0 +1,220 @@
+{
+ "version": 1,
+ "zones": {
+  "A": {
+   "ambient": {
+    "color": "#e8f2dc",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#ffe4b0",
+    "alpha": 0.35
+   },
+   "fog": {
+    "sky": {
+     "color": "#a8c8c8",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#a8c8c8",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#8fb4b0",
+     "k": 0.06
+    },
+    "mid": {
+     "color": "#5d8a84",
+     "k": 0.0
+    }
+   },
+   "shadow": {
+    "color": "#0e1e24",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#f0e8cc",
+    "k": 0.08
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.26
+  },
+  "B": {
+   "ambient": {
+    "color": "#e2f0f0",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#f2f2e8",
+    "alpha": 0.35
+   },
+   "fog": {
+    "sky": {
+     "color": "#a8d0e0",
+     "k": 0.06
+    },
+    "clouds": {
+     "color": "#c8e4ec",
+     "k": 0.05
+    },
+    "far": {
+     "color": "#9cc8d0",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#6a9aa4",
+     "k": 0.0
+    }
+   },
+   "shadow": {
+    "color": "#0c1c28",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#e6f2f0",
+    "k": 0.08
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.24
+  },
+  "C": {
+   "ambient": {
+    "color": "#ece6f0",
+    "k": 0.06
+   },
+   "rim": {
+    "color": "#ffe2bc",
+    "alpha": 0.35
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffd8b4",
+     "k": 0.06
+    },
+    "clouds": {
+     "color": "#c8c0e0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#a8a4c8",
+     "k": 0.08
+    },
+    "mid": {
+     "color": "#6c6888",
+     "k": 0.0
+    }
+   },
+   "shadow": {
+    "color": "#18142e",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#e8e2ea",
+    "k": 0.07
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.28
+  },
+  "D": {
+   "ambient": {
+    "color": "#fff0d4",
+    "k": 0.07
+   },
+   "rim": {
+    "color": "#ffd898",
+    "alpha": 0.35
+   },
+   "fog": {
+    "sky": {
+     "color": "#ffd8a0",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#ffd8a0",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c4acc8",
+     "k": 0.06
+    },
+    "mid": {
+     "color": "#8a7088",
+     "k": 0.0
+    }
+   },
+   "shadow": {
+    "color": "#22143a",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#ffe8c4",
+    "k": 0.1
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.26
+  },
+  "E": {
+   "ambient": {
+    "color": "#ffe2dc",
+    "k": 0.07
+   },
+   "rim": {
+    "color": "#ffc4a4",
+    "alpha": 0.35
+   },
+   "fog": {
+    "sky": {
+     "color": "#f0b0b8",
+     "k": 0.0
+    },
+    "clouds": {
+     "color": "#f0b0b8",
+     "k": 0.0
+    },
+    "far": {
+     "color": "#c8a0c4",
+     "k": 0.06
+    },
+    "mid": {
+     "color": "#8c6488",
+     "k": 0.0
+    }
+   },
+   "shadow": {
+    "color": "#26123a",
+    "alpha": 0.45
+   },
+   "mist": {
+    "color": "#ffd8cc",
+    "k": 0.1
+   },
+   "grade": {
+    "lift": 0.0,
+    "gamma": 1.0,
+    "gain": 1.0,
+    "sat": 1.0
+   },
+   "vignette": 0.26
+  }
+ }
+}

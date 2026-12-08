@@ -1,0 +1,393 @@
+[
+ {
+  "name": "sfx_nitro_1",
+  "out": "art-src/audio/sfx/nitro_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rough old military jeep engine suddenly surging to full throttle, a snarling roar that kicks up hard with a rushing whoosh of air as it lunges forward, machine only, no ambience, short",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jeep_hop_1",
+  "out": "art-src/audio/sfx/jeep_hop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small jeep bouncing up off a bump, its steel leaf springs creaking up with a springy twang and the tyres leaving the ground with a quick scuff of dirt, no engine, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_jeep_land_1",
+  "out": "art-src/audio/sfx/jeep_land_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small jeep landing hard on a dirt road after a jump, a heavy rubbery thump of tyres with the suspension clunking and a spray of gravel, no engine, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bike_engine_1",
+  "out": "art-src/audio/sfx/bike_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small fat-tyred three-wheeled motor buggy driving along, a buzzy single-cylinder motor putting at an even speed with chunky tyres rolling on dirt, continuous and steady, machine only, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_bike_crash_1",
+  "out": "art-src/audio/sfx/bike_crash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small three-wheeled motor buggy crashing on a dirt road, a hard crunch as it flips, then tumbling and clattering over and over, loose metal parts rattling, scraping to a stop, no explosion, cartoon arcade action game sound effect, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_mortar_fire_1",
+  "out": "art-src/audio/sfx/mortar_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a mortar firing, one hollow deep thump as a shell pops out of a short steel tube, a dull thoonk with a little puff of air, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_hatch_pop_1",
+  "out": "art-src/audio/sfx/hatch_pop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy steel hatch lid flung open, a sharp metallic clang as it bangs back on its hinge with a short rattle, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_truck_rumble_1",
+  "out": "art-src/audio/sfx/truck_rumble_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy old army truck driving steadily along a dirt road, a deep diesel engine drone with big tyres rumbling and crunching over gravel and a loose tailgate rattling, continuous and steady, machine only, no ambience",
+   "duration_seconds": 3.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_arch_whoosh_1",
+  "out": "art-src/audio/sfx/arch_whoosh_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge low stone archway rushing past just overhead at speed, a deep heavy airy whoosh that swells and drops away, no impact, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rotor_loop_1",
+  "out": "art-src/audio/sfx/rotor_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy twin-rotor helicopter hovering close overhead, a thick deep chopping wop-wop-wop of big rotor blades with a turbine whine under it, steady even beat, continuous, machine only, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_vulture_rake_1",
+  "out": "art-src/audio/sfx/vulture_rake_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy machine gun firing down from above, one fast long burst of about ten rounds, a rapid deep chunky rat-tat-tat-tat-tat-tat, slightly distant, cartoon arcade action game sound effect",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vbomb_drop_1",
+  "out": "art-src/audio/sfx/vbomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a bomb rack latch releasing with a sharp metal clack, then a heavy bomb dropping away with a short descending cartoon whistle, no explosion, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vulture_hit_1",
+  "out": "art-src/audio/sfx/vulture_hit_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a heavy round slamming into the armoured belly of a helicopter, a hard bright metallic clang with a short rattle of loose plates, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_vulture_death_1",
+  "out": "art-src/audio/sfx/vulture_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big helicopter's engine failing: the turbine coughs and the rotor whine spins downward in pitch as it spirals down, then a heavy crash into rock and scrap metal clattering and raining down, cartoon arcade action game, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_barricade_smash_1",
+  "out": "art-src/audio/sfx/barricade_smash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a jeep ramming through a timber barricade, a big splintering crash as thick planks and beams burst apart and clatter down, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_gate_open_1",
+  "out": "art-src/audio/sfx/gate_open_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a pair of huge heavy stone and timber gates grinding slowly open, a deep rumbling scrape of stone on stone, big wooden beams creaking and groaning, iron chains clanking, ending with a deep thud as they stop, no voice, no ambience",
+   "duration_seconds": 2.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_rain_loop_1",
+  "out": "art-src/audio/sfx/rain_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "heavy rain pouring steadily onto steel ship decks and into the sea, a dense even hiss of rain with fine metallic pattering on steel plates, constant volume, continuous, no thunder, no wind, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_thunder_1",
+  "out": "art-src/audio/sfx/thunder_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a close thunderclap: one sharp splitting crack of thunder right overhead, then a long deep rolling rumble that fades away, no rain, dry",
+   "duration_seconds": 3.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_thunder_2",
+  "out": "art-src/audio/sfx/thunder_2.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a close thunderclap: one sharp splitting crack of thunder right overhead, then a long deep rolling rumble that fades away, no rain, dry",
+   "duration_seconds": 3.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bolt_strike_1",
+  "out": "art-src/audio/sfx/bolt_strike_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a lightning bolt hitting a steel ship's deck right next to you, a blinding sharp explosive crack of high voltage, then a short sizzling electric crackle and buzz on the hot steel, no rain, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_plane_engine_1",
+  "out": "art-src/audio/sfx/plane_engine_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small old propeller float-plane flying steadily, a radial piston engine droning with a fast throbbing propeller buzz, constant pitch, continuous and steady, machine only, no wind, no ambience",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ },
+ {
+  "name": "sfx_plane_roll_1",
+  "out": "art-src/audio/sfx/plane_roll_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small propeller plane doing a fast barrel roll, a quick rising and falling whoosh of air with the engine note swooping up and down, no ambience, short",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_plane_guns_1",
+  "out": "art-src/audio/sfx/plane_guns_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "twin light machine guns on a small plane firing one short tight burst of about six rounds, a fast crisp rattling brrrat, cartoon arcade action game sound effect, very short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_bomb_drop_1",
+  "out": "art-src/audio/sfx/bomb_drop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a small bomb released from a plane's wing rack, a quick metal clunk then a short falling whistle descending in pitch, no explosion, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_flak_burst_1",
+  "out": "art-src/audio/sfx/flak_burst_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an anti-aircraft shell bursting in the air nearby, a sharp dry crump, one hard short bang with a puff of smoke, no debris, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_wave_warn_1",
+  "out": "art-src/audio/sfx/wave_warn_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "the sea heaving up against a steel ship's hull, a deep rising rush and swell of water building and gathering, no crash, no wind, short",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_wave_crash_1",
+  "out": "art-src/audio/sfx/wave_crash_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a big ocean wave breaking over a ship's steel deck, a heavy crashing slam of water, then a rushing wash of water pouring across the steel and draining away, no wind, no voice",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_harpoon_fire_1",
+  "out": "art-src/audio/sfx/harpoon_fire_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a spring-loaded harpoon gun firing, a sharp twanging thwang of a released spring and a short hiss of line whipping out, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_harpoon_stick_1",
+  "out": "art-src/audio/sfx/harpoon_stick_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a steel spear thudding deep into a thick wooden post, a solid thunk followed by a quick springy quivering vibration of the shaft, cartoon arcade action game sound effect, short",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_fuse_tick_1",
+  "out": "art-src/audio/sfx/fuse_tick_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "one single short dry electrical tick of a timer relay, a tiny hard click, close up, no tone, no beep, dry studio recording, extremely short",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.8,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_torch_ground_1",
+  "out": "art-src/audio/sfx/torch_ground_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "an arc welding torch striking a steel plate, a harsh loud buzzing electrical crackle and a sputtering spray of sparks, dry studio recording, short",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_salvo_1",
+  "out": "art-src/audio/sfx/turret_salvo_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "two huge battleship guns firing almost together, a deep double BOOM-BOOM of heavy naval cannons, a huge concussive blast with a long rumbling tail, cartoon arcade action game, dry studio recording",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_blast_1",
+  "out": "art-src/audio/sfx/turret_blast_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a huge naval gun fired right next to you, one single enormous concussive blast that punches the air with a deep shock, a short rumbling tail, cartoon arcade action game, dry studio recording",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_turret_death_1",
+  "out": "art-src/audio/sfx/turret_death_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a giant steel gun turret torn from its mounting: deep groaning and screeching of twisting metal, then a huge explosion, then the heavy turret falling into the sea with a long massive splash, cartoon arcade action game, no voice",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128"
+  }
+ },
+ {
+  "name": "sfx_sea_loop_1",
+  "out": "art-src/audio/sfx/sea_loop_1.mp3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "input": {
+   "text": "a rough night sea against a stone quay, heavy waves sloshing and slapping against the wall with gusts of wind, constant and continuous, no rain, no thunder, no voice, no music",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "output_format": "mp3_44100_128",
+   "loop": true
+  }
+ }
+]

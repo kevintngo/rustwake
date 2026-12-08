@@ -1,0 +1,20 @@
+[
+ {
+  "name": "ref_split",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/hero2/ref_split.png",
+  "input": {
+   "prompt": "Using SERGEANT JUNO REYES, the young woman soldier shown as figure 1 (the strict side view facing right, at the far left) of the reference model sheet: a sand-tan steel combat helmet with brass goggles strapped on its front, messy dark-brown hair with a short ponytail, a mustard-yellow field jacket with rolled-up sleeves that reaches down over her hips, a long tattered coral-red scarf, a canvas webbing belt with ammunition pouches and a canteen, olive-green trousers with a knee patch and rolled tan cuffs, chunky brown lace-up boots, brown fingerless gloves, and her chunky M4-style carbine (worn gunmetal with a tan stock and grip) with a short fat grenade-launcher tube under the barrel, draw a clean LAYER REFERENCE SHEET for a game sprite that is built from two separate cut-out layers, legs and upper body. Three drawings of her side by side, left to right, all in strict side view (profile) facing RIGHT exactly like figure 1 on the sheet, all at EXACTLY THE SAME SCALE and all standing on one shared, invisible, level ground line (the boots of the first and third drawings touch the same line, the second drawing floats at the height it has in the first). 1. LEFT: her whole figure, standing at ease with her feet apart, holding the carbine level in both hands, aimed forward to the right. 2. MIDDLE: the UPPER-BODY LAYER alone, exactly as it is in the left drawing and at the same height above the ground line: helmet with goggles, head, ponytail, scarf, the mustard jacket down to its hem with the belt, pouches and canteen, arms, gloves and carbine. Below the jacket hem nothing is drawn: no trousers, no legs, no boots; the jacket hem is its bottom edge. 3. RIGHT: the LEGS LAYER alone, exactly as in the left drawing and standing on the same ground line: the olive trousers from the waistband down, hips and seat, the knee patch, the rolled tan cuffs and the boots. Above the waist nothing is drawn: no jacket, no belt, no arms, no gun, no head; the trousers end at the top in a clean, gently rounded waist edge. Generous empty space between the three drawings. Rendered exactly like the reference model sheet: rich hand-drawn ink-and-gouache animation cel, confident brush-pen ink outlines of varying weight in deep indigo-brown (never pure black), opaque gouache colours with crisp shadow shapes and a thin warm coral rim light, chunky squat proportions about three heads tall. No ground, no cast shadow, no labels, no text, no numbers, no arrows, no guide lines. Transparent background. No insignia, no emblems, no flags, no radios, no antennas, no headsets, no lettering or numbers on anything.",
+   "image_urls": [
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 2496,
+    "height": 1248
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

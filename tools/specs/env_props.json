@@ -1,0 +1,132 @@
+[
+ {
+  "name": "sheet_proj",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/sheet_proj.png",
+  "input": {
+   "prompt": "Using the reference images for the style and the cast's weapons, draw a prop sheet with exactly 8 small separate game projectiles in a grid of 4 columns and 2 rows, each drawn large in its cell. Top row, left to right: (1) a bullet tracer: a short straight horizontal streak of hot yellow-white light pointing RIGHT, with a pale yellow body, a white-hot rounded head on the right, tapering to a thin point on the left, and a thin warm orange ink edge; (2) one small round steel shotgun pellet with a hot yellow-white glint; (3) a stubby fat round launcher grenade shell lying horizontal pointing RIGHT: an olive-drab rounded nose and a short brass base, no fins, no flame; (4) a classic olive-green hand grenade with a segmented pineapple body, a steel lever and a pull ring. Bottom row, left to right: (5) an enemy round: a big perfectly round glowing orb with a pure white core, a hot coral-pink body and a thin dark indigo outline, like a bright candy ball; (6) an enemy hand grenade: a round dark iron grenade with an oxide-red band and a bone-white stripe and a short fuse cap; (7) a big fat artillery cannon shell lying horizontal pointing RIGHT: a dark steel ogive nose with a copper driving band and a brass body, no fins, no flame, no smoke trail; (8) one small empty brass cartridge case lying horizontal. Every item is a separate hand-inked cel prop drawn in the same style as the reference images: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear. Strict side view, as in a side-scrolling game. The items are centred in their grid cells, evenly spaced with wide empty gaps between them, none touching or overlapping and none crossing into a neighbouring cell. No labels, no letters, no numbers, no frames or boxes around the items, no ground, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sheet_props",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/sheet_props.png",
+  "input": {
+   "prompt": "Using the reference images for the style and the shipyard props, draw a prop sheet with exactly 8 separate game props in a grid of 4 columns and 2 rows. Top row, left to right: (1) a sturdy square wooden supply crate of weathered planks with corner battens and iron corner plates; (2) a rusty oxide-red steel oil drum standing upright, with two rolled hoops and one bone-white band, dented; (3) a long low wall of stacked burlap sandbags, two rows high and about two and a half times as wide as it is tall, lumpy and tied; (4) a tall rough timber post with iron bands, a coil of rope wound round its middle and a frayed rope end hanging. Bottom row, left to right: (5) one broken weathered crate plank with splintered ends and a bent nail; (6) the enemy soldiers' dented oxide-red steel helmet with one bone-white stripe, shown alone, empty, from the side; (7) an entrenching shovel with a wooden handle and a dented steel blade, lying horizontal; (8) the shield trooper's tall rectangular oxide-red steel riot shield with one bone-white stripe and a small viewing slit, shown alone and upright. Every item is a separate hand-inked cel prop drawn in the same style as the reference images: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear. Strict side view, as in a side-scrolling game. The items are centred in their grid cells, evenly spaced with wide empty gaps between them, none touching or overlapping and none crossing into a neighbouring cell. No labels, no letters, no numbers, no frames or boxes around the items, no ground, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sheet_pickups",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/sheet_pickups.png",
+  "input": {
+   "prompt": "Using the reference images for the style and the heroine's gear, draw a sheet with exactly 6 separate game pickups in a grid of 3 columns and 2 rows, each the same size. Top row, left to right: (1) a small olive-green steel ammunition crate with rope handles and riveted corners, its front side painted with a big clear cream pictogram of a machine gun with a long barrel and a bipod; (2) the same olive-green ammunition crate with a big cream pictogram of a pump shotgun; (3) the same olive-green ammunition crate with a big cream pictogram of a stubby single-shot grenade launcher with a fat short barrel. Bottom row, left to right: (4) an open wooden box packed with four olive-green pineapple hand grenades; (5) a plump glossy coral-red heart, drawn like a painted cartoon heart with a cream highlight and a dark outline; (6) a round brass medal with an embossed five-pointed star, hanging from a short plain teal ribbon. The pictograms are simple bold silhouettes with no letters. Every item is a separate hand-inked cel prop drawn in the same style as the reference images: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear. Strict side view, as in a side-scrolling game. The items are centred in their grid cells, evenly spaced with wide empty gaps between them, none touching or overlapping and none crossing into a neighbouring cell. No labels, no letters, no numbers, no frames or boxes around the items, no ground, no cast shadows. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/02-hero-sheet.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "platform",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/platform.png",
+  "input": {
+   "prompt": "Using the reference image for the style and its scaffolding, draw one long scaffold plank deck seen in strict side view: a level walkway of thick weathered timber planks laid lengthwise on a steel pipe frame, with short cross braces and rope lashings underneath, spanning the whole width of the picture from the left edge to the right edge. Its top edge is perfectly straight and level. It is the same along its length, with no end posts and nothing standing on it, so copies can be placed end to end. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this deck, reaching both side edges of the picture: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2304,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "sandbags",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/sandbags_v2.png",
+  "input": {
+   "prompt": "Using the reference images for the style and the sandbags in them, draw one sandbag wall in strict side view: a short stack of plump, lumpy burlap sandbags, exactly three rows high with exactly three sandbags in each row, the rows offset like brickwork, tied at the ends. The whole stack is only about two and a half times as wide as it is tall. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png",
+    "@concept/03-enemy-lineup.png"
+   ],
+   "image_size": {
+    "width": 1536,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "container",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/container.png",
+  "input": {
+   "prompt": "Using the reference image for the style, draw one low steel cargo box in strict side view, about three and a third times as wide as it is tall: a squat riveted steel container with corrugated sides, reinforced corners and a flat top, painted faded teal-blue with rust streaks and dents, blank with no writing. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 768
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "scrap_wave",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/props/scrap_wave_v2.png",
+  "input": {
+   "prompt": "Using the reference images for the style, draw one low wide heap of scrap metal being shoved forward by a bulldozer, in strict side view: bent oxide-red and rusty steel plates, a crushed oil drum, twisted pipes, chain, broken planks and gravel heaped into a rolling wave shape that is tallest on its left side and tumbles over toward the left, with a few chunks flying off the top. About three times as wide as it is tall. Only the heap of scrap: no bulldozer, no blade, no machine, no vehicle, no tracks. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/01-keyframe.png"
+   ],
+   "image_size": {
+    "width": 2048,
+    "height": 1024
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]

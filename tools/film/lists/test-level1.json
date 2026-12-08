@@ -1,0 +1,20 @@
+{
+  "out": "film/shots/test-level1",
+  "scale": 2,
+  "flash": 0.15,
+  "snap": "20261208-182156",
+  "view": [10.8, 8.64, 0],
+  "runs": {
+    "film/runs/l1-a.json": { "bot": "tools/sim/bot.ts", "seeds": [99, 4242, 7, 1234, 2024], "args": ["--variant", "low"] },
+    "film/runs/l1-b.json": { "bot": "tools/sim/bot.ts", "seeds": [4242, 99, 7, 1234, 2024], "args": ["--variant", "high"] }
+  },
+  "shots": {
+    "drums": { "replay": "film/runs/l1-a.json", "at": { "event": "explode", "cause": "drum", "offset": -40 }, "frames": 220, "zoom": 1.25, "center": [0.4, 0.62] },
+    "para_hops": { "replay": "film/runs/l1-b.json", "at": { "event": "hop", "s": "para", "offset": -120 }, "frames": 330 },
+    "boat_wreck": { "replay": "film/runs/l1-a.json", "at": { "event": "veh_wreck", "s": "boat", "offset": -90 }, "frames": 200, "zoom": 1.4, "center": [0.55, 0.68] },
+    "dud_kick": { "replay": "film/runs/l1-a.json", "at": { "event": "punt", "s": "dud", "offset": -11 }, "frames": 86, "slow": [[0, 0.6], [15, 0.25]], "zoom": 1.2, "center": [0.45, 0.6] },
+    "boss_blast": { "replay": "film/runs/l1-a.json", "at": { "event": "explode", "s": "dud_return", "offset": -6 }, "frames": 150, "move": [[0, 1.3, 0.615, 0.6], [36, 1.3, 0.615, 0.6], [96, 1, 0.5, 0.5]] },
+    "boss_fight": { "replay": "film/runs/l1-a.json", "at": { "event": "boss_death", "offset": -175 }, "frames": 185 },
+    "boss_death": { "replay": "film/runs/l1-a.json", "at": { "event": "boss_death", "offset": -6 }, "frames": 320, "move": [[0, 1.3, 0.615, 0.58], [40, 1.3, 0.615, 0.58], [115, 1, 0.5, 0.5], [195, 1, 0.5, 0.5], [302, 1.3, 0.4, 0.5]] }
+  }
+}

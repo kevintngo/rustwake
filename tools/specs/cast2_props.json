@@ -1,0 +1,38 @@
+[
+ {
+  "name": "proj_rocket",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/proj_rocket.png",
+  "input": {
+   "prompt": "A single fat, blunt, finless SHELL for a recoilless gun, like an oversized slow cannon round, lying horizontally and pointing RIGHT: a stubby olive-drab steel cylinder about two and a half times as long as it is wide, with a ROUNDED BLUNT brass nose cap on the right end, a FLAT base on the left end with a brass driving band, one bone-white painted band around its middle and a few rivets. No fins, no cone, no point, no nozzle, no flame, no smoke, no motion lines. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png"
+   ],
+   "image_size": {
+    "width": 1024,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ },
+ {
+  "name": "proj_bomblet",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/cast2/proj_bomblet.png",
+  "input": {
+   "prompt": "A single small round cartoon bomb, the size of a fist: a round dark iron ball with a short brass fuse cap on top, a hot coral-pink painted band around its middle and a few rivets. No fins, no flame, no sparks, no smoke. Drawn as a hand-inked animation cel prop in the same style as the reference: brush-pen ink outlines of varying weight in deep indigo-brown, opaque gouache colours with crisp shadow shapes, warm coral light from the upper right and cool teal shadow, lovingly drawn wear (dents, rivets, chipped paint). Strict side view, as in a side-scrolling game. Only this object, centred with a little margin: no ground, no cast shadow, no people, no text, no numbers. Transparent background.",
+   "image_urls": [
+    "@concept/09-enemy-lineup-2.png"
+   ],
+   "image_size": {
+    "width": 512,
+    "height": 512
+   },
+   "background": "transparent",
+   "output_format": "png",
+   "quality": "high"
+  }
+ }
+]
