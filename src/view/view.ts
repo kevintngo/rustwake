@@ -1250,7 +1250,7 @@ export class GameView {
       const m = vm ?? this.drawnMuzzle(e.x, e.y, e.s === 'boss_mg');
       const left = e.s === 'tracer' ? Math.cos(e.a) < 0 : e.a < 0;
       this.fxd.enemyMuzzle(m ? m[0] : e.x, m ? m[1] : e.y, left ? Math.PI : 0, big);
-      this.fxd.light(e.x, e.y, big ? 2.2 : 1.6, 0xffb070, 0.6);
+      this.fxd.light(e.x, e.y, big ? 1.1 : 0.8, 0xffb070, 0.3);
       if (e.s === 'nest') this.shake(0.04);
       if (e.s === 'tracer' && !vm && this.world) {
         for (const h of this.world.enemies) {
@@ -1879,8 +1879,8 @@ export class GameView {
     if (this.heroLight.visible) {
       this.heroLight.x = hv.muzzle.x;
       this.heroLight.y = -hv.muzzle.y;
-      this.heroLight.width = this.heroLight.height = h.weapon === 'carbine' ? 2.2 : 3;
-      this.heroLight.alpha = 0.5 * (1 - this.flashT / 0.09);
+      this.heroLight.width = this.heroLight.height = h.weapon === 'carbine' ? 0.9 : 1.2;
+      this.heroLight.alpha = 0.22 * (1 - this.flashT / 0.09);
     }
 
     let nr = 0;
